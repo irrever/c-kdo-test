@@ -3554,7 +3554,7 @@
    "heure": "21:20",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "RAMHE",
@@ -3573,7 +3573,13 @@
     "14": "VALERIA FRANCISCA",
     "15": "ALPHATAURI"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    9,
+    4,
+    15,
+    8
+   ],
    "ordre": [
     3,
     4,
@@ -6139,7 +6145,7 @@
    "heure": "21:19",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SLEW DIVA",
@@ -6151,7 +6157,13 @@
     "7": "ROXY",
     "8": "MAJOR PRYCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    1,
+    7,
+    2
+   ],
    "ordre": [
     2,
     7,
