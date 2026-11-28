@@ -3457,7 +3457,7 @@
    "heure": "20:50",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GONELLI",
@@ -3473,7 +3473,13 @@
     "11": "TRIPLECORONADO",
     "12": "STOP PLAYING"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    9,
+    5,
+    7
+   ],
    "ordre": [
     7,
     1,
@@ -6057,7 +6063,7 @@
    "heure": "20:49",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "GRIM REAPER",
@@ -6067,7 +6073,12 @@
     "5": "MISH",
     "6": "ROCKETEER"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    4,
+    3
+   ],
    "ordre": [
     5,
     6,
