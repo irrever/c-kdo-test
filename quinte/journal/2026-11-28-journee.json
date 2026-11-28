@@ -3363,7 +3363,7 @@
    "heure": "20:20",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DIABLO CONOCIDO",
@@ -3376,7 +3376,13 @@
     "8": "BRUNO SONIC",
     "9": "ESTEBANOPRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    2,
+    4,
+    9
+   ],
    "ordre": [
     1,
     2,
@@ -5957,7 +5963,7 @@
    "heure": "20:19",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SISTER SLEW",
@@ -5970,7 +5976,13 @@
     "8": "SISTA SOL",
     "9": "ADSILA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    1,
+    5,
+    2
+   ],
    "ordre": [
     9,
     1,
