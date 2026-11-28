@@ -3945,7 +3945,7 @@
    "heure": "23:20",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SCOTISH QUEEN",
@@ -3964,7 +3964,13 @@
     "14": "CIAO XENA",
     "15": "BLUE FOR EVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    3,
+    11,
+    4,
+    5
+   ],
    "ordre": [
     2,
     8,
@@ -6538,7 +6544,7 @@
    "heure": "23:20",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "LADY RIVER LILY",
@@ -6551,7 +6557,13 @@
     "8": "COVERED IN CRYSTAL",
     "9": "OLIVIA VALENTINA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    6,
+    4,
+    3
+   ],
    "ordre": [
     5,
     7,
