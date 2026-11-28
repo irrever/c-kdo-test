@@ -1,0 +1,344 @@
+{
+ "date": "2026-11-29",
+ "retroactif": false,
+ "fige_le": "2026-11-28T22:03:13",
+ "hippodrome": "AUTEUIL",
+ "course": "R1C6",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 5,
+   "nom": "MON PETIT PRINCE",
+   "score": 0.8215886853483527,
+   "p_victoire": 0.12601,
+   "p_top3": 0.3552,
+   "p_top5": 0.551055
+  },
+  {
+   "numero": 3,
+   "nom": "CALIGRAMME",
+   "score": 0.7590522259486846,
+   "p_victoire": 0.09729,
+   "p_top3": 0.28453,
+   "p_top5": 0.4608
+  },
+  {
+   "numero": 6,
+   "nom": "AULKO",
+   "score": 0.7557103323944646,
+   "p_victoire": 0.097015,
+   "p_top3": 0.28248,
+   "p_top5": 0.45673
+  },
+  {
+   "numero": 8,
+   "nom": "KARYSMATIKA",
+   "score": 0.7026376836948915,
+   "p_victoire": 0.078905,
+   "p_top3": 0.23524,
+   "p_top5": 0.38811
+  },
+  {
+   "numero": 1,
+   "nom": "GRAND ART",
+   "score": 0.6971123680745838,
+   "p_victoire": 0.076575,
+   "p_top3": 0.229165,
+   "p_top5": 0.38081
+  },
+  {
+   "numero": 7,
+   "nom": "LIPRIKA D'ANJOU",
+   "score": 0.6887653825193779,
+   "p_victoire": 0.072895,
+   "p_top3": 0.2216,
+   "p_top5": 0.370615
+  },
+  {
+   "numero": 2,
+   "nom": "JOST",
+   "score": 0.679377956124439,
+   "p_victoire": 0.07126,
+   "p_top3": 0.214705,
+   "p_top5": 0.35833
+  },
+  {
+   "numero": 4,
+   "nom": "MOTY MARC",
+   "score": 0.6734186865294074,
+   "p_victoire": 0.070195,
+   "p_top3": 0.21084,
+   "p_top5": 0.35159
+  },
+  {
+   "numero": 11,
+   "nom": "PARFUM D'UNE REINE",
+   "score": 0.6521689822313869,
+   "p_victoire": 0.06387,
+   "p_top3": 0.194695,
+   "p_top5": 0.329375
+  },
+  {
+   "numero": 9,
+   "nom": "TATOO",
+   "score": 0.557096749794798,
+   "p_victoire": 0.044195,
+   "p_top3": 0.13681,
+   "p_top5": 0.23677
+  },
+  {
+   "numero": 14,
+   "nom": "JUMPER BAIE",
+   "score": 0.5243187149604454,
+   "p_victoire": 0.038685,
+   "p_top3": 0.12113,
+   "p_top5": 0.211245
+  },
+  {
+   "numero": 13,
+   "nom": "DINOZAURE",
+   "score": 0.5238891021645543,
+   "p_victoire": 0.03887,
+   "p_top3": 0.121325,
+   "p_top5": 0.210595
+  },
+  {
+   "numero": 10,
+   "nom": "LESTRU",
+   "score": 0.4963499285836379,
+   "p_victoire": 0.03468,
+   "p_top3": 0.10823,
+   "p_top5": 0.18978
+  },
+  {
+   "numero": 15,
+   "nom": "LOU FAST",
+   "score": 0.4911072889159758,
+   "p_victoire": 0.032855,
+   "p_top3": 0.104465,
+   "p_top5": 0.184995
+  },
+  {
+   "numero": 16,
+   "nom": "THE MUST",
+   "score": 0.4858833958799916,
+   "p_victoire": 0.032545,
+   "p_top3": 0.10335,
+   "p_top5": 0.18317
+  },
+  {
+   "numero": 12,
+   "nom": "MAGIC FLIGHT",
+   "score": 0.40833311939074607,
+   "p_victoire": 0.024155,
+   "p_top3": 0.076235,
+   "p_top5": 0.13603
+  }
+ ],
+ "ordre_predit": [
+  5,
+  3,
+  6,
+  8,
+  1
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     5,
+     3,
+     6
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.010155,
+    "par_combinaison": 0.010155
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.032425,
+    "par_combinaison": 0.00810625
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.0696,
+    "par_combinaison": 0.006959999999999999
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.122775,
+    "par_combinaison": 0.00613875
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00465,
+    "par_combinaison": 0.00465
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.018035,
+    "par_combinaison": 0.003607
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.04543,
+    "par_combinaison": 0.0030286666666666665
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7,
+     2
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.092535,
+    "par_combinaison": 0.002643857142857143
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.002785,
+    "par_combinaison": 0.002785
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.01288,
+    "par_combinaison": 0.002146666666666667
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7,
+     2
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.03679,
+    "par_combinaison": 0.001751904761904762
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7,
+     2,
+     4
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.08423,
+    "par_combinaison": 0.0015041071428571428
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     5,
+     3,
+     6,
+     8,
+     1,
+     7,
+     2,
+     4,
+     11
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.161405,
+    "par_combinaison": 0.0012809920634920635
+   }
+  ]
+ }
+}

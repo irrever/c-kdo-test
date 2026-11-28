@@ -1,0 +1,211 @@
+{
+  "box": [
+    5,
+    3,
+    6,
+    8,
+    15,
+    7
+  ],
+  "top5": [
+    5,
+    3,
+    6,
+    8,
+    1
+  ],
+  "a_jouer": [
+    6,
+    15
+  ],
+  "a_eviter": [
+    1,
+    9,
+    14
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 5,
+      "nom": "MON PETIT PRINCE",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5511,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "CALIGRAMME",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4608,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "AULKO",
+      "rang": 3,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4567,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "KARYSMATIKA",
+      "rang": 4,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3881,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "GRAND ART",
+      "rang": 5,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3808,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "LIPRIKA D'ANJOU",
+      "rang": 6,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3706,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "JOST",
+      "rang": 7,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3583,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "MOTY MARC",
+      "rang": 8,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.3516,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "PARFUM D'UNE REINE",
+      "rang": 9,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3294,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "TATOO",
+      "rang": 10,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2368,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "JUMPER BAIE",
+      "rang": 11,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2112,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "DINOZAURE",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2106,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "LESTRU",
+      "rang": 13,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1898,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "LOU FAST",
+      "rang": 14,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.185,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "THE MUST",
+      "rang": 15,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1832,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "MAGIC FLIGHT",
+      "rang": 16,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.136,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-11-29",
+  "r": 1,
+  "c": 6,
+  "hippodrome": "AUTEUIL",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-11-28T22:03:11+00:00"
+}
