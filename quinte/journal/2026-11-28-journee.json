@@ -3845,7 +3845,7 @@
    "heure": "22:50",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "HOUDINI",
@@ -3864,7 +3864,13 @@
     "14": "PUROS CENTS",
     "15": "DALEMITA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    9,
+    3,
+    15
+   ],
    "ordre": [
     13,
     9,
@@ -6439,7 +6445,7 @@
    "heure": "22:50",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "STICK TALK",
@@ -6451,7 +6457,13 @@
     "7": "ARABIAN CROWN",
     "8": "DON'T TELL MEG"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    7,
+    1,
+    6
+   ],
    "ordre": [
     5,
     3,
