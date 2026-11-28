@@ -777,7 +777,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "HERDUNO",
@@ -794,7 +794,13 @@
     "12": "HAMILTON DU HAM",
     "13": "JIZOU D'ETANG"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    13,
+    4,
+    6,
+    7
+   ],
    "ordre": [
     13,
     4,
@@ -2806,7 +2812,7 @@
    "heure": "18:27",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "KALLISTE",
@@ -2819,7 +2825,13 @@
     "8": "VALLARIA",
     "9": "OLYMPIC FILLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    4,
+    2,
+    8
+   ],
    "ordre": [
     7,
     2,
@@ -3044,7 +3056,7 @@
    "heure": "18:44",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "CIBELES",
@@ -4748,7 +4760,7 @@
    "heure": "18:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KISS ME MENCOURT",
@@ -4767,7 +4779,13 @@
     "14": "JOKAI DES ROIS",
     "15": "IMAGINE DUSSAC"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    6,
+    2,
+    3,
+    1
+   ],
    "ordre": [
     1,
     7,
@@ -5536,7 +5554,7 @@
    "heure": "18:23",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "FIB",
@@ -5549,7 +5567,13 @@
     "8": "ABOVE ALL ODDS",
     "9": "STARSHIP EXPEDIENT"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    6,
+    4,
+    5
+   ],
    "ordre": [
     3,
     2,
