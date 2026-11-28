@@ -3747,7 +3747,7 @@
    "heure": "22:20",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "GRAN MIRON",
@@ -3764,7 +3764,13 @@
     "12": "REY GABRIEL ANDRES",
     "13": "GARFUNKEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    13,
+    11,
+    6,
+    12
+   ],
    "ordre": [
     13,
     1,
@@ -6337,7 +6343,7 @@
    "heure": "22:20",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "GUM",
@@ -6352,7 +6358,13 @@
     "10": "LITTLE TORCH",
     "11": "CRYINGINTHERAIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    7,
+    2,
+    11
+   ],
    "ordre": [
     5,
     1,
