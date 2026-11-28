@@ -3263,7 +3263,7 @@
    "heure": "19:50",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SOUND DUBAI",
@@ -3282,7 +3282,13 @@
     "14": "VICENTICA MARIA",
     "15": "A SENSATIONAL DAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    7,
+    1,
+    13
+   ],
    "ordre": [
     1,
     4,
@@ -5858,7 +5864,7 @@
    "heure": "19:50",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "J J MONET",
@@ -5870,7 +5876,13 @@
     "7": "PHOEBEINWONDERLAND",
     "8": "SHE'S LIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    5,
+    1,
+    2
+   ],
    "ordre": [
     8,
     2,
