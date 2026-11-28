@@ -2991,7 +2991,7 @@
    "heure": "19:34",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "LUCHO",
@@ -3001,7 +3001,13 @@
     "5": "SPEEDBOAT",
     "6": "NYMPHENBURG"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    2,
+    5,
+    1
+   ],
    "ordre": [
     2,
     5,
@@ -3162,7 +3168,7 @@
    "heure": "19:18",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SORRENTO",
@@ -3176,7 +3182,13 @@
     "9": "EL GRAN MAESTRO",
     "10": "EL PUNTUO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    8,
+    4,
+    6
+   ],
    "ordre": [
     9,
     4,
@@ -5753,7 +5765,7 @@
    "heure": "19:21",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "BAYERN IT",
@@ -5765,7 +5777,13 @@
     "7": "PARDON MY DOLLY",
     "8": "SIENA BELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    8,
+    5,
+    4
+   ],
    "ordre": [
     7,
     8,
