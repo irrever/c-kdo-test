@@ -2906,7 +2906,7 @@
    "heure": "19:02",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MAIAKOVSKA",
@@ -2917,7 +2917,13 @@
     "6": "SEVENSIX",
     "7": "COMEDY CEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
    "ordre": [
     4,
     3,
@@ -3056,7 +3062,7 @@
    "heure": "18:44",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "CIBELES",
@@ -3075,7 +3081,13 @@
     "14": "LA RUMBERA",
     "15": "NO ME PILLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    2,
+    13,
+    14
+   ],
    "ordre": [
     3,
     8,
@@ -5648,7 +5660,7 @@
    "heure": "18:52",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SOMERSET MIA",
@@ -5660,7 +5672,13 @@
     "7": "QUEEN KWAINA",
     "8": "CUDDLE THE KITTEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    5,
+    8,
+    3
+   ],
    "ordre": [
     1,
     8,
