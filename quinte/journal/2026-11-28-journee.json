@@ -684,7 +684,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KOOGOO GAAGAA",
@@ -696,7 +696,13 @@
     "7": "LIBERTE DU GOUTIER",
     "8": "LISBONNE DRY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    5,
+    3,
+    1
+   ],
    "ordre": [
     7,
     5,
@@ -771,7 +777,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "HERDUNO",
@@ -2700,7 +2706,7 @@
    "heure": "17:53",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "PERSIAN IMP CEN",
@@ -2719,7 +2725,13 @@
     "15": "ELUSIVE WAY",
     "16": "GARIGA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    14,
+    2,
+    6,
+    15
+   ],
    "ordre": [
     13,
     16,
@@ -4636,7 +4648,7 @@
    "heure": "17:30",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KISS ME DU RABUTIN",
@@ -4655,7 +4667,13 @@
     "14": "KELIADE DE L'ITON",
     "15": "KEEP ON RUNNING"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    8,
+    10,
+    2
+   ],
    "ordre": [
     1,
     7,
@@ -4730,7 +4748,7 @@
    "heure": "18:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "KISS ME MENCOURT",
