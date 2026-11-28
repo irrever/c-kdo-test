@@ -3654,7 +3654,7 @@
    "heure": "21:50",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "TINY DANCER",
@@ -3666,7 +3666,13 @@
     "7": "CIAO CIAO BAMBINA",
     "8": "DIOSA DEL ROCK"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    5,
+    8,
+    7
+   ],
    "ordre": [
     8,
     6,
@@ -6238,7 +6244,7 @@
    "heure": "21:50",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "R ISLAND JEWEL",
@@ -6250,7 +6256,13 @@
     "7": "MY BESTIE",
     "8": "CLASSIC GENES"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    1,
+    8,
+    7
+   ],
    "ordre": [
     7,
     1,
