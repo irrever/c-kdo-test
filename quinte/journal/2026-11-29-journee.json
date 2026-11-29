@@ -5062,7 +5062,7 @@
    "heure": "21:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LA TINCADITA",
@@ -5079,7 +5079,13 @@
     "12": "HALEIX",
     "13": "I WAS ALWAYS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    12,
+    4,
+    5
+   ],
    "ordre": [
     3,
     2,
