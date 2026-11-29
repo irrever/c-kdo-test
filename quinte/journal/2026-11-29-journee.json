@@ -295,7 +295,7 @@
    "heure": "13:58",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DSCHINGIS CHABI",
@@ -308,7 +308,13 @@
     "8": "TIO KAO BANG",
     "9": "SANGRE DE DRAGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    1,
+    9,
+    6
+   ],
    "ordre": [
     1,
     6,
@@ -383,7 +389,7 @@
    "heure": "14:33",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "HOLD ME CHARLY",
@@ -1936,7 +1942,7 @@
    "heure": "14:15",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JURAE VET",
@@ -1956,7 +1962,13 @@
     "15": "ICARE DU BERYL",
     "16": "HARRY CARISAIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    4,
+    13,
+    15
+   ],
    "ordre": [
     15,
     5,
@@ -4134,7 +4146,7 @@
    "heure": "14:30",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MISS HAPPY",
@@ -4151,7 +4163,13 @@
     "12": "MACFLY JIGANAYS",
     "13": "MISS IBIZA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    6,
+    13,
+    1
+   ],
    "ordre": [
     5,
     1,
