@@ -5356,7 +5356,7 @@
    "heure": "23:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MECEDOR",
@@ -5374,7 +5374,13 @@
     "13": "GRAN KURU",
     "14": "PESO DORADO"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    13,
+    3,
+    6,
+    11
+   ],
    "ordre": [
     5,
     1,
