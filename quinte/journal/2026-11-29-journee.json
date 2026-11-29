@@ -5160,7 +5160,7 @@
    "heure": "22:00",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "EL FANDI",
@@ -5175,7 +5175,13 @@
     "10": "AMADOU",
     "11": "DASTAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    8,
+    9,
+    10,
+    6
+   ],
    "ordre": [
     6,
     10,
@@ -5250,7 +5256,7 @@
    "heure": "22:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "BRUJO DORADO",
@@ -5269,7 +5275,13 @@
     "14": "LIKE A PRAYER",
     "15": "HARRY GO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    13,
+    7,
+    9,
+    8
+   ],
    "ordre": [
     5,
     3,
