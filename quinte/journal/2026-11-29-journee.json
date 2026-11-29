@@ -104,7 +104,7 @@
    "heure": "12:48",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MEXICO",
@@ -117,7 +117,13 @@
     "8": "MY LADY RAISELLE",
     "9": "MAGIE D'ESTRUVAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    7,
+    5,
+    1
+   ],
    "ordre": [
     2,
     5,
@@ -1129,7 +1135,7 @@
    "heure": "12:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MISTER SKETCH",
@@ -1141,7 +1147,13 @@
     "7": "NOFRETETE",
     "8": "VINNARE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    7,
+    1,
+    8
+   ],
    "ordre": [
     2,
     6,
@@ -1709,7 +1721,7 @@
    "heure": "13:05",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "LOVE QUEEN",
@@ -3801,7 +3813,7 @@
    "heure": "13:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NENA DES SOURCES",
