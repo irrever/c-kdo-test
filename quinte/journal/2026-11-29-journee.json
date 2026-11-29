@@ -3804,7 +3804,7 @@
    "heure": "20:45",
    "distance": 2125,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "ROYAL JOKER",
@@ -3815,7 +3815,13 @@
     "6": "POSTILLION",
     "7": "SEE THE MOON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    6,
+    4,
+    2
+   ],
    "ordre": [
     6,
     3,
@@ -4864,7 +4870,7 @@
    "heure": "20:30",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "EL TERO",
@@ -4878,7 +4884,13 @@
     "9": "OTANI",
     "10": "BREAKING NEWS"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    8,
+    1,
+    6
+   ],
    "ordre": [
     8,
     9,
@@ -4953,7 +4965,7 @@
    "heure": "21:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "GIORGIO ELORIGINAL",
@@ -4971,7 +4983,11 @@
     "13": "ALL IN",
     "14": "RAPILLANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    13
+   ],
    "ordre": [
     8,
     11,
