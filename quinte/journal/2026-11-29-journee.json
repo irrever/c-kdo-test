@@ -10,7 +10,7 @@
    "heure": "12:13",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "MACARENA DU RIB",
@@ -933,7 +933,7 @@
    "heure": "11:39",
    "distance": 1950,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ASAALEEB",
@@ -949,7 +949,13 @@
     "11": "JARDINO",
     "12": "WEAH KAIZEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    10,
+    9,
+    12,
+    4
+   ],
    "ordre": [
     4,
     12,
@@ -1024,7 +1030,7 @@
    "heure": "12:15",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "AREYOUSURE",
@@ -1492,7 +1498,7 @@
    "heure": "11:55",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NABAB DE CHENU",
@@ -1508,7 +1514,13 @@
     "11": "NEVIDENCE ROC",
     "12": "NEZHA DU PATURAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    7,
+    6,
+    8
+   ],
    "ordre": [
     6,
     1,
