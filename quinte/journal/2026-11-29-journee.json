@@ -389,7 +389,7 @@
    "heure": "14:33",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HOLD ME CHARLY",
@@ -405,7 +405,13 @@
     "11": "TRIUNFO",
     "12": "NOISETTE DE SIVOLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    1,
+    11,
+    8,
+    5
+   ],
    "ordre": [
     6,
     7,
@@ -480,7 +486,7 @@
    "heure": "15:15",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "GRAND ART",
@@ -2043,7 +2049,7 @@
    "heure": "14:50",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LORELEI",
@@ -2063,7 +2069,13 @@
     "15": "LORD DE BANVILLE",
     "16": "LAZIO BUROIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    1,
+    9,
+    4,
+    16
+   ],
    "ordre": [
     8,
     4,
@@ -4244,7 +4256,7 @@
    "heure": "15:00",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LOVA DE BOURGOGNE",
@@ -4261,7 +4273,13 @@
     "12": "LEADER BENOIT",
     "13": "LOUNA D'OR"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    6,
+    8,
+    4
+   ],
    "ordre": [
     2,
     4,
