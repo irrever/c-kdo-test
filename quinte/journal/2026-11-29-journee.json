@@ -2758,7 +2758,7 @@
    "heure": "19:02",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "BLUFF",
@@ -2774,7 +2774,13 @@
     "11": "LONG KE WAN",
     "12": "BERLINETTA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    5,
+    11,
+    6
+   ],
    "ordre": [
     8,
     1,
@@ -3412,7 +3418,7 @@
    "heure": "18:44",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "QUARCIA BO",
@@ -3426,7 +3432,13 @@
     "9": "BAROLO ROSSO",
     "10": "UNDER A SPELL"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    6,
+    10,
+    4
+   ],
    "ordre": [
     6,
     10,
