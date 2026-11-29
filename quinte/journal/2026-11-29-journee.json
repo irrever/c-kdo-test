@@ -587,7 +587,7 @@
    "heure": "15:50",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LOUBA",
@@ -602,7 +602,13 @@
     "10": "MISSDENUO",
     "11": "BIASCA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    10,
+    8,
+    3
+   ],
    "ordre": [
     11,
     5,
@@ -2156,7 +2162,7 @@
    "heure": "15:32",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ASTREA",
@@ -2176,7 +2182,13 @@
     "15": "OVER GROUND",
     "16": "LA ALMADIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    15,
+    12,
+    1
+   ],
    "ordre": [
     11,
     5,
@@ -2251,7 +2263,7 @@
    "heure": "16:07",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "FREGATE",
@@ -2894,7 +2906,7 @@
    "heure": "16:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "MERCURY",
@@ -4456,7 +4468,7 @@
    "heure": "16:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "HEROS D'YVEL",
