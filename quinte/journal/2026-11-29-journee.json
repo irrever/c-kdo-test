@@ -683,7 +683,7 @@
    "heure": "16:25",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "KING LANE",
@@ -2263,7 +2263,7 @@
    "heure": "16:07",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "FREGATE",
@@ -2283,7 +2283,13 @@
     "15": "GORA ERREALA",
     "16": "ROYAL NINIAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    1,
+    16,
+    13
+   ],
    "ordre": [
     2,
     8,
@@ -2906,7 +2912,7 @@
    "heure": "16:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MERCURY",
@@ -2917,7 +2923,13 @@
     "6": "ESCUDO DI MASI",
     "7": "JOSHUA KS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    3,
+    6,
+    5
+   ],
    "ordre": [
     7,
     6,
@@ -2985,7 +2997,7 @@
    "heure": "16:30",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "WILKENS RUNWAY",
@@ -2997,7 +3009,12 @@
     "7": "KINDER DU GERS",
     "8": "GHOSTRIDER STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    5,
+    1
+   ],
    "ordre": [
     2,
     5,
@@ -4468,7 +4485,7 @@
    "heure": "16:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "HEROS D'YVEL",
@@ -4481,7 +4498,13 @@
     "8": "GUERRIER CASTELETS",
     "9": "HABIT DE SOIREE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    5,
+    4,
+    7
+   ],
    "ordre": [
     6,
     8,
@@ -4556,7 +4579,7 @@
    "heure": "16:30",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "JUDYRA BOISSIERE",
