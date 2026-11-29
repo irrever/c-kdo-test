@@ -2563,7 +2563,7 @@
    "heure": "17:52",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SALSA ROSE",
@@ -2582,7 +2582,13 @@
     "14": "GOLDEN BREEZE",
     "16": "CHUNKA WAKAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    6,
+    1,
+    16,
+    4
+   ],
    "ordre": [
     1,
     10,
@@ -3205,7 +3211,7 @@
    "heure": "17:34",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "ULTRABLUE",
@@ -3222,7 +3228,13 @@
     "12": "WYANET",
     "13": "SLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    7,
+    1,
+    9
+   ],
    "ordre": [
     7,
     1,
@@ -3297,7 +3309,7 @@
    "heure": "18:09",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "GRI SIXTYSIX",
