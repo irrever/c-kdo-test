@@ -735,7 +735,7 @@
    "heure": "10:35",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "RIVAL ORDER",
@@ -753,7 +753,13 @@
     "13": "EMJAYTWENTYTHREE",
     "14": "WITH ANNIE LUCK"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    4,
+    1,
+    9
+   ],
    "ordre": [
     1,
     7,
@@ -828,7 +834,7 @@
    "heure": "11:07",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "LION HUNTER",
@@ -1279,7 +1285,7 @@
    "heure": "10:51",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JAMES D'OVAKI",
@@ -1299,7 +1305,13 @@
     "15": "JANGO BELLO",
     "16": "HARKONNEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    8,
+    12,
+    15
+   ],
    "ordre": [
     15,
     10,
