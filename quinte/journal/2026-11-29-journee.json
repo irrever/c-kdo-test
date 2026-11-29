@@ -486,7 +486,7 @@
    "heure": "15:15",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "GRAND ART",
@@ -506,7 +506,13 @@
     "15": "LOU FAST",
     "16": "THE MUST"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    15,
+    7,
+    5,
+    16
+   ],
    "ordre": [
     5,
     3,
@@ -2150,7 +2156,7 @@
    "heure": "15:32",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "ASTREA",
@@ -4354,7 +4360,7 @@
    "heure": "15:30",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "HARLEY DU CHERISAY",
@@ -4369,7 +4375,13 @@
     "12": "INJECTABLE",
     "13": "IMAGIOUS DE VANDEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    1,
+    5,
+    2,
+    4
+   ],
    "ordre": [
     1,
     13,
