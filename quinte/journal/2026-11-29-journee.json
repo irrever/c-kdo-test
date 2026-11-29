@@ -2855,7 +2855,7 @@
    "heure": "19:34",
    "distance": 3000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "LUCIO VERO",
@@ -3513,7 +3513,7 @@
    "heure": "19:18",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NEUF DU PAPE",
@@ -3529,7 +3529,13 @@
     "11": "GRAHISH CASH",
     "12": "MAGNUM STONE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    12,
+    11,
+    4,
+    9
+   ],
    "ordre": [
     1,
     11,
