@@ -2465,7 +2465,7 @@
    "heure": "17:18",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MAI DIRE MAI",
@@ -2482,7 +2482,13 @@
     "12": "ETERNEL",
     "13": "EXPERTISE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    6,
+    11,
+    4
+   ],
    "ordre": [
     3,
     6,
@@ -3101,7 +3107,7 @@
    "heure": "16:59",
    "distance": 2125,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "CRAZY GAAGAA RL",
@@ -3118,7 +3124,13 @@
     "12": "FRANCHETTO EFFE",
     "13": "JORDIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    4,
+    6,
+    2,
+    11
+   ],
    "ordre": [
     12,
     13,
@@ -3193,7 +3205,7 @@
    "heure": "17:34",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "ULTRABLUE",
