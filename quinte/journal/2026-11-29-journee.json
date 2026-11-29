@@ -834,7 +834,7 @@
    "heure": "11:07",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LION HUNTER",
@@ -852,7 +852,13 @@
     "13": "NOBLE HENRY",
     "14": "COMPULSIVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    11,
+    3,
+    4
+   ],
    "ordre": [
     11,
     10,
@@ -927,7 +933,7 @@
    "heure": "11:39",
    "distance": 1950,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "ASAALEEB",
@@ -1386,7 +1392,7 @@
    "heure": "11:23",
    "distance": 2550,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JAMAICAIN D'ORTUGE",
@@ -1405,7 +1411,13 @@
     "14": "INVICTUS NAR",
     "15": "IDEAL DE BANNES"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    15,
+    4,
+    8
+   ],
    "ordre": [
     11,
     8,
