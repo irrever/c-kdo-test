@@ -295,7 +295,7 @@
    "heure": "13:58",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "DSCHINGIS CHABI",
@@ -1834,7 +1834,7 @@
    "heure": "13:40",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "JADIS PRIOR",
@@ -1855,7 +1855,13 @@
     "16": "JUPPY UP",
     "17": "IRRATI DUEM"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    16,
+    17,
+    9,
+    4
+   ],
    "ordre": [
     14,
     8,
@@ -3930,7 +3936,7 @@
    "heure": "13:30",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NIKITA DE CHANLECY",
@@ -3948,7 +3954,13 @@
     "13": "NOBLESSE MADRIK",
     "14": "NAIADE DE MORGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    13,
+    5,
+    14
+   ],
    "ordre": [
     1,
     9,
@@ -4023,7 +4035,7 @@
    "heure": "14:00",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MAM'ZELLE GEM",
@@ -4041,7 +4053,13 @@
     "13": "MISS DE MAI",
     "14": "MILLESIME SMART"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    7,
+    10,
+    11
+   ],
    "ordre": [
     2,
     7,
