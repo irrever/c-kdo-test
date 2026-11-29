@@ -2855,7 +2855,7 @@
    "heure": "19:34",
    "distance": 3000,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LUCIO VERO",
@@ -2873,7 +2873,13 @@
     "13": "AMIRAL D'AUMONT",
     "14": "ELIOTT CHOP"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    9,
+    2,
+    10,
+    4
+   ],
    "ordre": [
     10,
     14,
@@ -3610,7 +3616,7 @@
    "heure": "19:50",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "GRI MY DREAM",
@@ -3623,7 +3629,13 @@
     "8": "WIM HAZELAAR",
     "9": "BILLY KIMBER"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    4,
+    6,
+    7
+   ],
    "ordre": [
     9,
     2,
@@ -4746,7 +4758,7 @@
    "heure": "20:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KORPER",
@@ -4765,7 +4777,13 @@
     "14": "REY RANGNAR",
     "15": "MUY SOLO AQUI"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    4,
+    12,
+    11
+   ],
    "ordre": [
     15,
     5,
