@@ -198,7 +198,7 @@
    "heure": "13:23",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NEVER MIND SIVOLA",
@@ -214,7 +214,13 @@
     "11": "ROSA BLEUE",
     "12": "NASDAQ DU SEUIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    3,
+    5,
+    11
+   ],
    "ordre": [
     2,
     9,
@@ -1228,7 +1234,7 @@
    "heure": "13:20",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "WAKEY WAKEY",
@@ -1246,7 +1252,13 @@
     "13": "IMANO",
     "14": "JACQUEMONTII"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    13,
+    14,
+    4
+   ],
    "ordre": [
     5,
     7,
@@ -1721,7 +1733,7 @@
    "heure": "13:05",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LOVE QUEEN",
@@ -1741,7 +1753,13 @@
     "15": "LUCKY DES GAUDINES",
     "16": "LASCO DES LUCAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    7,
+    3,
+    14,
+    2
+   ],
    "ordre": [
     15,
     5,
@@ -1816,7 +1834,7 @@
    "heure": "13:40",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 17,
    "noms": {
     "1": "JADIS PRIOR",
@@ -3813,7 +3831,7 @@
    "heure": "13:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NENA DES SOURCES",
@@ -3831,7 +3849,13 @@
     "13": "NEIGE HOUR",
     "14": "NOBLESSE DU ROI"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    14,
+    7,
+    12,
+    5
+   ],
    "ordre": [
     1,
     2,
@@ -3906,7 +3930,7 @@
    "heure": "13:30",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NIKITA DE CHANLECY",
