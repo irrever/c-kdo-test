@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-30",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-11-30/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-11-29T22:03:23+00:00",
+  "presse": {
+    "parier": [
+      13,
+      15,
+      5,
+      10,
+      8,
+      9,
+      14,
+      4
+    ],
+    "cinq": null,
+    "bases": [
+      13,
+      15,
+      5
+    ],
+    "outsiders": [
+      17,
+      16,
+      6,
+      11,
+      18,
+      2,
+      3,
+      1,
+      12
+    ],
+    "belles": [
+      10,
+      8,
+      9,
+      14,
+      4
+    ],
+    "delaisses": [
+      7
+    ]
+  },
+  "notre": [
+    {
+      "numero": 5,
+      "nom": "JAIFA DE L'ITON",
+      "score": 0.8029,
+      "rang": 1,
+      "p_victoire": 0.1267,
+      "p_top5": 0.5428
+    },
+    {
+      "numero": 9,
+      "nom": "JAZZ DE PADD",
+      "score": 0.6873,
+      "rang": 2,
+      "p_victoire": 0.0788,
+      "p_top5": 0.3848
+    },
+    {
+      "numero": 14,
+      "nom": "JIBI DU FRUITIER",
+      "score": 0.6843,
+      "rang": 3,
+      "p_victoire": 0.0795,
+      "p_top5": 0.3825
+    },
+    {
+      "numero": 13,
+      "nom": "JERZINHO SPORT",
+      "score": 0.6783,
+      "rang": 4,
+      "p_victoire": 0.0767,
+      "p_top5": 0.3732
+    },
+    {
+      "numero": 17,
+      "nom": "IDOLE ELDE",
+      "score": 0.6584,
+      "rang": 5,
+      "p_victoire": 0.0712,
+      "p_top5": 0.3503
+    },
+    {
+      "numero": 4,
+      "nom": "JOSS AIMEF",
+      "score": 0.6573,
+      "rang": 6,
+      "p_victoire": 0.0704,
+      "p_top5": 0.351
+    },
+    {
+      "numero": 8,
+      "nom": "JOKER GEMA",
+      "score": 0.6437,
+      "rang": 7,
+      "p_victoire": 0.0664,
+      "p_top5": 0.3348
+    },
+    {
+      "numero": 15,
+      "nom": "JANKO HAUFOR",
+      "score": 0.589,
+      "rang": 8,
+      "p_victoire": 0.0534,
+      "p_top5": 0.2747
+    },
+    {
+      "numero": 6,
+      "nom": "JUSTE SNOB",
+      "score": 0.5768,
+      "rang": 9,
+      "p_victoire": 0.0516,
+      "p_top5": 0.265
+    },
+    {
+      "numero": 16,
+      "nom": "JALIMEDE",
+      "score": 0.568,
+      "rang": 10,
+      "p_victoire": 0.0495,
+      "p_top5": 0.2584
+    },
+    {
+      "numero": 1,
+      "nom": "JASPE DU DOLLAR",
+      "score": 0.5619,
+      "rang": 11,
+      "p_victoire": 0.0486,
+      "p_top5": 0.2529
+    },
+    {
+      "numero": 3,
+      "nom": "JOYCE DES GRANGES",
+      "score": 0.5016,
+      "rang": 12,
+      "p_victoire": 0.038,
+      "p_top5": 0.204
+    },
+    {
+      "numero": 12,
+      "nom": "IN LOVE DE JIEL",
+      "score": 0.4981,
+      "rang": 13,
+      "p_victoire": 0.0377,
+      "p_top5": 0.2009
+    },
+    {
+      "numero": 10,
+      "nom": "IVOIRE DAIRPET",
+      "score": 0.4853,
+      "rang": 14,
+      "p_victoire": 0.036,
+      "p_top5": 0.1931
+    },
+    {
+      "numero": 11,
+      "nom": "IOUPY TOLLEVILLE",
+      "score": 0.4785,
+      "rang": 15,
+      "p_victoire": 0.035,
+      "p_top5": 0.1863
+    },
+    {
+      "numero": 2,
+      "nom": "IQUEM",
+      "score": 0.461,
+      "rang": 16,
+      "p_victoire": 0.0317,
+      "p_top5": 0.175
+    },
+    {
+      "numero": 18,
+      "nom": "JAPAROV LIRE",
+      "score": 0.4501,
+      "rang": 17,
+      "p_victoire": 0.0303,
+      "p_top5": 0.167
+    },
+    {
+      "numero": 7,
+      "nom": "JAVANAIS DELO",
+      "score": 0.3193,
+      "rang": 18,
+      "p_victoire": 0.0185,
+      "p_top5": 0.1034
+    }
+  ]
+}

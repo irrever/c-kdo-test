@@ -1,0 +1,235 @@
+{
+  "box": [
+    9,
+    14,
+    13,
+    17,
+    6,
+    16
+  ],
+  "top5": [
+    5,
+    9,
+    14,
+    13,
+    17
+  ],
+  "a_jouer": [
+    17,
+    6
+  ],
+  "a_eviter": [
+    5,
+    4,
+    8,
+    15,
+    10
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 5,
+      "nom": "JAIFA DE L'ITON",
+      "rang": 1,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.5428,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "JAZZ DE PADD",
+      "rang": 2,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3848,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "JIBI DU FRUITIER",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3825,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "JERZINHO SPORT",
+      "rang": 4,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3732,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 17,
+      "nom": "IDOLE ELDE",
+      "rang": 5,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3503,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "JOSS AIMEF",
+      "rang": 6,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.351,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "JOKER GEMA",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3348,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "JANKO HAUFOR",
+      "rang": 8,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2747,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "JUSTE SNOB",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.265,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "JALIMEDE",
+      "rang": 10,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2584,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "JASPE DU DOLLAR",
+      "rang": 11,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2529,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "JOYCE DES GRANGES",
+      "rang": 12,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.204,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "IN LOVE DE JIEL",
+      "rang": 13,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2009,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "IVOIRE DAIRPET",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1931,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "IOUPY TOLLEVILLE",
+      "rang": 15,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1863,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "IQUEM",
+      "rang": 16,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.175,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 18,
+      "nom": "JAPAROV LIRE",
+      "rang": 17,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.167,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "JAVANAIS DELO",
+      "rang": 18,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1034,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-11-30",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-11-29T22:03:25+00:00"
+}
