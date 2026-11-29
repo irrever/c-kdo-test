@@ -10,7 +10,7 @@
    "heure": "12:13",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MACARENA DU RIB",
@@ -23,7 +23,13 @@
     "8": "MENTION BIEN",
     "9": "BRAQUEUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    1,
+    8,
+    9
+   ],
    "ordre": [
     3,
     1,
@@ -1030,7 +1036,7 @@
    "heure": "12:15",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "AREYOUSURE",
@@ -1042,7 +1048,13 @@
     "7": "PADME",
     "8": "SHERA POP"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    7,
+    6,
+    8
+   ],
    "ordre": [
     3,
     8,
@@ -1117,7 +1129,7 @@
    "heure": "12:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "MISTER SKETCH",
@@ -1595,7 +1607,7 @@
    "heure": "12:30",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "MUTINE DE FRECA",
@@ -1616,7 +1628,13 @@
     "16": "MOODY DE VIVE",
     "17": "MALICE D'ATOUT"
    },
-   "arrivee": [],
+   "arrivee": [
+    17,
+    15,
+    4,
+    14,
+    6
+   ],
    "ordre": [
     15,
     14,
@@ -3686,7 +3704,7 @@
    "heure": "12:30",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "O'CLOCK",
@@ -3702,7 +3720,13 @@
     "11": "OASIENNE",
     "12": "OZZARO BERRY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    8,
+    4,
+    6
+   ],
    "ordre": [
     1,
     2,
