@@ -413,7 +413,7 @@
    "heure": "16:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NUSCH NOVA",
@@ -429,7 +429,13 @@
     "11": "NISSA LA BELLA",
     "12": "NONEKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    6,
+    9,
+    8
+   ],
    "ordre": [
     9,
     7,
@@ -2208,7 +2214,7 @@
    "heure": "16:32",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "KERNO QUATZ",
@@ -2221,7 +2227,13 @@
     "9": "MASINDHAL",
     "10": "MANDOKI"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    10,
+    7,
+    1
+   ],
    "ordre": [
     4,
     9,
