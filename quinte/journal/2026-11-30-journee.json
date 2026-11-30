@@ -216,7 +216,7 @@
    "heure": "15:05",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MONZA SEMILLY",
@@ -1907,7 +1907,7 @@
    "heure": "14:47",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "GOLDEN THREAD",
@@ -1922,7 +1922,13 @@
     "10": "MILS BAM'S",
     "11": "SOIREE BRESILIENNE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    8,
+    7,
+    6
+   ],
    "ordre": [
     1,
     8,
@@ -4117,7 +4123,7 @@
    "heure": "14:45",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LOULOU DU PRATEL",
@@ -4134,7 +4140,13 @@
     "12": "LIBRE A VOUS SMILE",
     "13": "LANDSBOROUGH"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    7,
+    8,
+    4,
+    6
+   ],
    "ordre": [
     9,
     4,
@@ -4209,7 +4221,7 @@
    "heure": "15:15",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 13,
    "noms": {
     "1": "LADY DE GUEHAM",
