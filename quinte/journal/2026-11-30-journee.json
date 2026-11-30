@@ -216,7 +216,7 @@
    "heure": "15:05",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MONZA SEMILLY",
@@ -235,7 +235,13 @@
     "14": "MAMZELLE D'HERIPRE",
     "15": "MONNAIE COURANTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    7,
+    13,
+    2
+   ],
    "ordre": [
     11,
     13,
@@ -310,7 +316,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "LUXELLA",
@@ -2003,7 +2009,7 @@
    "heure": "15:22",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MAGIQUE MIRAGE",
@@ -2018,7 +2024,13 @@
     "10": "MISS SAUVAGE",
     "11": "MISS CLOVIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    10,
+    2,
+    9,
+    6
+   ],
    "ordre": [
     4,
     10,
@@ -4221,7 +4233,7 @@
    "heure": "15:15",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LADY DE GUEHAM",
@@ -4238,7 +4250,13 @@
     "12": "LAURA DE CREPIN",
     "13": "LYRIDE ORLOVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    1,
+    6,
+    5,
+    2
+   ],
    "ordre": [
     6,
     11,
@@ -4313,7 +4331,7 @@
    "heure": "15:45",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "JOVIAL DE ROCK",
