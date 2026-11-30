@@ -1054,7 +1054,7 @@
    "heure": "12:39",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MIZ SWEET",
@@ -1072,7 +1072,13 @@
     "13": "NI CHAUD NI FROID",
     "14": "PALETUVIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    8,
+    11,
+    9,
+    5
+   ],
    "ordre": [
     4,
     11,
@@ -1147,7 +1153,7 @@
    "heure": "13:11",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "TAUSENDSCHON",
@@ -1587,7 +1593,7 @@
    "heure": "12:55",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NEPTUNE RAFFLES",
@@ -1601,7 +1607,13 @@
     "9": "AMERICA'S CUP",
     "10": "NIOUI NINON KARWIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    5,
+    9,
+    4
+   ],
    "ordre": [
     3,
     10,
@@ -3669,7 +3681,7 @@
    "heure": "12:45",
    "distance": 2275,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NOBLE LOVE",
@@ -3686,7 +3698,13 @@
     "12": "NARCO DE CHANLECY",
     "13": "NEVERMIND DAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    11,
+    12,
+    9
+   ],
    "ordre": [
     5,
     11,
@@ -3761,7 +3779,7 @@
    "heure": "13:15",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 16,
    "noms": {
     "1": "KEVISE BECO",
