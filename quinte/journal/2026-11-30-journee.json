@@ -856,7 +856,7 @@
    "heure": "11:35",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "TREVANION",
@@ -874,7 +874,13 @@
     "13": "TOLLEVAST",
     "14": "BE MY DREAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    2,
+    9,
+    11
+   ],
    "ordre": [
     1,
     5,
@@ -949,7 +955,7 @@
    "heure": "12:07",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "DARINICE",
@@ -1396,7 +1402,7 @@
    "heure": "11:51",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "NOUBLIPASLESFLEURS",
@@ -1407,7 +1413,13 @@
     "6": "KELLY CHIRON",
     "7": "PAR ICI LA MONNAIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    1,
+    3,
+    6
+   ],
    "ordre": [
     1,
     2,
@@ -3547,7 +3559,7 @@
    "heure": "12:15",
    "distance": 2275,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "NUMERO DU VAU",
