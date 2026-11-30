@@ -2610,7 +2610,7 @@
    "heure": "18:45",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "MARCH MADNESS",
@@ -2619,7 +2619,13 @@
     "4": "PARISIENNE",
     "5": "BODY PHYSICAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    2,
+    4,
+    3
+   ],
    "ordre": [
     3,
     1,
@@ -3197,7 +3203,7 @@
    "heure": "19:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DON'T TEMPT HARRY",
@@ -3210,7 +3216,13 @@
     "8": "MILKIN IT",
     "9": "SASSATURRA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    4,
+    5,
+    8
+   ],
    "ordre": [
     5,
     2,
