@@ -2679,7 +2679,7 @@
    "heure": "19:15",
    "distance": 2600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "MOZART DES BRIERES",
@@ -2688,7 +2688,13 @@
     "4": "LIO DE LA PLATA",
     "5": "NOVA KEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    3,
+    1,
+    5
+   ],
    "ordre": [
     4,
     3,
@@ -2742,7 +2748,7 @@
    "heure": "19:45",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "WARHOLM",
@@ -3297,7 +3303,7 @@
    "heure": "19:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "BAMI",
@@ -3311,7 +3317,13 @@
     "9": "OVERBUDGET",
     "10": "SLOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    10,
+    3,
+    7
+   ],
    "ordre": [
     9,
     1,
