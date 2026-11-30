@@ -609,7 +609,7 @@
    "heure": "17:25",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KUROKO LAUAR",
@@ -625,7 +625,13 @@
     "12": "KAZAN BEACH",
     "13": "KORIOLIS DE ZIETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    9,
+    12,
+    13,
+    1
+   ],
    "ordre": [
     13,
     8,
@@ -2314,7 +2320,7 @@
    "heure": "17:07",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ELUSIVE NELSON",
@@ -2327,7 +2333,13 @@
     "8": "ROSISSIM",
     "9": "PRINCE LOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    4,
+    6,
+    3
+   ],
    "ordre": [
     1,
     2,
@@ -2402,7 +2414,7 @@
    "heure": "17:42",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 10,
    "noms": {
     "1": "GIOVANNI GIORGIO",
@@ -2881,7 +2893,7 @@
    "heure": "17:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "CAVAN LADY",
@@ -2896,7 +2908,13 @@
     "10": "JUSTICE TIME",
     "11": "BLACK CUILLIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    8,
+    4,
+    9,
+    7
+   ],
    "ordre": [
     1,
     3,
