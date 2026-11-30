@@ -760,7 +760,7 @@
    "heure": "11:05",
    "distance": 950,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "CLAIM THE STARS",
