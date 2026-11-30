@@ -706,7 +706,7 @@
    "heure": "18:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "2": "GIUDA DI RISAIA",
@@ -727,7 +727,13 @@
     "17": "MANY DREAMS",
     "18": "MUST DE CHANLECY"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    16,
+    8,
+    15,
+    13
+   ],
    "ordre": [
     10,
     9,
@@ -2414,7 +2420,7 @@
    "heure": "17:42",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "GIOVANNI GIORGIO",
@@ -2428,7 +2434,13 @@
     "9": "MERI SIVA",
     "10": "PRINCESS ALICE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    5,
+    3,
+    2
+   ],
    "ordre": [
     5,
     1,
@@ -2989,7 +3001,7 @@
    "heure": "18:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NEPTUNE LEGEND",
@@ -3004,7 +3016,13 @@
     "10": "KIPP KELLY",
     "11": "ALAFDHAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    3,
+    11,
+    6,
+    2
+   ],
    "ordre": [
     7,
     9,
