@@ -3682,7 +3682,7 @@
    "heure": "21:30",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "SQUIFFY",
@@ -3699,7 +3699,13 @@
     "12": "PRIVATE OFFICER",
     "13": "SHIELAS WELL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    9,
+    13,
+    6,
+    5
+   ],
    "ordre": [
     4,
     11,
