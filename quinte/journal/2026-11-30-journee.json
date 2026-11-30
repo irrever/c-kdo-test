@@ -113,7 +113,7 @@
    "heure": "14:30",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MEVOILA VIVANCIERE",
@@ -135,7 +135,13 @@
     "17": "MARQUISE DARLING",
     "18": "MATINA D'ORLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    9,
+    5,
+    4,
+    8
+   ],
    "ordre": [
     7,
     8,
@@ -1353,7 +1359,7 @@
    "heure": "14:13",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "EKTOR D.A.",
@@ -1364,7 +1370,12 @@
     "6": "VALENTINA P",
     "7": "PARIS T"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    5,
+    3
+   ],
    "ordre": [
     7,
     4,
@@ -1800,7 +1811,7 @@
    "heure": "14:12",
    "distance": 3850,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MASTER BLASTER",
@@ -1815,7 +1826,13 @@
     "11": "MON BONHEUR",
     "12": "MAESTRO DU LARGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    12,
+    11,
+    2
+   ],
    "ordre": [
     3,
     6,
@@ -3999,7 +4016,7 @@
    "heure": "14:15",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MISTER DRY",
@@ -4019,7 +4036,13 @@
     "15": "MEDEE DU VIVIER",
     "16": "MISTER DU LOISIR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    12,
+    7,
+    14,
+    10
+   ],
    "ordre": [
     11,
     10,
@@ -4094,7 +4117,7 @@
    "heure": "14:45",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 13,
    "noms": {
     "1": "LOULOU DU PRATEL",
