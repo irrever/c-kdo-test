@@ -2515,7 +2515,7 @@
    "heure": "18:15",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "FRANCISCANO",
@@ -2529,7 +2529,13 @@
     "9": "TASHANKA",
     "10": "INDY B"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    1,
+    2,
+    5
+   ],
    "ordre": [
     9,
     8,
@@ -3097,7 +3103,7 @@
    "heure": "18:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ISSY'S GIFT",
@@ -3110,7 +3116,13 @@
     "8": "MISCHIEVOUS ANGEL",
     "9": "QUEEN BEE FOR YOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    2,
+    8,
+    9
+   ],
    "ordre": [
     4,
     5,
