@@ -510,7 +510,7 @@
    "heure": "16:50",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ICARE DU FAOUET",
@@ -528,7 +528,13 @@
     "13": "IKITORI",
     "14": "ROSSI GARLINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    5,
+    11,
+    3
+   ],
    "ordre": [
     1,
     12,
@@ -2308,7 +2314,7 @@
    "heure": "17:07",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "ELUSIVE NELSON",
