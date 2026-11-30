@@ -1153,7 +1153,7 @@
    "heure": "13:11",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "TAUSENDSCHON",
@@ -1171,7 +1171,13 @@
     "13": "PRINCE GEORGE",
     "14": "SAPRISTI"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    10,
+    7,
+    3
+   ],
    "ordre": [
     13,
     10,
@@ -1246,7 +1252,7 @@
    "heure": "13:43",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 10,
    "noms": {
     "1": "PRAIRIE GLORY",
@@ -1688,7 +1694,7 @@
    "heure": "13:27",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "JOURNEE D'LA FEMME",
@@ -1701,7 +1707,13 @@
     "8": "GRAFITY BAIE",
     "9": "JEMPIKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    1,
+    7,
+    9
+   ],
    "ordre": [
     1,
     2,
@@ -3779,7 +3791,7 @@
    "heure": "13:15",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KEVISE BECO",
@@ -3799,7 +3811,13 @@
     "15": "KAFU",
     "16": "KYMIJALLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    5,
+    13,
+    7,
+    12
+   ],
    "ordre": [
     12,
     13,
@@ -3874,7 +3892,7 @@
    "heure": "13:45",
    "distance": 3000,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "HAUGAIN",
