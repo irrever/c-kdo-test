@@ -3585,7 +3585,7 @@
    "heure": "21:00",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GALLANT PIONEER",
@@ -3601,7 +3601,13 @@
     "11": "COILLTEDUDEISBACK",
     "12": "MISS GOLD"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    1,
+    8,
+    5,
+    9
+   ],
    "ordre": [
     6,
     4,
