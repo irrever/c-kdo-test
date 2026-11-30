@@ -955,7 +955,7 @@
    "heure": "12:07",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "DARINICE",
@@ -973,7 +973,13 @@
     "13": "NADIE",
     "14": "NAKAMOTO"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    11,
+    8,
+    2,
+    3
+   ],
    "ordre": [
     8,
     14,
@@ -1048,7 +1054,7 @@
    "heure": "12:39",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "MIZ SWEET",
@@ -1487,7 +1493,7 @@
    "heure": "12:23",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MOSSDAM",
@@ -1500,7 +1506,13 @@
     "8": "HOUSE OF LORDS",
     "9": "YAFTAGOLD"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    7,
+    4,
+    2
+   ],
    "ordre": [
     2,
     1,
@@ -3559,7 +3571,7 @@
    "heure": "12:15",
    "distance": 2275,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NUMERO DU VAU",
@@ -3576,7 +3588,13 @@
     "12": "NEYMAR DU POTO",
     "13": "NINA DE LA COUDRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    12,
+    3,
+    13
+   ],
    "ordre": [
     4,
     3,
@@ -3651,7 +3669,7 @@
    "heure": "12:45",
    "distance": 2275,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 13,
    "noms": {
     "1": "NOBLE LOVE",
