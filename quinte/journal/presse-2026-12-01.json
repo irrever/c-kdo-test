@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-01",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-01/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-11-30T22:03:36+00:00",
+  "presse": {
+    "parier": [
+      15,
+      14,
+      10,
+      5,
+      16,
+      4,
+      3,
+      6
+    ],
+    "cinq": null,
+    "bases": [
+      15,
+      14,
+      10
+    ],
+    "outsiders": [
+      9,
+      17,
+      13,
+      7,
+      1,
+      12,
+      8
+    ],
+    "belles": [
+      5,
+      16,
+      4,
+      3,
+      6
+    ],
+    "delaisses": [
+      2,
+      11,
+      18
+    ]
+  },
+  "notre": [
+    {
+      "numero": 15,
+      "nom": "HORUS DE VAL",
+      "score": 0.7217,
+      "rang": 1,
+      "p_victoire": 0.1144,
+      "p_top5": 0.5042
+    },
+    {
+      "numero": 5,
+      "nom": "HYPER HAUFOR",
+      "score": 0.6739,
+      "rang": 2,
+      "p_victoire": 0.0931,
+      "p_top5": 0.4369
+    },
+    {
+      "numero": 10,
+      "nom": "HEAVEN D'ECAJEUL",
+      "score": 0.6481,
+      "rang": 3,
+      "p_victoire": 0.0857,
+      "p_top5": 0.4036
+    },
+    {
+      "numero": 14,
+      "nom": "HELLO DE LOIRON",
+      "score": 0.6282,
+      "rang": 4,
+      "p_victoire": 0.0785,
+      "p_top5": 0.3793
+    },
+    {
+      "numero": 6,
+      "nom": "GRANIT PACO",
+      "score": 0.5765,
+      "rang": 5,
+      "p_victoire": 0.0639,
+      "p_top5": 0.3185
+    },
+    {
+      "numero": 8,
+      "nom": "GHOST DE BEAULIEU",
+      "score": 0.5651,
+      "rang": 6,
+      "p_victoire": 0.0606,
+      "p_top5": 0.3086
+    },
+    {
+      "numero": 17,
+      "nom": "GITANO JACK",
+      "score": 0.5367,
+      "rang": 7,
+      "p_victoire": 0.0535,
+      "p_top5": 0.2801
+    },
+    {
+      "numero": 3,
+      "nom": "HALTO MESSI",
+      "score": 0.5313,
+      "rang": 8,
+      "p_victoire": 0.0535,
+      "p_top5": 0.272
+    },
+    {
+      "numero": 1,
+      "nom": "HODE DE LA VRONDE",
+      "score": 0.513,
+      "rang": 9,
+      "p_victoire": 0.0491,
+      "p_top5": 0.2553
+    },
+    {
+      "numero": 18,
+      "nom": "HIPPOMENE QUESNOT",
+      "score": 0.5061,
+      "rang": 10,
+      "p_victoire": 0.0488,
+      "p_top5": 0.251
+    },
+    {
+      "numero": 9,
+      "nom": "GRANTCHESTER",
+      "score": 0.4987,
+      "rang": 11,
+      "p_victoire": 0.0468,
+      "p_top5": 0.245
+    },
+    {
+      "numero": 4,
+      "nom": "HORSE DE GRAMMONT",
+      "score": 0.4951,
+      "rang": 12,
+      "p_victoire": 0.0462,
+      "p_top5": 0.2415
+    },
+    {
+      "numero": 13,
+      "nom": "HAPPY ATOUT",
+      "score": 0.47,
+      "rang": 13,
+      "p_victoire": 0.0422,
+      "p_top5": 0.2214
+    },
+    {
+      "numero": 7,
+      "nom": "GOLD DE CHIMAY",
+      "score": 0.4692,
+      "rang": 14,
+      "p_victoire": 0.0419,
+      "p_top5": 0.2214
+    },
+    {
+      "numero": 12,
+      "nom": "HILTON DU HOULET",
+      "score": 0.4362,
+      "rang": 15,
+      "p_victoire": 0.037,
+      "p_top5": 0.1948
+    },
+    {
+      "numero": 2,
+      "nom": "HOKITOLOVE",
+      "score": 0.4293,
+      "rang": 16,
+      "p_victoire": 0.0347,
+      "p_top5": 0.1898
+    },
+    {
+      "numero": 16,
+      "nom": "HOUPETTE ROSE",
+      "score": 0.4017,
+      "rang": 17,
+      "p_victoire": 0.031,
+      "p_top5": 0.1706
+    },
+    {
+      "numero": 11,
+      "nom": "HELALI DE MONTCEAU",
+      "score": 0.2717,
+      "rang": 18,
+      "p_victoire": 0.0191,
+      "p_top5": 0.1059
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-01",
+ "retroactif": false,
+ "fige_le": "2026-11-30T22:03:40",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 15,
+   "nom": "HORUS DE VAL",
+   "score": 0.7217452562985712,
+   "p_victoire": 0.114435,
+   "p_top3": 0.323185,
+   "p_top5": 0.504235
+  },
+  {
+   "numero": 5,
+   "nom": "HYPER HAUFOR",
+   "score": 0.673911802907042,
+   "p_victoire": 0.093095,
+   "p_top3": 0.27136,
+   "p_top5": 0.43692
+  },
+  {
+   "numero": 10,
+   "nom": "HEAVEN D'ECAJEUL",
+   "score": 0.6480587412212003,
+   "p_victoire": 0.0857,
+   "p_top3": 0.24883,
+   "p_top5": 0.40361
+  },
+  {
+   "numero": 14,
+   "nom": "HELLO DE LOIRON",
+   "score": 0.6281777802387547,
+   "p_victoire": 0.078465,
+   "p_top3": 0.231705,
+   "p_top5": 0.379325
+  },
+  {
+   "numero": 6,
+   "nom": "GRANIT PACO",
+   "score": 0.5765460893834042,
+   "p_victoire": 0.063925,
+   "p_top3": 0.19139,
+   "p_top5": 0.31853
+  },
+  {
+   "numero": 8,
+   "nom": "GHOST DE BEAULIEU",
+   "score": 0.5651235048829838,
+   "p_victoire": 0.060555,
+   "p_top3": 0.184435,
+   "p_top5": 0.308625
+  },
+  {
+   "numero": 17,
+   "nom": "GITANO JACK",
+   "score": 0.5367198291203484,
+   "p_victoire": 0.05352,
+   "p_top3": 0.16516,
+   "p_top5": 0.28006
+  },
+  {
+   "numero": 3,
+   "nom": "HALTO MESSI",
+   "score": 0.531340117982327,
+   "p_victoire": 0.05351,
+   "p_top3": 0.161215,
+   "p_top5": 0.27197
+  },
+  {
+   "numero": 1,
+   "nom": "HODE DE LA VRONDE",
+   "score": 0.5130136840628605,
+   "p_victoire": 0.049075,
+   "p_top3": 0.15043,
+   "p_top5": 0.255295
+  },
+  {
+   "numero": 18,
+   "nom": "HIPPOMENE QUESNOT",
+   "score": 0.5061125857012683,
+   "p_victoire": 0.04884,
+   "p_top3": 0.148675,
+   "p_top5": 0.25098
+  },
+  {
+   "numero": 9,
+   "nom": "GRANTCHESTER",
+   "score": 0.49868664962923503,
+   "p_victoire": 0.04679,
+   "p_top3": 0.143415,
+   "p_top5": 0.244995
+  },
+  {
+   "numero": 4,
+   "nom": "HORSE DE GRAMMONT",
+   "score": 0.4950641965383278,
+   "p_victoire": 0.04624,
+   "p_top3": 0.14203,
+   "p_top5": 0.241485
+  },
+  {
+   "numero": 13,
+   "nom": "HAPPY ATOUT",
+   "score": 0.4699689274311156,
+   "p_victoire": 0.04217,
+   "p_top3": 0.129445,
+   "p_top5": 0.22142
+  },
+  {
+   "numero": 7,
+   "nom": "GOLD DE CHIMAY",
+   "score": 0.4691641791080732,
+   "p_victoire": 0.041905,
+   "p_top3": 0.129495,
+   "p_top5": 0.221375
+  },
+  {
+   "numero": 12,
+   "nom": "HILTON DU HOULET",
+   "score": 0.43622105937004135,
+   "p_victoire": 0.03697,
+   "p_top3": 0.113145,
+   "p_top5": 0.19481
+  },
+  {
+   "numero": 2,
+   "nom": "HOKITOLOVE",
+   "score": 0.42927929572702345,
+   "p_victoire": 0.034665,
+   "p_top3": 0.10883,
+   "p_top5": 0.189815
+  },
+  {
+   "numero": 16,
+   "nom": "HOUPETTE ROSE",
+   "score": 0.4017147474528597,
+   "p_victoire": 0.031045,
+   "p_top3": 0.097395,
+   "p_top5": 0.170605
+  },
+  {
+   "numero": 11,
+   "nom": "HELALI DE MONTCEAU",
+   "score": 0.271651069895124,
+   "p_victoire": 0.019095,
+   "p_top3": 0.05986,
+   "p_top5": 0.105945
+  }
+ ],
+ "ordre_predit": [
+  15,
+  5,
+  10,
+  14,
+  6
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     15,
+     5,
+     10
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00752,
+    "par_combinaison": 0.00752
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.025495,
+    "par_combinaison": 0.00637375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.051725,
+    "par_combinaison": 0.0051725
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.087295,
+    "par_combinaison": 0.00436475
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.003345,
+    "par_combinaison": 0.003345
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.01196,
+    "par_combinaison": 0.002392
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.02813,
+    "par_combinaison": 0.0018753333333333332
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8,
+     17
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.051995,
+    "par_combinaison": 0.0014855714285714285
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00159,
+    "par_combinaison": 0.00159
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.006785,
+    "par_combinaison": 0.0011308333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8,
+     17
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.017185,
+    "par_combinaison": 0.0008183333333333332
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8,
+     17,
+     3
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.036085,
+    "par_combinaison": 0.000644375
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     15,
+     5,
+     10,
+     14,
+     6,
+     8,
+     17,
+     3,
+     1
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.06495,
+    "par_combinaison": 0.0005154761904761904
+   }
+  ]
+ }
+}

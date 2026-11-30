@@ -1,0 +1,236 @@
+{
+  "box": [
+    10,
+    6,
+    8,
+    1,
+    18,
+    17
+  ],
+  "top5": [
+    15,
+    5,
+    10,
+    14,
+    6
+  ],
+  "a_jouer": [
+    8,
+    1,
+    18
+  ],
+  "a_eviter": [
+    15,
+    5,
+    14,
+    4,
+    16
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 15,
+      "nom": "HORUS DE VAL",
+      "rang": 1,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.5042,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "HYPER HAUFOR",
+      "rang": 2,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4369,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "HEAVEN D'ECAJEUL",
+      "rang": 3,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4036,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "HELLO DE LOIRON",
+      "rang": 4,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3793,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "GRANIT PACO",
+      "rang": 5,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3185,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "GHOST DE BEAULIEU",
+      "rang": 6,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3086,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 17,
+      "nom": "GITANO JACK",
+      "rang": 7,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.2801,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "HALTO MESSI",
+      "rang": 8,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.272,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "HODE DE LA VRONDE",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2553,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 18,
+      "nom": "HIPPOMENE QUESNOT",
+      "rang": 10,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.251,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "GRANTCHESTER",
+      "rang": 11,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.245,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "HORSE DE GRAMMONT",
+      "rang": 12,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2415,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "HAPPY ATOUT",
+      "rang": 13,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2214,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "GOLD DE CHIMAY",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2214,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "HILTON DU HOULET",
+      "rang": 15,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1948,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "HOKITOLOVE",
+      "rang": 16,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1898,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "HOUPETTE ROSE",
+      "rang": 17,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1706,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "HELALI DE MONTCEAU",
+      "rang": 18,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1059,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-01",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-11-30T22:03:38+00:00"
+}
