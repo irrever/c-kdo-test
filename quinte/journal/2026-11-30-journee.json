@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "JASPE DU DOLLAR",
@@ -32,7 +32,13 @@
     "17": "IDOLE ELDE",
     "18": "JAPAROV LIRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    10,
+    14,
+    17,
+    2
+   ],
    "ordre": [
     5,
     9,
@@ -1252,7 +1258,7 @@
    "heure": "13:43",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PRAIRIE GLORY",
@@ -1266,7 +1272,13 @@
     "9": "MAGIC VATI",
     "10": "TANINKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    1,
+    2,
+    9
+   ],
    "ordre": [
     4,
     1,
@@ -1341,7 +1353,7 @@
    "heure": "14:13",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 7,
    "noms": {
     "1": "EKTOR D.A.",
@@ -1788,7 +1800,7 @@
    "heure": "14:12",
    "distance": 3850,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "MASTER BLASTER",
@@ -3892,7 +3904,7 @@
    "heure": "13:45",
    "distance": 3000,
    "discipline": "Monté",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "HAUGAIN",
@@ -3906,7 +3918,13 @@
     "9": "HEAVEN JULRY",
     "10": "JANGO DU THANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    5,
+    6,
+    4
+   ],
    "ordre": [
     8,
     10,
@@ -3981,7 +3999,7 @@
    "heure": "14:15",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "MISTER DRY",
