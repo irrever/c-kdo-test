@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "HODE DE LA VRONDE",
@@ -32,7 +32,13 @@
     "17": "GITANO JACK",
     "18": "HIPPOMENE QUESNOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    10,
+    11,
+    6,
+    2
+   ],
    "ordre": [
     15,
     5,
@@ -1613,7 +1619,7 @@
    "heure": "14:12",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "WILLY WONKA STEEL",
