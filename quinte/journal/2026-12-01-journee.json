@@ -3396,7 +3396,7 @@
    "heure": "22:45",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NANOU D'ERPION",
@@ -3409,7 +3409,13 @@
     "8": "UNA MAE BOLETS",
     "9": "UCARDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    8,
+    7,
+    1
+   ],
    "ordre": [
     8,
     5,
