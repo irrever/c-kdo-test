@@ -850,7 +850,7 @@
    "heure": "11:35",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NARCIS DURAN",
@@ -866,7 +866,13 @@
     "11": "L'ENCANT ROYAL GF",
     "12": "NEU DE LADIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    3,
+    4,
+    9
+   ],
    "ordre": [
     1,
     9,
@@ -941,7 +947,7 @@
    "heure": "12:07",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "LUCANA D'ESCAFI",
@@ -1211,7 +1217,7 @@
    "heure": "11:51",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "LAETIBEY",
@@ -1223,7 +1229,13 @@
     "7": "GOLDEN RHAPSODIE",
     "8": "KITTEN'S PRIDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    8,
+    5,
+    2
+   ],
    "ordre": [
     1,
     6,
