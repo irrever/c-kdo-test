@@ -599,7 +599,7 @@
    "heure": "17:25",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LUXE D'ERABLE",
@@ -618,7 +618,13 @@
     "14": "LOVE KILLS",
     "15": "LOCO FLIGNY"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    9,
+    4,
+    1,
+    15
+   ],
    "ordre": [
     14,
     12,
@@ -2031,7 +2037,7 @@
    "heure": "17:07",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "2": "SBAMBAI",
@@ -2045,7 +2051,13 @@
     "11": "WESTMINSTER FLASH",
     "12": "PINS AND NEEDLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    3,
+    5,
+    9
+   ],
    "ordre": [
     6,
     12,
