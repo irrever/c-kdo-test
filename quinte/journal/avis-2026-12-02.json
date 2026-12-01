@@ -1,0 +1,211 @@
+{
+  "box": [
+    14,
+    12,
+    1,
+    10,
+    6,
+    3
+  ],
+  "top5": [
+    14,
+    12,
+    1,
+    10,
+    13
+  ],
+  "a_jouer": [
+    12
+  ],
+  "a_eviter": [
+    13,
+    2,
+    9,
+    7
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 14,
+      "nom": "HER CHRISTOPHER",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5454,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "WHEELER",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4924,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "JOHNNY HAMMER",
+      "rang": 3,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.436,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "EAST GREY",
+      "rang": 4,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3858,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "HERMES WOOD",
+      "rang": 5,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.366,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "QUIET KING",
+      "rang": 6,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3431,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "ZELMAN",
+      "rang": 7,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3102,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "MORPHEWAN",
+      "rang": 8,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2978,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "BOTICELLI",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2918,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "METS LE FEU",
+      "rang": 10,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.289,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "OLYMPIC GOAL",
+      "rang": 11,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2463,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "INGEBORG",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2146,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "OPALUS ROAD",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2109,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "AL MAX",
+      "rang": 14,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2018,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "FAST RAAJ",
+      "rang": 15,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1865,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "GUILLERETTE",
+      "rang": 16,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1826,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-02",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-01T22:03:43+00:00"
+}

@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-02",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-02/R1/C1",
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-01T22:03:40+00:00",
+  "presse": {
+    "parier": [
+      10,
+      2,
+      7,
+      14,
+      13,
+      9,
+      6,
+      5
+    ],
+    "cinq": null,
+    "bases": [
+      10,
+      2,
+      7
+    ],
+    "outsiders": [
+      3,
+      1,
+      4,
+      12,
+      15,
+      11,
+      16,
+      8
+    ],
+    "belles": [
+      14,
+      13,
+      9,
+      6,
+      5
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 14,
+      "nom": "HER CHRISTOPHER",
+      "score": 0.7489,
+      "rang": 1,
+      "p_victoire": 0.1248,
+      "p_top5": 0.5454
+    },
+    {
+      "numero": 12,
+      "nom": "WHEELER",
+      "score": 0.7132,
+      "rang": 2,
+      "p_victoire": 0.1071,
+      "p_top5": 0.4924
+    },
+    {
+      "numero": 1,
+      "nom": "JOHNNY HAMMER",
+      "score": 0.6719,
+      "rang": 3,
+      "p_victoire": 0.0919,
+      "p_top5": 0.436
+    },
+    {
+      "numero": 10,
+      "nom": "EAST GREY",
+      "score": 0.6313,
+      "rang": 4,
+      "p_victoire": 0.0786,
+      "p_top5": 0.3858
+    },
+    {
+      "numero": 13,
+      "nom": "HERMES WOOD",
+      "score": 0.6165,
+      "rang": 5,
+      "p_victoire": 0.0734,
+      "p_top5": 0.366
+    },
+    {
+      "numero": 2,
+      "nom": "QUIET KING",
+      "score": 0.5962,
+      "rang": 6,
+      "p_victoire": 0.0665,
+      "p_top5": 0.3431
+    },
+    {
+      "numero": 6,
+      "nom": "ZELMAN",
+      "score": 0.5673,
+      "rang": 7,
+      "p_victoire": 0.0604,
+      "p_top5": 0.3102
+    },
+    {
+      "numero": 3,
+      "nom": "MORPHEWAN",
+      "score": 0.556,
+      "rang": 8,
+      "p_victoire": 0.0575,
+      "p_top5": 0.2978
+    },
+    {
+      "numero": 5,
+      "nom": "BOTICELLI",
+      "score": 0.549,
+      "rang": 9,
+      "p_victoire": 0.0562,
+      "p_top5": 0.2918
+    },
+    {
+      "numero": 15,
+      "nom": "METS LE FEU",
+      "score": 0.5445,
+      "rang": 10,
+      "p_victoire": 0.0554,
+      "p_top5": 0.289
+    },
+    {
+      "numero": 8,
+      "nom": "OLYMPIC GOAL",
+      "score": 0.4986,
+      "rang": 11,
+      "p_victoire": 0.046,
+      "p_top5": 0.2463
+    },
+    {
+      "numero": 16,
+      "nom": "INGEBORG",
+      "score": 0.4605,
+      "rang": 12,
+      "p_victoire": 0.0398,
+      "p_top5": 0.2146
+    },
+    {
+      "numero": 9,
+      "nom": "OPALUS ROAD",
+      "score": 0.4564,
+      "rang": 13,
+      "p_victoire": 0.0394,
+      "p_top5": 0.2109
+    },
+    {
+      "numero": 4,
+      "nom": "AL MAX",
+      "score": 0.445,
+      "rang": 14,
+      "p_victoire": 0.0364,
+      "p_top5": 0.2018
+    },
+    {
+      "numero": 7,
+      "nom": "FAST RAAJ",
+      "score": 0.4203,
+      "rang": 15,
+      "p_victoire": 0.0335,
+      "p_top5": 0.1865
+    },
+    {
+      "numero": 11,
+      "nom": "GUILLERETTE",
+      "score": 0.4197,
+      "rang": 16,
+      "p_victoire": 0.033,
+      "p_top5": 0.1826
+    }
+  ]
+}
