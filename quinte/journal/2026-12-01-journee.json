@@ -753,7 +753,7 @@
    "heure": "11:10",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "2": "NUREDDUNA SES",
@@ -769,7 +769,13 @@
     "12": "LOUSTIC",
     "13": "LODYSEAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    11,
+    5,
+    7,
+    9
+   ],
    "ordre": [
     8,
     10,
@@ -844,7 +850,7 @@
    "heure": "11:35",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "NARCIS DURAN",
