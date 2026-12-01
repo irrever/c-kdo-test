@@ -2333,7 +2333,7 @@
    "heure": "18:55",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ISCREAMFORICECREAM",
@@ -2349,7 +2349,13 @@
     "11": "CHARISMATIC CHICK",
     "12": "AUDELADESETOILES"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    5,
+    8,
+    1
+   ],
    "ordre": [
     9,
     6,
@@ -2605,7 +2611,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LELFEST DES AULNIS",
@@ -2622,7 +2628,13 @@
     "12": "LIVE UP STAR",
     "13": "KUIZZ D'AGENVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    13,
+    1,
+    11
+   ],
    "ordre": [
     5,
     9,
@@ -2697,7 +2709,7 @@
    "heure": "19:11",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "LILI DU SOLEIL",
