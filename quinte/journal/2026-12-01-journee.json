@@ -211,7 +211,7 @@
    "heure": "15:05",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "OLOROSO",
@@ -225,7 +225,13 @@
     "9": "OLERON SEVEN",
     "10": "OTHELO DE LA LONDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    3,
+    8,
+    4
+   ],
    "ordre": [
     7,
     10,
@@ -300,7 +306,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "LOUSTIC DES MACE",
@@ -1823,7 +1829,7 @@
    "heure": "15:22",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KING MOTIF",
@@ -1842,7 +1848,13 @@
     "14": "MAHJOUBA",
     "15": "MAJESTIC HILL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    14,
+    3,
+    15
+   ],
    "ordre": [
     8,
     1,
