@@ -3207,7 +3207,7 @@
    "heure": "21:45",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MYRTHE DES BOIS",
@@ -3219,7 +3219,13 @@
     "7": "JAMESON K.W.",
     "8": "POLIEN DE LILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    8,
+    7,
+    2
+   ],
    "ordre": [
     4,
     7,
