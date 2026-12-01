@@ -3016,7 +3016,7 @@
    "heure": "20:40",
    "distance": 2840,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "POPPING RENKA",
@@ -3031,7 +3031,13 @@
     "10": "NOBLE NOVEMBER",
     "11": "KISMIE JOKE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    7,
+    5,
+    8,
+    6
+   ],
    "ordre": [
     5,
     1,
