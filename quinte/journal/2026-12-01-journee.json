@@ -502,7 +502,7 @@
    "heure": "16:50",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ROCKY OASIS",
@@ -518,7 +518,13 @@
     "11": "KIKI AND CO",
     "12": "KEPI ROUGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    9,
+    7,
+    5,
+    3
+   ],
    "ordre": [
     12,
     3,
@@ -1983,7 +1989,7 @@
    "heure": "16:32",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "TZARAKOVA",
@@ -2003,7 +2009,13 @@
     "15": "ANCESTRAL PASS",
     "16": "IDONOTWANT"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    1,
+    6,
+    16,
+    12
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -2019,7 +2031,7 @@
    "heure": "17:07",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "2": "SBAMBAI",
