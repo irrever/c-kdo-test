@@ -3112,7 +3112,7 @@
    "heure": "21:15",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LADY GES",
@@ -3126,7 +3126,13 @@
     "9": "LUCKY DELCO",
     "10": "RONNY D'HOEVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    6,
+    3,
+    2
+   ],
    "ordre": [
     3,
     8,
