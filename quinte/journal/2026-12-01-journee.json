@@ -2430,7 +2430,7 @@
    "heure": "19:27",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "ROCAMBOLESQUE",
@@ -2709,7 +2709,7 @@
    "heure": "19:11",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LILI DU SOLEIL",
@@ -2725,7 +2725,13 @@
     "11": "KREOLE LADY",
     "12": "LOUVAIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    12,
+    11,
+    10
+   ],
    "ordre": [
     1,
     8,
