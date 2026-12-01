@@ -306,7 +306,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LOUSTIC DES MACE",
@@ -321,7 +321,13 @@
     "10": "L'ORIGINAL",
     "11": "LUIGI KALOUMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    10,
+    4,
+    8,
+    3
+   ],
    "ordre": [
     8,
     10,
@@ -1929,7 +1935,7 @@
    "heure": "15:57",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "DANILO",
@@ -1949,7 +1955,13 @@
     "15": "GIO TITAN",
     "16": "VICINIUS ESTRELA"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    13,
+    6,
+    3,
+    10
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
