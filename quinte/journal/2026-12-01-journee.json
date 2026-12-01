@@ -947,7 +947,7 @@
    "heure": "12:07",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LUCANA D'ESCAFI",
@@ -964,7 +964,13 @@
     "12": "JENTY A",
     "13": "LARAMIE ATAC"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
    "ordre": [
     11,
     7,
@@ -1039,7 +1045,7 @@
    "heure": "12:39",
    "distance": 1650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "GOWEN CHALEONNAIS",
@@ -1310,7 +1316,7 @@
    "heure": "12:23",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SIYOUKING",
@@ -1324,7 +1330,13 @@
     "9": "IRBIS",
     "10": "SIR WALTER"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    10,
+    2,
+    8
+   ],
    "ordre": [
     2,
     8,
