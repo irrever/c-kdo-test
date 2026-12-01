@@ -113,7 +113,7 @@
    "heure": "14:30",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NOBILIS D'EP",
@@ -130,7 +130,13 @@
     "12": "NOT SKY",
     "13": "NINO D'AMOUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    8,
+    6,
+    2
+   ],
    "ordre": [
     7,
     12,
@@ -1619,7 +1625,7 @@
    "heure": "14:12",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "WILLY WONKA STEEL",
@@ -1636,7 +1642,13 @@
     "12": "WARRIOR GAMES",
     "13": "PRISCA AS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    9,
+    6,
+    3
+   ],
    "ordre": [
     3,
     11,
