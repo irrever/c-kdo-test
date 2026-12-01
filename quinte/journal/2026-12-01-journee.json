@@ -402,7 +402,7 @@
    "heure": "16:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NABUCA",
@@ -421,7 +421,13 @@
     "14": "NYMPHE DAXEL",
     "15": "NEUILLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    10,
+    6,
+    15,
+    7
+   ],
    "ordre": [
     14,
     13,
@@ -1977,7 +1983,7 @@
    "heure": "16:32",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "TZARAKOVA",
