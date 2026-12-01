@@ -3300,7 +3300,7 @@
    "heure": "22:15",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "RAPIDO BELLO",
@@ -3315,7 +3315,13 @@
     "10": "POULIN D'OR SH",
     "11": "ETTORE ROSS"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    6,
+    2,
+    9
+   ],
    "ordre": [
     1,
     10,
