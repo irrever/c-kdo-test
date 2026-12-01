@@ -1045,7 +1045,7 @@
    "heure": "12:39",
    "distance": 1650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GOWEN CHALEONNAIS",
@@ -1057,7 +1057,13 @@
     "7": "GAMIN DE MAHEY",
     "8": "JACK FOULONIERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    8,
+    2,
+    1
+   ],
    "ordre": [
     6,
     8,
@@ -1132,7 +1138,7 @@
    "heure": "13:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "JAMAICA VERDERIE",
@@ -1411,7 +1417,7 @@
    "heure": "12:55",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "STARECTO",
@@ -1423,7 +1429,13 @@
     "7": "MR RIEM",
     "8": "MR HARPIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    7,
+    3,
+    2
+   ],
    "ordre": [
     2,
     6,
