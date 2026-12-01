@@ -2430,7 +2430,7 @@
    "heure": "19:27",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ROCAMBOLESQUE",
@@ -2446,7 +2446,13 @@
     "11": "SENECHALE",
     "12": "ZIPPERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    7,
+    2,
+    4,
+    6
+   ],
    "ordre": [
     12,
     1,
@@ -2521,7 +2527,7 @@
    "heure": "19:59",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "ASTERALE",
@@ -2806,7 +2812,7 @@
    "heure": "19:43",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ONA TER PUTTEN",
@@ -2822,7 +2828,13 @@
     "11": "MYSTERY S",
     "12": "OLSMOBILE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    1,
+    9,
+    2
+   ],
    "ordre": [
     5,
     7,
