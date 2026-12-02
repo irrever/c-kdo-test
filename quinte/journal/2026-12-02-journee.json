@@ -469,7 +469,7 @@
    "heure": "16:50",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "ATANASIO",
@@ -486,7 +486,13 @@
     "12": "ANTINEA",
     "13": "SIN CITY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    2,
+    9,
+    13
+   ],
    "ordre": [
     9,
     7,
@@ -2496,7 +2502,7 @@
    "heure": "17:07",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MILA CAAL",
