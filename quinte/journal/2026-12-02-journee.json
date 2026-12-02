@@ -3557,7 +3557,7 @@
    "heure": "20:15",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ITO",
@@ -3571,7 +3571,13 @@
     "9": "ALADIN",
     "10": "HERALDIQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    5,
+    10,
+    2
+   ],
    "ordre": [
     8,
     1,
@@ -3646,7 +3652,7 @@
    "heure": "20:45",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "JAGUAR DREAM",
@@ -4289,7 +4295,7 @@
    "heure": "20:13",
    "distance": 2640,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LOVER BOY",
@@ -4303,7 +4309,13 @@
     "9": "LEANDRO WIBB",
     "10": "LITTLE EVA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    9,
+    10,
+    7
+   ],
    "ordre": [
     2,
     8,
@@ -4378,7 +4390,7 @@
    "heure": "20:41",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "QULE STING",
