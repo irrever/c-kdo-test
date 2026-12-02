@@ -816,7 +816,7 @@
    "heure": "12:25",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "FLEUR DE VIE",
@@ -832,7 +832,13 @@
     "11": "DAME ST ELOI",
     "12": "INTESA DEI GRIF"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    9,
+    4,
+    8,
+    2
+   ],
    "ordre": [
     2,
     8,
@@ -1455,7 +1461,7 @@
    "heure": "12:10",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "APOLAR FIGHTER",
@@ -1471,7 +1477,13 @@
     "11": "KASA PAPA",
     "12": "WINDICATOR FAMILY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    6,
+    3,
+    2
+   ],
    "ordre": [
     6,
     9,
@@ -1546,7 +1558,7 @@
    "heure": "12:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "LUCKY MCQUEEN",
