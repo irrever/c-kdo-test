@@ -3747,7 +3747,7 @@
    "heure": "21:15",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ROMERO",
@@ -3761,7 +3761,13 @@
     "9": "HOWINGS ELECTRA",
     "10": "IDEFIX NEW YORK"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    2,
+    3,
+    5,
+    1
+   ],
    "ordre": [
     9,
     6,
@@ -4590,7 +4596,7 @@
    "heure": "21:26",
    "distance": 1640,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GLOBAL GLADIATOR",
@@ -4606,7 +4612,13 @@
     "11": "SPEEDY HARD VICANE",
     "12": "EXPRESS LOVE D.E."
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    2,
+    12,
+    6
+   ],
    "ordre": [
     6,
     5,
@@ -4769,7 +4781,7 @@
    "heure": "21:30",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "OSCURO Y SALVAJE",
@@ -4782,7 +4794,13 @@
     "8": "KAPU",
     "9": "PEGASUS FANTASIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    6,
+    4,
+    8,
+    1
+   ],
    "ordre": [
     6,
     8,
