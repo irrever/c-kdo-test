@@ -2808,7 +2808,7 @@
    "heure": "18:55",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "MACKMAHCATH",
@@ -2829,7 +2829,13 @@
     "16": "MERCATO MESLOIS",
     "17": "MILLESIME GRIFF"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    17,
+    5,
+    1,
+    12
+   ],
    "ordre": [
     2,
     5,
@@ -3250,7 +3256,7 @@
    "heure": "18:37",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "PALJAS VRYENESSE",
@@ -3266,7 +3272,13 @@
     "11": "GUYA DI GIRIFALCO (IT)",
     "12": "SARMAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    12,
+    6,
+    1
+   ],
    "ordre": [
     2,
     7,
@@ -3341,7 +3353,7 @@
    "heure": "19:11",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "ILTONN STRYCK",
@@ -3882,7 +3894,7 @@
    "heure": "18:39",
    "distance": 1640,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "XANTHIS KYLIE",
@@ -3895,7 +3907,13 @@
     "8": "FEARLESS FLIER",
     "9": "SONESTA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    9,
+    6,
+    4
+   ],
    "ordre": [
     5,
     9,
@@ -3970,7 +3988,7 @@
    "heure": "19:03",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "GENIUS LOCI",
@@ -3984,7 +4002,13 @@
     "9": "LAMARU SPEED",
     "10": "I'M A BAD BOY"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    3,
+    6,
+    7,
+    2
+   ],
    "ordre": [
     2,
     4,
