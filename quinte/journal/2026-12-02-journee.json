@@ -371,7 +371,7 @@
    "heure": "16:15",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "POLMINHAC",
@@ -388,7 +388,13 @@
     "12": "HEY MAN",
     "13": "YASHAN FAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    3,
+    5,
+    4,
+    9
+   ],
    "ordre": [
     10,
     4,
@@ -2390,7 +2396,7 @@
    "heure": "16:32",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NAUTILUS DES PRES",
@@ -2409,7 +2415,13 @@
     "14": "NASH",
     "15": "NECK OUEST"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    9,
+    13,
+    11
+   ],
    "ordre": [
     13,
     14,
