@@ -4978,7 +4978,7 @@
    "heure": "22:30",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "VOLTURI",
@@ -4993,7 +4993,13 @@
     "10": "CRAZY HORSE",
     "11": "FROZEN STORM"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    3,
+    11,
+    8
+   ],
    "ordre": [
     4,
     3,
@@ -5068,7 +5074,7 @@
    "heure": "23:00",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "TE QUIERO TODAVIA",
