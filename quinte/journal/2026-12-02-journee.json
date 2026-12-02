@@ -1009,7 +1009,7 @@
    "heure": "13:27",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "VOL D'ARGENT",
@@ -1024,7 +1024,13 @@
     "11": "LEANDRO NONANTAIS",
     "12": "LINDA SLIDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    11,
+    7,
+    3
+   ],
    "ordre": [
     7,
     6,
@@ -1661,7 +1667,7 @@
    "heure": "13:10",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "DOUBLE WIN",
@@ -1677,7 +1683,13 @@
     "11": "PRESIDENT PEGASUS",
     "12": "POLAR PATCH"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    10,
+    9,
+    12,
+    11
+   ],
    "ordre": [
     8,
     3,
@@ -1752,7 +1764,7 @@
    "heure": "13:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "ARGENTO OCEAN",
