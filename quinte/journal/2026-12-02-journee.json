@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JOHNNY HAMMER",
@@ -30,7 +30,13 @@
     "15": "METS LE FEU",
     "16": "INGEBORG"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    15,
+    3,
+    14
+   ],
    "ordre": [
     14,
     12,
@@ -1105,7 +1111,7 @@
    "heure": "14:12",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "ILLAHO",
@@ -1764,7 +1770,7 @@
    "heure": "13:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ARGENTO OCEAN",
@@ -1780,7 +1786,13 @@
     "11": "PHOENIX LIGHT",
     "12": "PODIUM"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    2,
+    12,
+    6
+   ],
    "ordre": [
     3,
     4,
@@ -1855,7 +1867,7 @@
    "heure": "14:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "HOLMES A COURT",
