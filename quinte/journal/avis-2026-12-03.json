@@ -1,0 +1,230 @@
+{
+  "box": [
+    4,
+    12,
+    1,
+    3,
+    10,
+    16
+  ],
+  "top5": [
+    4,
+    12,
+    6,
+    1,
+    3
+  ],
+  "a_jouer": [],
+  "a_eviter": [
+    6,
+    13,
+    8
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 4,
+      "nom": "ISTORIC MAUZUN",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5725,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "INTREPIDE DES BOIS",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5246,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "I STILL LOVING YOU",
+      "rang": 3,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4143,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "GREAT DANCER",
+      "rang": 4,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3874,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "INFINIMENT CITRON",
+      "rang": 5,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3358,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "HAPPY FACE",
+      "rang": 6,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3294,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "HORIZON D'EYMY",
+      "rang": 7,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3063,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "IBIS PETTEVINIERE",
+      "rang": 8,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2896,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "GREG DE NIRO",
+      "rang": 9,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2638,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "COOL KRONOS",
+      "rang": 10,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2603,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "INHERIT",
+      "rang": 11,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2272,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "LAREDO BOKO",
+      "rang": 12,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2256,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 17,
+      "nom": "IF I TELL YOU",
+      "rang": 13,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1973,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "GAVROCHE DE L'ITON",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1709,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "HECTOR DE BASSIERE",
+      "rang": 15,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1579,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "IDEAL BOY",
+      "rang": 16,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1544,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "HAPPY DANOVER",
+      "rang": 17,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.0955,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 18,
+      "nom": "HERCULE DE LEAU",
+      "rang": 18,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.0873,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-03",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-02T22:03:37+00:00"
+}

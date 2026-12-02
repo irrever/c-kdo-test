@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-03",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-03/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-02T22:03:32+00:00",
+  "presse": {
+    "parier": [
+      4,
+      12,
+      8,
+      6,
+      1,
+      11,
+      10,
+      13
+    ],
+    "cinq": null,
+    "bases": [
+      4,
+      12,
+      8,
+      6
+    ],
+    "outsiders": [
+      16,
+      5,
+      9,
+      7,
+      3,
+      17,
+      15
+    ],
+    "belles": [
+      1,
+      11,
+      10,
+      13
+    ],
+    "delaisses": [
+      18,
+      14,
+      2
+    ]
+  },
+  "notre": [
+    {
+      "numero": 4,
+      "nom": "ISTORIC MAUZUN",
+      "score": 0.867,
+      "rang": 1,
+      "p_victoire": 0.1347,
+      "p_top5": 0.5725
+    },
+    {
+      "numero": 12,
+      "nom": "INTREPIDE DES BOIS",
+      "score": 0.8355,
+      "rang": 2,
+      "p_victoire": 0.1174,
+      "p_top5": 0.5246
+    },
+    {
+      "numero": 6,
+      "nom": "I STILL LOVING YOU",
+      "score": 0.7543,
+      "rang": 3,
+      "p_victoire": 0.0862,
+      "p_top5": 0.4143
+    },
+    {
+      "numero": 1,
+      "nom": "GREAT DANCER",
+      "score": 0.7325,
+      "rang": 4,
+      "p_victoire": 0.0795,
+      "p_top5": 0.3874
+    },
+    {
+      "numero": 3,
+      "nom": "INFINIMENT CITRON",
+      "score": 0.6891,
+      "rang": 5,
+      "p_victoire": 0.0656,
+      "p_top5": 0.3358
+    },
+    {
+      "numero": 10,
+      "nom": "HAPPY FACE",
+      "score": 0.6832,
+      "rang": 6,
+      "p_victoire": 0.0633,
+      "p_top5": 0.3294
+    },
+    {
+      "numero": 13,
+      "nom": "HORIZON D'EYMY",
+      "score": 0.6633,
+      "rang": 7,
+      "p_victoire": 0.0597,
+      "p_top5": 0.3063
+    },
+    {
+      "numero": 16,
+      "nom": "IBIS PETTEVINIERE",
+      "score": 0.647,
+      "rang": 8,
+      "p_victoire": 0.0557,
+      "p_top5": 0.2896
+    },
+    {
+      "numero": 5,
+      "nom": "GREG DE NIRO",
+      "score": 0.619,
+      "rang": 9,
+      "p_victoire": 0.0502,
+      "p_top5": 0.2638
+    },
+    {
+      "numero": 9,
+      "nom": "COOL KRONOS",
+      "score": 0.615,
+      "rang": 10,
+      "p_victoire": 0.0492,
+      "p_top5": 0.2603
+    },
+    {
+      "numero": 8,
+      "nom": "INHERIT",
+      "score": 0.5756,
+      "rang": 11,
+      "p_victoire": 0.0422,
+      "p_top5": 0.2272
+    },
+    {
+      "numero": 11,
+      "nom": "LAREDO BOKO",
+      "score": 0.5726,
+      "rang": 12,
+      "p_victoire": 0.0417,
+      "p_top5": 0.2256
+    },
+    {
+      "numero": 17,
+      "nom": "IF I TELL YOU",
+      "score": 0.5366,
+      "rang": 13,
+      "p_victoire": 0.0363,
+      "p_top5": 0.1973
+    },
+    {
+      "numero": 2,
+      "nom": "GAVROCHE DE L'ITON",
+      "score": 0.499,
+      "rang": 14,
+      "p_victoire": 0.0315,
+      "p_top5": 0.1709
+    },
+    {
+      "numero": 7,
+      "nom": "HECTOR DE BASSIERE",
+      "score": 0.4801,
+      "rang": 15,
+      "p_victoire": 0.0277,
+      "p_top5": 0.1579
+    },
+    {
+      "numero": 15,
+      "nom": "IDEAL BOY",
+      "score": 0.4684,
+      "rang": 16,
+      "p_victoire": 0.0273,
+      "p_top5": 0.1544
+    },
+    {
+      "numero": 14,
+      "nom": "HAPPY DANOVER",
+      "score": 0.3493,
+      "rang": 17,
+      "p_victoire": 0.0164,
+      "p_top5": 0.0955
+    },
+    {
+      "numero": 18,
+      "nom": "HERCULE DE LEAU",
+      "score": 0.3202,
+      "rang": 18,
+      "p_victoire": 0.0153,
+      "p_top5": 0.0873
+    }
+  ]
+}
