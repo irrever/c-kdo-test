@@ -913,7 +913,7 @@
    "heure": "12:55",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "SOMMERKONIG",
@@ -928,7 +928,13 @@
     "10": "PANAMA LUX",
     "11": "SUMAVA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    11,
+    8,
+    1,
+    2
+   ],
    "ordre": [
     7,
     6,
@@ -1558,7 +1564,7 @@
    "heure": "12:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LUCKY MCQUEEN",
@@ -1574,7 +1580,13 @@
     "11": "PRECISION MIND",
     "12": "THUNDER PRINCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    4,
+    10,
+    5
+   ],
    "ordre": [
     1,
     5,
@@ -1649,7 +1661,7 @@
    "heure": "13:10",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "DOUBLE WIN",
