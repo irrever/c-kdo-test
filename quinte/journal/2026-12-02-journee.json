@@ -567,7 +567,7 @@
    "heure": "17:25",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "RUBENESQUE",
@@ -584,7 +584,13 @@
     "12": "SEPTIMUS",
     "13": "GRAN HABANO"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    12,
+    2,
+    10
+   ],
    "ordre": [
     1,
     9,
@@ -2502,7 +2508,7 @@
    "heure": "17:07",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MILA CAAL",
@@ -2521,7 +2527,13 @@
     "14": "MILOTTE DU HOULBET",
     "15": "MUSUBI DE BELLANDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    12,
+    2,
+    3,
+    6
+   ],
    "ordre": [
     8,
     9,
@@ -2596,7 +2608,7 @@
    "heure": "17:42",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "NEWTON DE BELFOND",
@@ -3058,7 +3070,7 @@
    "heure": "17:45",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 9,
    "noms": {
     "1": "UPTOWN GIRL",
