@@ -4881,7 +4881,7 @@
    "heure": "22:00",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "TUTTO A PIACCERE",
@@ -4897,7 +4897,13 @@
     "11": "LANCELOT",
     "12": "OPERETA DE PLAZA"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    4,
+    12,
+    2
+   ],
    "ordre": [
     5,
     1,
@@ -4972,7 +4978,7 @@
    "heure": "22:30",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "VOLTURI",
