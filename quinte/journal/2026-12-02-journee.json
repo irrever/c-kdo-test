@@ -209,7 +209,7 @@
    "heure": "15:05",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "TRABUCO",
@@ -1210,7 +1210,7 @@
    "heure": "14:47",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "APRIL FLOWER",
@@ -1225,7 +1225,13 @@
     "10": "STUPEFIANTE",
     "11": "BULLES DES ANGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    9,
+    5,
+    4,
+    3
+   ],
    "ordre": [
     4,
     3,
@@ -1976,7 +1982,7 @@
    "heure": "14:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ETERNAL FORTUNE",
@@ -1992,7 +1998,13 @@
     "11": "DA AI",
     "12": "PARENTS' LOVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    9,
+    4,
+    11,
+    2
+   ],
    "ordre": [
     5,
     3,
@@ -2067,7 +2079,7 @@
    "heure": "15:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "GRAND EAGLE",
