@@ -209,7 +209,7 @@
    "heure": "15:05",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "TRABUCO",
@@ -220,7 +220,13 @@
     "7": "SET APART",
     "8": "FLINTSHEVA DUGROHO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    7,
+    2,
+    1
+   ],
    "ordre": [
     7,
     8,
@@ -288,7 +294,7 @@
    "heure": "15:40",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 6,
    "noms": {
     "1": "FORT PAYNE",
@@ -1306,7 +1312,7 @@
    "heure": "15:22",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LE PETIT NICE",
@@ -1325,7 +1331,13 @@
     "14": "TOUGH TIMES",
     "15": "LES FLOTS BLEUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    11,
+    9,
+    8
+   ],
    "ordre": [
     7,
     4,
@@ -2079,7 +2091,7 @@
    "heure": "15:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GRAND EAGLE",
@@ -2095,7 +2107,13 @@
     "11": "WUKONG JEWELLERY",
     "12": "NEW POWER"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    9,
+    12,
+    10
+   ],
    "ordre": [
     12,
     8,
