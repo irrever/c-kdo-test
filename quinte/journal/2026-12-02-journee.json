@@ -715,7 +715,7 @@
    "heure": "11:55",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ZOUBIBOSS",
@@ -735,7 +735,13 @@
     "15": "LIGHT OF MAHAL",
     "16": "THE GOOD GAME"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    16,
+    6,
+    12,
+    14
+   ],
    "ordre": [
     4,
     1,
@@ -1352,7 +1358,7 @@
    "heure": "11:40",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GET FRIENDLY",
@@ -1368,7 +1374,13 @@
     "11": "HAPPY BOYS",
     "12": "THOUSAND CUPS"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    5,
+    3,
+    11
+   ],
    "ordre": [
     8,
     4,
@@ -1443,7 +1455,7 @@
    "heure": "12:10",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "APOLAR FIGHTER",
