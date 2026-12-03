@@ -752,7 +752,7 @@
    "heure": "10:54",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "DIYAKA",
@@ -766,7 +766,13 @@
     "9": "SATURNE DU LUY",
     "10": "NILAE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    8,
+    2,
+    10
+   ],
    "ordre": [
     10,
     3,
