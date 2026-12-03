@@ -3840,7 +3840,7 @@
    "heure": "21:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "WILLOLARUPI",
@@ -3853,7 +3853,13 @@
     "8": "STARSONG",
     "9": "HARRY WHODEANIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    6,
+    9,
+    2
+   ],
    "ordre": [
     8,
     4,
@@ -4542,7 +4548,7 @@
    "heure": "21:53",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "PARTY MIX",
@@ -4555,7 +4561,13 @@
     "8": "VITTORIA EVA",
     "9": "MAKEITLOOKEZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    8,
+    9,
+    2
+   ],
    "ordre": [
     7,
     4,
