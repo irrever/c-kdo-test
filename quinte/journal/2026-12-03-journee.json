@@ -3741,7 +3741,7 @@
    "heure": "21:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "SUNDAY RIVER",
@@ -3759,7 +3759,13 @@
     "13": "SPRINTING SPEED",
     "14": "ARC LA SHARI"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    4,
+    5,
+    13
+   ],
    "ordre": [
     3,
     11,
@@ -4358,7 +4364,7 @@
    "heure": "20:53",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MISS CACCIATORE",
@@ -4369,7 +4375,13 @@
     "6": "GUERRERA",
     "7": "EAGER GAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    6,
+    7,
+    3
+   ],
    "ordre": [
     6,
     1,
