@@ -1045,7 +1045,7 @@
    "heure": "12:34",
    "distance": 4600,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "QUEL PATRON",
@@ -1058,7 +1058,13 @@
     "8": "LOUSTIC DE GRISSAY",
     "9": "LINGOT DE MEE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    6,
+    7,
+    5
+   ],
    "ordre": [
     8,
     1,
@@ -1662,7 +1668,7 @@
    "heure": "12:52",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SIR DAVID",
@@ -1678,7 +1684,13 @@
     "11": "MATERIAL GIRL",
     "12": "KIMBIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    10,
+    9,
+    8
+   ],
    "ordre": [
     2,
     10,
