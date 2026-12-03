@@ -304,7 +304,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "OTTAWA DU PLESSIS",
@@ -320,7 +320,13 @@
     "11": "ONELLE LANDING",
     "12": "ON THE BEACH"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    10,
+    6,
+    5,
+    2
+   ],
    "ordre": [
     9,
     10,
@@ -395,7 +401,7 @@
    "heure": "16:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "NAMOUR DAB",
@@ -2197,7 +2203,7 @@
    "heure": "15:57",
    "distance": 2700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PACIFIC SKY",
@@ -2211,7 +2217,13 @@
     "9": "FRENCH EXPRESS",
     "10": "ALPHA BOREAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    6,
+    4,
+    2
+   ],
    "ordre": [
     4,
     1,
