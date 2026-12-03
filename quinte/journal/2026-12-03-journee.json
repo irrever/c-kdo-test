@@ -113,7 +113,7 @@
    "heure": "14:30",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MY NAME IS BOND",
@@ -128,7 +128,13 @@
     "10": "MARY PICKFORD",
     "12": "METAVERS ERA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    10,
+    8,
+    1
+   ],
    "ordre": [
     3,
     6,
@@ -203,7 +209,7 @@
    "heure": "15:05",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "NOEMIE D'AVEL",
@@ -1422,7 +1428,7 @@
    "heure": "14:47",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MEKNES",
@@ -1435,7 +1441,13 @@
     "8": "HEART AND SOUL",
     "9": "MUSIC DES BRUYERES"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    2,
+    3,
+    8
+   ],
    "ordre": [
     4,
     3,
@@ -1982,7 +1994,7 @@
    "heure": "14:47",
    "distance": 2700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "CHERE TRESOR",
@@ -1999,7 +2011,13 @@
     "12": "KUNGSLAND",
     "13": "ROSE DIAMANT"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    7,
+    8,
+    2
+   ],
    "ordre": [
     10,
     13,
