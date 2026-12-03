@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "GREAT DANCER",
@@ -32,7 +32,13 @@
     "17": "IF I TELL YOU",
     "18": "HERCULE DE LEAU"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    12,
+    6,
+    11,
+    8
+   ],
    "ordre": [
     4,
     12,
@@ -107,7 +113,7 @@
    "heure": "14:30",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "MY NAME IS BOND",
@@ -1331,7 +1337,7 @@
    "heure": "14:15",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "NIAGARA DES MOTTES",
@@ -1342,7 +1348,13 @@
     "6": "MIDLTON DE HOUELLE",
     "7": "NENVOILA UNE DENUO"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    7,
+    6,
+    2
+   ],
    "ordre": [
     1,
     5,
@@ -1873,7 +1885,7 @@
    "heure": "14:12",
    "distance": 2700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "RINASCERO",
@@ -1889,7 +1901,13 @@
     "11": "FAN DE CHOP",
     "12": "BEAUTIFUL MEMORY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    12,
+    6,
+    9
+   ],
    "ordre": [
     4,
     3,
