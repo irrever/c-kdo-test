@@ -601,7 +601,7 @@
    "heure": "17:25",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 18,
    "noms": {
     "1": "LAPIS LAZULI",
@@ -2408,7 +2408,7 @@
    "heure": "17:07",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LOLA DE CHANLECY",
@@ -2425,7 +2425,13 @@
     "12": "L'AMIRAL FLOWER",
     "13": "LEADER DU CHATELET"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    9,
+    5,
+    13,
+    7
+   ],
    "ordre": [
     12,
     13,
@@ -3049,7 +3055,7 @@
    "heure": "17:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "BLINKY",
