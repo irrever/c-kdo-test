@@ -1045,7 +1045,7 @@
    "heure": "12:34",
    "distance": 4600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "QUEL PATRON",
@@ -1565,7 +1565,7 @@
    "heure": "12:17",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MIA LOT",
@@ -1581,7 +1581,13 @@
     "11": "TAKERYA",
     "12": "SUNDARA"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    5,
+    7,
+    3
+   ],
    "ordre": [
     10,
     12,
