@@ -947,7 +947,7 @@
    "heure": "11:59",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MAITRE ENCHANTEUR",
@@ -964,7 +964,13 @@
     "12": "MONA LISA GREY",
     "13": "ME VOILA LA MOME"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    11,
+    3,
+    7,
+    8
+   ],
    "ordre": [
     3,
     13,
@@ -1474,7 +1480,7 @@
    "heure": "11:42",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "SULEO",
@@ -1485,7 +1491,13 @@
     "6": "VENETIAN TEMPLE",
     "7": "JUICY LUCY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    2,
+    1,
+    7
+   ],
    "ordre": [
     1,
     2,
