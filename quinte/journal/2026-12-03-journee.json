@@ -1139,7 +1139,7 @@
    "heure": "13:09",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HACKER DU BERLAIS",
@@ -1155,7 +1155,13 @@
     "11": "KENDOR KERGADOR",
     "12": "LOGUIVY SAPI"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    3,
+    1,
+    2
+   ],
    "ordre": [
     10,
     12,
@@ -1230,7 +1236,7 @@
    "heure": "13:43",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "MACALO DE GREZ",
@@ -1765,7 +1771,7 @@
    "heure": "13:27",
    "distance": 2700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "SATAR",
@@ -1780,7 +1786,13 @@
     "10": "LILLY'S LIGHT",
     "11": "AUSTRALIAN ROMANCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    8,
+    2,
+    7
+   ],
    "ordre": [
     1,
     11,
