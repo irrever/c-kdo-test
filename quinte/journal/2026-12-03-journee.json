@@ -704,7 +704,7 @@
    "heure": "18:00",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KAYA DREAM",
@@ -719,7 +719,13 @@
     "10": "INA DU RIB",
     "11": "IDEALE DU CHENE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    11,
+    3,
+    7,
+    2
+   ],
    "ordre": [
     8,
     11,
@@ -2613,7 +2619,7 @@
    "heure": "18:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "INES DE MAJEAN",
@@ -2629,7 +2635,13 @@
     "11": "INDIGO PIERJI",
     "12": "KOTKIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    4,
+    9,
+    12,
+    2
+   ],
    "ordre": [
     8,
     12,
@@ -3248,7 +3260,7 @@
    "heure": "18:30",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PAPPA LOUIS",
@@ -3262,7 +3274,13 @@
     "9": "LETMESEETHECOLTS",
     "10": "PARAONE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    6,
+    2,
+    9
+   ],
    "ordre": [
     5,
     3,
@@ -3857,7 +3875,7 @@
    "heure": "18:23",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PAN HANDLE MICK",
@@ -3871,7 +3889,13 @@
     "9": "ALOHA LANI",
     "10": "JUST BEACHY"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    9,
+    7,
+    8
+   ],
    "ordre": [
     2,
     4,
