@@ -847,7 +847,7 @@
    "heure": "11:24",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NARANDJA DE MEE",
@@ -866,7 +866,13 @@
     "15": "ECHO DE LOIRE",
     "16": "NUMBER NINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    15,
+    1,
+    6
+   ],
    "ordre": [
     1,
     2,
@@ -1468,7 +1474,7 @@
    "heure": "11:42",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "SULEO",
