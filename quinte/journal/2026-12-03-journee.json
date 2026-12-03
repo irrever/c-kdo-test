@@ -401,7 +401,7 @@
    "heure": "16:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NAMOUR DAB",
@@ -418,7 +418,13 @@
     "12": "NICKEL DU GOUTIER",
     "13": "NUMENOR'S FELLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    9,
+    4,
+    2
+   ],
    "ordre": [
     7,
     9,
@@ -2298,7 +2304,7 @@
    "heure": "16:32",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "ILLA VILLA",
