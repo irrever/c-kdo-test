@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 18,
    "noms": {
     "1": "GREAT DANCER",
@@ -1236,7 +1236,7 @@
    "heure": "13:43",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MACALO DE GREZ",
@@ -1250,7 +1250,13 @@
     "9": "MERLIN DU LARGE",
     "10": "MALICE DES BLINS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    1,
+    8,
+    9
+   ],
    "ordre": [
     4,
     1,
