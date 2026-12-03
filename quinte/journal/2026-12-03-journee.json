@@ -2817,7 +2817,7 @@
    "heure": "19:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JAVA DE NERET",
@@ -2831,7 +2831,13 @@
     "9": "JAGUAR D'HERMES",
     "10": "JEFF BOLERO"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    7,
+    2,
+    4,
+    5
+   ],
    "ordre": [
     9,
     7,
@@ -2906,7 +2912,7 @@
    "heure": "19:45",
    "distance": 2650,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "MAJESTRIA FILI",
@@ -3457,7 +3463,7 @@
    "heure": "19:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "KING OF YORK",
@@ -3471,7 +3477,13 @@
     "9": "OSCAR'S SISTER",
     "10": "AL SUIL EILE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    8,
+    5,
+    2
+   ],
    "ordre": [
     6,
     5,
@@ -4067,7 +4079,7 @@
    "heure": "19:23",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "SEI MIA",
@@ -4078,7 +4090,13 @@
     "6": "POLITE SOCIETY",
     "7": "DAILY PRAYER"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    2,
+    7,
+    5
+   ],
    "ordre": [
     7,
     3,
