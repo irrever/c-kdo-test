@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-04/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "20:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-03T22:02:49+00:00",
+  "presse": {
+    "parier": [
+      5,
+      3,
+      8,
+      16,
+      9,
+      13,
+      1,
+      15
+    ],
+    "cinq": null,
+    "bases": [
+      5,
+      3,
+      8
+    ],
+    "outsiders": [
+      4,
+      11,
+      14,
+      12,
+      2,
+      6
+    ],
+    "belles": [
+      16,
+      9,
+      13,
+      1,
+      15
+    ],
+    "delaisses": [
+      10,
+      7
+    ]
+  },
+  "notre": [
+    {
+      "numero": 13,
+      "nom": "JASPER PIYA",
+      "score": 0.8344,
+      "rang": 1,
+      "p_victoire": 0.1552,
+      "p_top5": 0.6329
+    },
+    {
+      "numero": 15,
+      "nom": "JALNA GIRL",
+      "score": 0.7796,
+      "rang": 2,
+      "p_victoire": 0.1253,
+      "p_top5": 0.5516
+    },
+    {
+      "numero": 6,
+      "nom": "DAREIOS DI POGGIO",
+      "score": 0.6829,
+      "rang": 3,
+      "p_victoire": 0.0846,
+      "p_top5": 0.418
+    },
+    {
+      "numero": 3,
+      "nom": "GASPARITO",
+      "score": 0.6761,
+      "rang": 4,
+      "p_victoire": 0.0825,
+      "p_top5": 0.4074
+    },
+    {
+      "numero": 10,
+      "nom": "JUNIOR STEED",
+      "score": 0.6011,
+      "rang": 5,
+      "p_victoire": 0.0607,
+      "p_top5": 0.3209
+    },
+    {
+      "numero": 8,
+      "nom": "PINGIS",
+      "score": 0.5873,
+      "rang": 6,
+      "p_victoire": 0.0579,
+      "p_top5": 0.3068
+    },
+    {
+      "numero": 12,
+      "nom": "JEUNE AMI",
+      "score": 0.5757,
+      "rang": 7,
+      "p_victoire": 0.0549,
+      "p_top5": 0.2907
+    },
+    {
+      "numero": 16,
+      "nom": "LOOK OF LOVE",
+      "score": 0.5736,
+      "rang": 8,
+      "p_victoire": 0.055,
+      "p_top5": 0.2902
+    },
+    {
+      "numero": 7,
+      "nom": "JEUDI DES RACQUES",
+      "score": 0.5512,
+      "rang": 9,
+      "p_victoire": 0.0502,
+      "p_top5": 0.2696
+    },
+    {
+      "numero": 9,
+      "nom": "JEEK D'ACADIE",
+      "score": 0.5125,
+      "rang": 10,
+      "p_victoire": 0.0432,
+      "p_top5": 0.2359
+    },
+    {
+      "numero": 1,
+      "nom": "JACQUES MEARAS",
+      "score": 0.5108,
+      "rang": 11,
+      "p_victoire": 0.0428,
+      "p_top5": 0.2342
+    },
+    {
+      "numero": 11,
+      "nom": "JIQUEL",
+      "score": 0.5093,
+      "rang": 12,
+      "p_victoire": 0.0426,
+      "p_top5": 0.2333
+    },
+    {
+      "numero": 4,
+      "nom": "GREENSBORO ZET",
+      "score": 0.4981,
+      "rang": 13,
+      "p_victoire": 0.0414,
+      "p_top5": 0.2242
+    },
+    {
+      "numero": 2,
+      "nom": "MISTER JUPITER",
+      "score": 0.4717,
+      "rang": 14,
+      "p_victoire": 0.036,
+      "p_top5": 0.2025
+    },
+    {
+      "numero": 14,
+      "nom": "DIE HARD (ITY)",
+      "score": 0.4706,
+      "rang": 15,
+      "p_victoire": 0.0361,
+      "p_top5": 0.2035
+    },
+    {
+      "numero": 5,
+      "nom": "THE FLYING EAGLE",
+      "score": 0.439,
+      "rang": 16,
+      "p_victoire": 0.0316,
+      "p_top5": 0.1785
+    }
+  ]
+}

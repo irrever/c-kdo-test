@@ -1,0 +1,210 @@
+{
+  "box": [
+    13,
+    15,
+    6,
+    10,
+    12,
+    16
+  ],
+  "top5": [
+    13,
+    15,
+    6,
+    3,
+    10
+  ],
+  "a_jouer": [
+    6
+  ],
+  "a_eviter": [
+    3,
+    8,
+    9
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 13,
+      "nom": "JASPER PIYA",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.6329,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "JALNA GIRL",
+      "rang": 2,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5516,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "DAREIOS DI POGGIO",
+      "rang": 3,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.418,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "GASPARITO",
+      "rang": 4,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4074,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "JUNIOR STEED",
+      "rang": 5,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3209,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "PINGIS",
+      "rang": 6,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3068,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "JEUNE AMI",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2907,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "LOOK OF LOVE",
+      "rang": 8,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2902,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "JEUDI DES RACQUES",
+      "rang": 9,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2696,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "JEEK D'ACADIE",
+      "rang": 10,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2359,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "JACQUES MEARAS",
+      "rang": 11,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2342,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "JIQUEL",
+      "rang": 12,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2333,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "GREENSBORO ZET",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2242,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "MISTER JUPITER",
+      "rang": 14,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.2025,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "DIE HARD (ITY)",
+      "rang": 15,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.2035,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "THE FLYING EAGLE",
+      "rang": 16,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1785,
+      "categorie": "base",
+      "retenu": true
+    }
+  ],
+  "date": "2026-12-04",
+  "r": 1,
+  "c": 4,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "20:15",
+  "fige_le_utc": "2026-12-03T22:02:53+00:00"
+}
