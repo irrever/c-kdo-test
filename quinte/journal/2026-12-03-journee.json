@@ -2912,7 +2912,7 @@
    "heure": "19:45",
    "distance": 2650,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MAJESTRIA FILI",
@@ -2927,7 +2927,13 @@
     "10": "KING MAKER",
     "11": "KING GIORGIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    6,
+    7,
+    9
+   ],
    "ordre": [
     9,
     3,
@@ -3002,7 +3008,7 @@
    "heure": "20:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "JERELDA",
@@ -3558,7 +3564,7 @@
    "heure": "20:00",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SYMPHONY OF JOY",
@@ -3572,7 +3578,12 @@
     "9": "HAVE YOU A MINUTE",
     "10": "PHIDIAS OVATION"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    3,
+    5
+   ],
    "ordre": [
     7,
     4,
@@ -4164,7 +4175,7 @@
    "heure": "19:53",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "KING MORPHEUS",
@@ -4174,7 +4185,13 @@
     "5": "CLASSY PRINCE",
     "6": "DICEY BOY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    4,
+    3,
+    2
+   ],
    "ordre": [
     5,
     1,
