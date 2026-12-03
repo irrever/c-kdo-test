@@ -3008,7 +3008,7 @@
    "heure": "20:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JERELDA",
@@ -3022,7 +3022,13 @@
     "9": "JUNIOR DU VIVIER",
     "10": "KOOL GEORGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    7,
+    6,
+    1
+   ],
    "ordre": [
     3,
     5,
@@ -3658,7 +3664,7 @@
    "heure": "20:30",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "NOOZHAA",
@@ -3668,7 +3674,13 @@
     "5": "ARDANGEL",
     "6": "VERONIQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    6,
+    4,
+    5
+   ],
    "ordre": [
     1,
     2,
@@ -4252,7 +4264,7 @@
    "heure": "20:23",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DROP SHOT",
@@ -4265,7 +4277,13 @@
     "8": "MALBEC",
     "9": "GIURO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    1,
+    3,
+    2
+   ],
    "ordre": [
     8,
     6,
