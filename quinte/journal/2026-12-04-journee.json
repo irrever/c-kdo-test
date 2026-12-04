@@ -412,7 +412,7 @@
    "heure": "20:47",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NINETEEN SOMOLLI",
@@ -431,7 +431,13 @@
     "14": "NALA FAB",
     "15": "NINKASI SOYER"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    3,
+    7,
+    2,
+    10
+   ],
    "ordre": [
     8,
     11,
@@ -4081,7 +4087,7 @@
    "heure": "21:03",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "GINO VIVA",
@@ -4092,7 +4098,13 @@
     "6": "KING MOKO",
     "7": "GREAT OF MADRIK"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    4,
+    6,
+    3
+   ],
    "ordre": [
     6,
     2,
