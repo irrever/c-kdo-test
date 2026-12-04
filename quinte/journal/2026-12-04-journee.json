@@ -956,7 +956,7 @@
    "heure": "11:27",
    "distance": 1750,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "COSTA FAL",
@@ -976,7 +976,13 @@
     "15": "HATHACRES FAL",
     "16": "ALWATHEEQ"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    5,
+    8,
+    9
+   ],
    "ordre": [
     1,
     9,
@@ -1147,7 +1153,7 @@
    "heure": "11:11",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JACINTHE FOUTEAU",
@@ -1167,7 +1173,13 @@
     "15": "GO FAST DE VAINS",
     "16": "IO DOMENICO"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    8,
+    5,
+    3
+   ],
    "ordre": [
     16,
     6,
@@ -1242,7 +1254,7 @@
    "heure": "11:43",
    "distance": 3150,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "LAVE DE COSSE",
