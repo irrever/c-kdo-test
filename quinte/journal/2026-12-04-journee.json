@@ -2624,7 +2624,7 @@
    "heure": "16:38",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "BASCO BEARNAIS",
@@ -2643,7 +2643,13 @@
     "14": "PIC DU MIDI",
     "15": "LAUPER"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    10,
+    4,
+    13
+   ],
    "ordre": [
     10,
     2,
@@ -2922,7 +2928,7 @@
    "heure": "16:55",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "HOLLYWOOD TRICK",
@@ -2944,7 +2950,13 @@
     "17": "JEWEL TOUCH",
     "18": "NEO TURBO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    1,
+    16,
+    4
+   ],
    "ordre": [
     5,
     15,
@@ -3485,7 +3497,7 @@
    "heure": "17:12",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 10,
    "noms": {
     "1": "PIPPA FORTUNA",
@@ -4520,7 +4532,7 @@
    "heure": "16:50",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "BROTHERLY LOVE",
@@ -4531,7 +4543,13 @@
     "6": "RAASIL",
     "7": "WATCH COLLECTOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    1,
+    4,
+    3
+   ],
    "ordre": [
     1,
     6,
