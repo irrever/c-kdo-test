@@ -111,7 +111,7 @@
    "heure": "18:58",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "KATHARINA DE MAI",
@@ -129,7 +129,13 @@
     "13": "KAPELLA VET",
     "14": "KALINE DE COSSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    14,
+    8,
+    6,
+    1
+   ],
    "ordre": [
     1,
     10,
@@ -3239,7 +3245,7 @@
    "heure": "18:40",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "JOKE DU HOUSSEL",
@@ -3254,7 +3260,13 @@
     "10": "KISS COOL MIJACK",
     "11": "IGOLO"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    6,
+    7,
+    1
+   ],
    "ordre": [
     6,
     4,
@@ -3329,7 +3341,7 @@
    "heure": "19:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "NEPALE D'ALCI",
@@ -3703,7 +3715,7 @@
    "heure": "19:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 7,
    "noms": {
     "1": "MONTEVIDEO V",
@@ -4833,7 +4845,7 @@
    "heure": "18:35",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "INNER WISDOM",
@@ -4849,7 +4861,13 @@
     "11": "SUCETTE",
     "12": "YAMDEEK"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    3,
+    8,
+    11
+   ],
    "ordre": [
     10,
     7,
