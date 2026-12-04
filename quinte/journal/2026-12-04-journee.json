@@ -760,7 +760,7 @@
    "heure": "10:25",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SHAKPOET FAL",
@@ -776,7 +776,13 @@
     "11": "DEPOR QUEEN GRINE",
     "12": "EXCELIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    6,
+    2,
+    12
+   ],
    "ordre": [
     2,
     12,
