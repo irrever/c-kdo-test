@@ -1,0 +1,212 @@
+{
+  "box": [
+    6,
+    14,
+    13,
+    9,
+    5,
+    4
+  ],
+  "top5": [
+    11,
+    6,
+    15,
+    14,
+    13
+  ],
+  "a_jouer": [
+    14,
+    9
+  ],
+  "a_eviter": [
+    11,
+    15,
+    10,
+    3
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 11,
+      "nom": "JERENAL D'HAMELINE",
+      "rang": 1,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.5666,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "JOKER GES",
+      "rang": 2,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.463,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "JASMINE DE VAU",
+      "rang": 3,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.442,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "JASMIN DU VALLON",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4247,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "JACK DES ASS",
+      "rang": 5,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.3812,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "IMAGE D'ATALANTE",
+      "rang": 6,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3718,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "JIM PERRINE",
+      "rang": 7,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3376,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "INTERIM BOY",
+      "rang": 8,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.2921,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "JOUR ET NUIT",
+      "rang": 9,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2912,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "JOKER DE LA CRIERE",
+      "rang": 10,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2894,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "JUANA DE SEY",
+      "rang": 11,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2362,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "JUST BEAUTIFUL",
+      "rang": 12,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2301,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "HYDROMEL",
+      "rang": 13,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.21,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "JASMINE DE NEUVY",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1835,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "ICONE PONT VAUTIER",
+      "rang": 15,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1603,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "IRU FUSHI",
+      "rang": 16,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1203,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-05",
+  "r": 1,
+  "c": 4,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-04T22:02:52+00:00"
+}
