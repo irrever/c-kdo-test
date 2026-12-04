@@ -512,7 +512,7 @@
    "heure": "21:19",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MELITTE DE RIVIERE",
@@ -528,7 +528,13 @@
     "11": "MAYA DES GENETS",
     "12": "MEDINA DREAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    9,
+    7,
+    11
+   ],
    "ordre": [
     5,
     9,
@@ -4172,7 +4178,7 @@
    "heure": "21:35",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "KING OF SWING",
