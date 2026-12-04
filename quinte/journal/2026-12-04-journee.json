@@ -1559,7 +1559,7 @@
    "heure": "13:25",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MONBOSS DU MELEUC",
@@ -1578,7 +1578,13 @@
     "14": "METEOR PIERJI",
     "15": "MEC D'ERLANGER"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    11,
+    12,
+    13,
+    8
+   ],
    "ordre": [
     8,
     6,
@@ -2023,7 +2029,7 @@
    "heure": "13:08",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SARMAD",
@@ -2035,7 +2041,13 @@
     "7": "SOMEONE",
     "8": "STRELLING"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    5,
+    2,
+    8
+   ],
    "ordre": [
     1,
     2,
@@ -2110,7 +2122,7 @@
    "heure": "13:43",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "PLACE DU TROCADERO",
