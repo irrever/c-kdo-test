@@ -1659,7 +1659,7 @@
    "heure": "14:00",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "LAGOS",
@@ -1680,7 +1680,13 @@
     "17": "LA TRINITE NEMO",
     "18": "L'ANGE DE BOUERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    17,
+    18,
+    12,
+    15
+   ],
    "ordre": [
     18,
     14,
@@ -1755,7 +1761,7 @@
    "heure": "14:35",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "KIWI DE CHINE",
@@ -2216,7 +2222,7 @@
    "heure": "14:18",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "RUN LIKE CHOPE",
@@ -2229,7 +2235,13 @@
     "8": "FATHIYYA",
     "9": "MAGIC INSPIRATION"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    9,
+    4,
+    8
+   ],
    "ordre": [
     9,
     3,
@@ -4091,7 +4103,7 @@
    "heure": "14:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "AL LEITH SHADOW",
@@ -4103,7 +4115,13 @@
     "7": "SAF SAIF",
     "8": "SHAMALL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    4,
+    3,
+    8
+   ],
    "ordre": [
     1,
     8,
