@@ -1659,7 +1659,7 @@
    "heure": "14:00",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 17,
    "noms": {
     "1": "LAGOS",
@@ -2122,7 +2122,7 @@
    "heure": "13:43",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "PLACE DU TROCADERO",
@@ -2135,7 +2135,13 @@
     "8": "GATSBY GO",
     "9": "SO MUCH TRAOU LAND"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    3,
+    8,
+    9
+   ],
    "ordre": [
     5,
     4,
