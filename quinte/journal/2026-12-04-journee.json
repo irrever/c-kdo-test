@@ -311,7 +311,7 @@
    "heure": "20:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JACQUES MEARAS",
@@ -331,7 +331,13 @@
     "15": "JALNA GIRL",
     "16": "LOOK OF LOVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    15,
+    1,
+    11,
+    6
+   ],
    "ordre": [
     13,
     15,
@@ -3980,7 +3986,7 @@
    "heure": "20:31",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PANZANO",
@@ -3994,7 +4000,13 @@
     "9": "VASTERBO SNOWSTORM A",
     "10": "POPPY SCHERMER"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    3,
+    2,
+    4
+   ],
    "ordre": [
     5,
     3,
