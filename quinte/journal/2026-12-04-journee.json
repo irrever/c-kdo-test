@@ -609,7 +609,7 @@
    "heure": "21:51",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "HELLO DE LIGNY",
@@ -628,7 +628,13 @@
     "14": "JISMIE GRIFF",
     "15": "IGNACE GUENESERIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    15,
+    3,
+    8
+   ],
    "ordre": [
     9,
     7,
@@ -4178,7 +4184,7 @@
    "heure": "21:35",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KING OF SWING",
@@ -4190,7 +4196,13 @@
     "7": "GABIN GRIFF",
     "8": "LADY BLACK ROCHEL (FR)"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    8,
+    6,
+    3
+   ],
    "ordre": [
     6,
     8,
