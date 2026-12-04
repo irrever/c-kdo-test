@@ -2525,7 +2525,7 @@
    "heure": "16:03",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "AMITY",
@@ -2543,7 +2543,13 @@
     "14": "LOR LAGOON",
     "15": "SOLAIRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    6,
+    8,
+    14
+   ],
    "ordre": [
     8,
     11,
@@ -2618,7 +2624,7 @@
    "heure": "16:38",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "BASCO BEARNAIS",
@@ -2813,7 +2819,7 @@
    "heure": "16:20",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "KIPLING IRON",
@@ -2835,7 +2841,13 @@
     "17": "KRACKSMAN",
     "18": "KAMTCHATKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    3,
+    12,
+    14
+   ],
    "ordre": [
     10,
     12,
@@ -4414,7 +4426,7 @@
    "heure": "16:15",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "VALDIVIA",
@@ -4427,7 +4439,13 @@
     "8": "SARY SHAYAN",
     "9": "AWESOME FLEET"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    6,
+    4,
+    2
+   ],
    "ordre": [
     7,
     5,
