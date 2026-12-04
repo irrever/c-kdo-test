@@ -709,7 +709,7 @@
    "heure": "22:16",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "JOUR DE VICTOIRE",
@@ -727,7 +727,13 @@
     "13": "JUMPER MATIDY",
     "14": "JUNON DES ROSES"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    13,
+    6,
+    4,
+    7
+   ],
    "ordre": [
     3,
     10,
