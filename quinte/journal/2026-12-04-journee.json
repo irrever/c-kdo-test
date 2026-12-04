@@ -3134,7 +3134,7 @@
    "heure": "18:05",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MAMBO NAM",
@@ -3598,7 +3598,7 @@
    "heure": "17:47",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "PACO BIANCO",
@@ -3610,7 +3610,13 @@
     "7": "PAULO GREENWOOD",
     "8": "OAKLEY WOOD"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    2,
+    7,
+    1,
+    4
+   ],
    "ordre": [
     7,
     8,
@@ -4722,7 +4728,7 @@
    "heure": "18:00",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "PRAGUE",
@@ -4734,7 +4740,13 @@
     "7": "FLOOD ZONE",
     "8": "LEGALAIZED"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    2,
+    5,
+    3
+   ],
    "ordre": [
     7,
     3,
