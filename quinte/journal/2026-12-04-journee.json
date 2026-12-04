@@ -3031,7 +3031,7 @@
    "heure": "17:30",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "LOOKING GOOD ER",
@@ -3053,7 +3053,13 @@
     "17": "LESPANA DU BOCAGE",
     "18": "L'AS DES CARAIBES"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    12,
+    7,
+    15,
+    4
+   ],
    "ordre": [
     18,
     12,
@@ -3497,7 +3503,7 @@
    "heure": "17:12",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PIPPA FORTUNA",
@@ -3511,7 +3517,13 @@
     "9": "PEPPER VRIJTHOUT",
     "10": "NASHVILLE STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    5,
+    3,
+    4
+   ],
    "ordre": [
     7,
     9,
@@ -4617,7 +4629,7 @@
    "heure": "17:25",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "EL NASSEEB",
@@ -4629,7 +4641,13 @@
     "7": "RABAAH",
     "8": "JAMILA MAF"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    4,
+    1,
+    2
+   ],
    "ordre": [
     8,
     3,
