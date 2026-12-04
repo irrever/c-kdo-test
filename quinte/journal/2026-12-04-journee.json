@@ -2525,7 +2525,7 @@
    "heure": "16:03",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "AMITY",
@@ -2712,7 +2712,7 @@
    "heure": "15:45",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KALYNKA LANDING",
@@ -2732,7 +2732,13 @@
     "15": "HARLEY DE JANEIRO",
     "16": "KALI DES LANDIERS"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    3,
+    4,
+    12
+   ],
    "ordre": [
     13,
     10,
@@ -4315,7 +4321,7 @@
    "heure": "15:40",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "IRON MICH",
@@ -4327,7 +4333,13 @@
     "7": "RUNWAY ROYAL",
     "8": "WADDY SINJAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    7,
+    1,
+    4
+   ],
    "ordre": [
     2,
     1,
