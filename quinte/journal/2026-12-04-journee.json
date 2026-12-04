@@ -210,7 +210,7 @@
    "heure": "19:33",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LUC PAASLOO",
@@ -230,7 +230,13 @@
     "15": "LAIOS DU GOUTIER",
     "16": "LEOPOLD DU BANNEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    15,
+    8,
+    5
+   ],
    "ordre": [
     1,
     6,
@@ -3438,7 +3444,7 @@
    "heure": "19:50",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "L'ONCLE JET",
@@ -3458,7 +3464,13 @@
     "15": "LIOUBA JAMES",
     "16": "KOUROUKA BLUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    16,
+    11,
+    13,
+    9
+   ],
    "ordre": [
     11,
     10,
@@ -3883,7 +3895,7 @@
    "heure": "20:00",
    "distance": 2100,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MAYLO",
@@ -3894,7 +3906,13 @@
     "6": "LINCOLN ABE BOKO",
     "7": "FLEURON D'ACADIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    3,
+    4,
+    1
+   ],
    "ordre": [
     3,
     7,
