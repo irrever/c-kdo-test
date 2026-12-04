@@ -1458,7 +1458,7 @@
    "heure": "12:50",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MAYA DE VAU",
@@ -1478,7 +1478,13 @@
     "15": "MELODIE BECO",
     "16": "MAYWENN DU GUERET"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    9,
+    15,
+    6,
+    2
+   ],
    "ordre": [
     9,
     14,
@@ -2017,7 +2023,7 @@
    "heure": "13:08",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "SARMAD",
