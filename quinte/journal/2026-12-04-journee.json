@@ -857,7 +857,7 @@
    "heure": "10:55",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MAGNIFIQUE YAS",
@@ -875,7 +875,13 @@
     "13": "LUDASSA FAL",
     "14": "LUNAJAD FAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    13,
+    2,
+    5,
+    1
+   ],
    "ordre": [
     12,
     2,
@@ -1141,7 +1147,7 @@
    "heure": "11:11",
    "distance": 3150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "JACINTHE FOUTEAU",
