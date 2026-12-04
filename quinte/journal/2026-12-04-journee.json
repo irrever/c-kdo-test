@@ -210,7 +210,7 @@
    "heure": "19:33",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "LUC PAASLOO",
@@ -3341,7 +3341,7 @@
    "heure": "19:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NEPALE D'ALCI",
@@ -3357,7 +3357,13 @@
     "11": "NINA DES MONTS",
     "12": "NORKA GEMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    10,
+    9,
+    4,
+    12
+   ],
    "ordre": [
     12,
     7,
@@ -3715,7 +3721,7 @@
    "heure": "19:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MONTEVIDEO V",
@@ -3726,7 +3732,13 @@
     "6": "VIKENS WHOKNOW",
     "7": "OLIVER KITE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    1,
+    3,
+    7
+   ],
    "ordre": [
     7,
     6,
@@ -3794,7 +3806,7 @@
    "heure": "19:30",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "KRISTAL",
@@ -3804,7 +3816,13 @@
     "5": "OLYMPUS DRAGON",
     "6": "MERCEDES STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    3,
+    5,
+    4
+   ],
    "ordre": [
     2,
     4,
