@@ -1226,7 +1226,7 @@
    "heure": "12:45",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "ORION ROCK",
@@ -1245,7 +1245,13 @@
     "15": "PLUMBAGO",
     "16": "MACKENZIE KARAK"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    16,
+    13,
+    5
+   ],
    "ordre": [
     1,
     14,
@@ -1790,7 +1796,7 @@
    "heure": "12:28",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "FASTER THAN ROCKET",
@@ -1804,7 +1810,13 @@
     "9": "BARISTO",
     "10": "SILA MIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    4,
+    6,
+    9
+   ],
    "ordre": [
     2,
     4,
@@ -1879,7 +1891,7 @@
    "heure": "13:03",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "LOUKPAN",
@@ -4891,7 +4903,7 @@
    "heure": "13:00",
    "distance": 3200,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "COWBOY CASANOVA",
@@ -6362,7 +6374,7 @@
    "heure": "13:00",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "OZARK JAMES",
@@ -6372,7 +6384,13 @@
     "5": "FLEUR CELESTE",
     "6": "OBSCURE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    4,
+    6,
+    2
+   ],
    "ordre": [
     5,
     4,
