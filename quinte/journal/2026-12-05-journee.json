@@ -1025,7 +1025,7 @@
    "heure": "11:35",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "PRINCESS KARA",
@@ -1044,7 +1044,13 @@
     "15": "LA CRACK PRECIEUSE",
     "16": "KIROZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    2,
+    1,
+    13
+   ],
    "ordre": [
     2,
     11,
@@ -1119,7 +1125,7 @@
    "heure": "12:10",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "MISTER POWER",
@@ -1683,7 +1689,7 @@
    "heure": "11:53",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SAIDI EL FAL",
@@ -1697,7 +1703,13 @@
     "9": "BLUE HUNT",
     "10": "ZAKOSHA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    2,
+    5,
+    4
+   ],
    "ordre": [
     3,
     5,
