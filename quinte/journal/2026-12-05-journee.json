@@ -109,7 +109,7 @@
    "heure": "13:58",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ONOLULU",
@@ -127,7 +127,13 @@
     "13": "OR DES KALOUMA",
     "14": "OLIVIO BELLO"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    13,
+    9,
+    4,
+    5
+   ],
    "ordre": [
     2,
     4,
@@ -1332,7 +1338,7 @@
    "heure": "13:20",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MAESTRANZO",
@@ -1354,7 +1360,13 @@
     "17": "EMSIJUDE",
     "18": "DIMITRA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    10,
+    4,
+    5,
+    15
+   ],
    "ordre": [
     11,
     1,
@@ -1429,7 +1441,7 @@
    "heure": "13:52",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 18,
    "noms": {
     "1": "DENHAM RISK",
@@ -1993,7 +2005,7 @@
    "heure": "13:40",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "HELLO JO",
@@ -2005,7 +2017,13 @@
     "7": "CALVADOS DUBOIS",
     "8": "MAINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    3,
+    4,
+    5
+   ],
    "ordre": [
     3,
     1,
@@ -2080,7 +2098,7 @@
    "heure": "14:15",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "LORENZO",
@@ -4271,7 +4289,7 @@
    "heure": "14:05",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "OHLALA JALMA",
@@ -4285,7 +4303,13 @@
     "9": "OPALE D'OURVILLE",
     "10": "OPEN WINNER"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    2,
+    5,
+    6
+   ],
    "ordre": [
     1,
     2,
@@ -5006,7 +5030,7 @@
    "heure": "13:35",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KINGSTON QUEEN",
@@ -5022,7 +5046,13 @@
     "11": "MISS CARBO",
     "12": "TUNISYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    11,
+    10,
+    8,
+    12
+   ],
    "ordre": [
     7,
     10,
@@ -5097,7 +5127,7 @@
    "heure": "14:10",
    "distance": 4700,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "LUD'OR",
@@ -6475,7 +6505,7 @@
    "heure": "13:35",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "BAHIA WARANA",
@@ -6489,7 +6519,13 @@
     "9": "ARNAGA",
     "10": "READYSTORM"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    6,
+    5,
+    2
+   ],
    "ordre": [
     6,
     7,
@@ -6564,7 +6600,7 @@
    "heure": "14:10",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 6,
    "noms": {
     "1": "SHEARKAN",
