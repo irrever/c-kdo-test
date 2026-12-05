@@ -3997,7 +3997,7 @@
    "heure": "22:20",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "RESURGIREMOS",
@@ -4011,7 +4011,13 @@
     "9": "ISTRIONICO",
     "10": "TITIMATEX"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    3,
+    2,
+    10
+   ],
    "ordre": [
     1,
     9,
@@ -6462,7 +6468,7 @@
    "heure": "22:23",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "REDHOTNOTBOTHERED",
@@ -6474,7 +6480,13 @@
     "7": "FINAL PAYMENT",
     "8": "RULE SEVENTY SIX"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    4,
+    3,
+    5
+   ],
    "ordre": [
     8,
     7,
