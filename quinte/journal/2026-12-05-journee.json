@@ -1125,7 +1125,7 @@
    "heure": "12:10",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MISTER POWER",
@@ -1145,7 +1145,13 @@
     "15": "DON'T WATCH ME CRY",
     "16": "HAPPY HARRY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    16,
+    11,
+    7,
+    9
+   ],
    "ordre": [
     10,
     4,
@@ -1784,7 +1790,7 @@
    "heure": "12:28",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "FASTER THAN ROCKET",
