@@ -3901,7 +3901,7 @@
    "heure": "21:50",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MIA VITTORIA",
@@ -3916,7 +3916,13 @@
     "10": "OTARU",
     "11": "ALTA GAMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    7,
+    5,
+    9,
+    6
+   ],
    "ordre": [
     5,
     11,
@@ -6358,7 +6364,7 @@
    "heure": "21:53",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "HOME WRECKER",
@@ -6375,7 +6381,13 @@
     "12": "MISO SPEEDY",
     "13": "GHOSTS LIL SECRET"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    2,
+    9,
+    4,
+    8
+   ],
    "ordre": [
     2,
     12,
