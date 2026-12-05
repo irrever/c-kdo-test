@@ -605,7 +605,7 @@
    "heure": "17:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "MOUNTAIN",
@@ -2537,7 +2537,7 @@
    "heure": "16:42",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MEARAS STYLE",
@@ -2553,7 +2553,13 @@
     "11": "DIAMONDS",
     "12": "BANMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    4,
+    3,
+    8
+   ],
    "ordre": [
     2,
     6,
@@ -4849,7 +4855,7 @@
    "heure": "16:45",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NATURA DE LA MOIRE",
@@ -4868,7 +4874,13 @@
     "14": "NIKITA DU BOUILLON",
     "15": "NAIROBI DE CHENU"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    14,
+    12,
+    15,
+    3
+   ],
    "ordre": [
     14,
     13,
@@ -5545,7 +5557,7 @@
    "heure": "16:33",
    "distance": 5750,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MARBLE SANDS",
@@ -5558,7 +5570,13 @@
     "8": "BROOMFIELDS CAVE",
     "9": "NEO KING"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    9,
+    6,
+    1
+   ],
    "ordre": [
     8,
     9,
