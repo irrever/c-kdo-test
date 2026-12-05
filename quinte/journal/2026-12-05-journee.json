@@ -3801,7 +3801,7 @@
    "heure": "21:20",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SOUND DUBAI",
@@ -3820,7 +3820,13 @@
     "14": "MAXIWARIO",
     "15": "LUCIA DE SIRACUSA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    5,
+    12,
+    11
+   ],
    "ordre": [
     1,
     6,
@@ -6267,7 +6273,7 @@
    "heure": "21:23",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "SHE'S LIT",
@@ -6278,7 +6284,13 @@
     "6": "LIST",
     "7": "LOPING ALONG"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    5,
+    7,
+    6
+   ],
    "ordre": [
     4,
     5,
