@@ -208,7 +208,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NIRVANA SPIRIT",
@@ -225,7 +225,13 @@
     "12": "NEW SUCCESS",
     "13": "NINA JAVO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    10,
+    3,
+    7,
+    4
+   ],
    "ordre": [
     7,
     13,
@@ -300,7 +306,7 @@
    "heure": "15:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "JOKER DE LA CRIERE",
@@ -1544,7 +1550,7 @@
    "heure": "14:24",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MON MONE",
@@ -2203,7 +2209,7 @@
    "heure": "14:50",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "SUNNY QUEEN",
@@ -2221,7 +2227,13 @@
     "13": "SELINUNTE",
     "14": "FOOT LOOSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    10,
+    1,
+    6
+   ],
    "ordre": [
     4,
     1,
@@ -4396,7 +4408,7 @@
    "heure": "14:35",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ME VOILA SACRE",
@@ -4414,7 +4426,13 @@
     "13": "MEGA DJOB",
     "14": "MANHATTIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    13,
+    3,
+    2,
+    4
+   ],
    "ordre": [
     8,
     10,
@@ -4489,7 +4507,7 @@
    "heure": "15:05",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KASAQUE PIYA",
@@ -4509,7 +4527,13 @@
     "15": "KYUSHU",
     "16": "KAHIRA DES MARES"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    13,
+    2,
+    10,
+    16
+   ],
    "ordre": [
     15,
     4,
@@ -5234,7 +5258,7 @@
    "heure": "14:45",
    "distance": 3100,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 4,
    "noms": {
     "1": "CRISTAL D'ESTRUVAL",
@@ -5242,7 +5266,12 @@
     "3": "KABRAL DU MATHAN",
     "4": "NEWTOWN RAMBLER"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    4,
+    2
+   ],
    "ordre": [
     1,
     3,
@@ -6695,7 +6724,7 @@
    "heure": "14:45",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LUDEM",
@@ -6709,7 +6738,13 @@
     "10": "QUERIDIA MIA",
     "11": "NEW BEDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    9,
+    11,
+    4
+   ],
    "ordre": [
     2,
     5,
