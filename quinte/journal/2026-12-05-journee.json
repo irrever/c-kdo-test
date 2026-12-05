@@ -306,7 +306,7 @@
    "heure": "15:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JOKER DE LA CRIERE",
@@ -326,7 +326,13 @@
     "15": "JASMINE DE VAU",
     "16": "IRU FUSHI"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    15,
+    13,
+    1,
+    6
+   ],
    "ordre": [
     11,
     6,
@@ -1550,7 +1556,7 @@
    "heure": "14:24",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MON MONE",
@@ -1568,7 +1574,13 @@
     "13": "LUTECIA DE THAIX",
     "14": "MI AMI JAP"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    3,
+    9,
+    14
+   ],
    "ordre": [
     11,
     3,
@@ -1643,7 +1655,7 @@
    "heure": "14:55",
    "distance": 4600,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "SPEED DES LANDES",
@@ -2308,7 +2320,7 @@
    "heure": "15:32",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "CHARM WRENS",
@@ -2326,7 +2338,13 @@
     "13": "TIGRE DORE",
     "14": "MADDOX"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    8,
+    9,
+    5
+   ],
    "ordre": [
     2,
     7,
@@ -4608,7 +4626,7 @@
    "heure": "15:40",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "NAXA DE PLAY",
@@ -5317,7 +5335,7 @@
    "heure": "15:20",
    "distance": 3100,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "GIDLEIGH PARK",
@@ -5327,7 +5345,13 @@
     "5": "MIGHTY BANDIT",
     "6": "MIRABAD"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    1,
+    6,
+    5
+   ],
    "ordre": [
     3,
     2,
@@ -6819,7 +6843,7 @@
    "heure": "15:20",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ROUDOUDOU",
@@ -6832,7 +6856,13 @@
     "8": "CANATIYANN",
     "9": "MUSISTAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    6,
+    3,
+    8
+   ],
    "ordre": [
     7,
     9,
