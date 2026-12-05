@@ -4092,7 +4092,7 @@
    "heure": "22:50",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "EL ORADOR",
@@ -4111,7 +4111,13 @@
     "14": "NO ME PILLA",
     "15": "SALTO DE LUZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    4,
+    6,
+    3
+   ],
    "ordre": [
     9,
     6,
@@ -6561,7 +6567,7 @@
    "heure": "22:53",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "PAPA GOLF",
@@ -6572,7 +6578,13 @@
     "6": "I KNOW I KNOW",
     "7": "DIVIN PROPOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    3,
+    2,
+    7
+   ],
    "ordre": [
     6,
     1,
