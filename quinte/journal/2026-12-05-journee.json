@@ -3030,7 +3030,7 @@
    "heure": "19:34",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KARLOVSKY",
@@ -3047,7 +3047,13 @@
     "12": "COSMIC MALPIC",
     "13": "REZELIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    7,
+    10,
+    4
+   ],
    "ordre": [
     13,
     1,
@@ -3122,7 +3128,7 @@
    "heure": "20:06",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "MANA MAHA",
@@ -3494,7 +3500,7 @@
    "heure": "19:50",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "ETHAN",
@@ -3511,7 +3517,13 @@
     "12": "EL TEKEZO",
     "13": "A VECES PUEDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    8,
+    13,
+    10
+   ],
    "ordre": [
     6,
     8,
@@ -5975,7 +5987,7 @@
    "heure": "19:53",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "APPROVED MISCHIEF",
@@ -5985,7 +5997,13 @@
     "5": "IT'S ON MY HONOR",
     "6": "STONE AGED"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    6,
+    1,
+    2
+   ],
    "ordre": [
     3,
     2,
