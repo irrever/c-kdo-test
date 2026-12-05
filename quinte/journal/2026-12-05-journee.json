@@ -3128,7 +3128,7 @@
    "heure": "20:06",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MANA MAHA",
@@ -3144,7 +3144,13 @@
     "11": "DAVALLIA",
     "12": "KATHALINA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    3,
+    7,
+    8
+   ],
    "ordre": [
     1,
     3,
@@ -3219,7 +3225,7 @@
    "heure": "20:36",
    "distance": 3100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "MICKAEL D'OO",
@@ -3598,7 +3604,7 @@
    "heure": "20:21",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "PASADO BUCANERO",
@@ -3611,7 +3617,13 @@
     "8": "GOOD RUNNER",
     "9": "NUNCA PERDONA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    5,
+    4,
+    2
+   ],
    "ordre": [
     6,
     8,
@@ -6064,7 +6076,7 @@
    "heure": "20:23",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NOBLE TIGER",
@@ -6077,7 +6089,13 @@
     "8": "LIGHTS OF BROADWAY",
     "9": "ROCK THE STARS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    7,
+    1,
+    2,
+    6
+   ],
    "ordre": [
     3,
     2,
