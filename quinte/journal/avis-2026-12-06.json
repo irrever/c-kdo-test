@@ -1,0 +1,188 @@
+{
+  "box": [
+    4,
+    9,
+    3,
+    13,
+    5,
+    2
+  ],
+  "top5": [
+    4,
+    9,
+    3,
+    13,
+    5
+  ],
+  "a_jouer": [
+    2,
+    6
+  ],
+  "a_eviter": [
+    10,
+    8
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 4,
+      "nom": "KATCHI QUICK",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.6248,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "IBISCUS MAN",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.486,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "LORD DELO",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4729,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "HULYSSE DIGEO",
+      "rang": 4,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4513,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "LASKO DES BROUSSES",
+      "rang": 5,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.4127,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "JENTIL DIESCHOOT",
+      "rang": 6,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3958,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "KIKA JOSSELYN",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3818,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "JINGLE DU PONT",
+      "rang": 8,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3804,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "ISOFOU DU CHENE",
+      "rang": 9,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3169,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "HANNIBAL TUILERIE",
+      "rang": 10,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.313,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "ILEO PIERJI",
+      "rang": 11,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2778,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "IMPERATOR D'ELA",
+      "rang": 12,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2518,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "JUSTIN BOLD",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1402,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "JEROBOAM D'ERABLE",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.0947,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-06",
+  "r": 1,
+  "c": 4,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-05T22:02:54+00:00"
+}

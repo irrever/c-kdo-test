@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-06",
+ "retroactif": false,
+ "fige_le": "2026-12-05T22:02:56",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 4,
+   "nom": "KATCHI QUICK",
+   "score": 0.859839038722324,
+   "p_victoire": 0.14782,
+   "p_top3": 0.410815,
+   "p_top5": 0.6248
+  },
+  {
+   "numero": 9,
+   "nom": "IBISCUS MAN",
+   "score": 0.7659344533030686,
+   "p_victoire": 0.10134,
+   "p_top3": 0.29783,
+   "p_top5": 0.486025
+  },
+  {
+   "numero": 3,
+   "nom": "LORD DELO",
+   "score": 0.7558730770099995,
+   "p_victoire": 0.098125,
+   "p_top3": 0.288425,
+   "p_top5": 0.47293
+  },
+  {
+   "numero": 13,
+   "nom": "HULYSSE DIGEO",
+   "score": 0.7398173782610906,
+   "p_victoire": 0.09217,
+   "p_top3": 0.273905,
+   "p_top5": 0.451265
+  },
+  {
+   "numero": 5,
+   "nom": "LASKO DES BROUSSES",
+   "score": 0.7108317374664385,
+   "p_victoire": 0.080805,
+   "p_top3": 0.246875,
+   "p_top5": 0.412675
+  },
+  {
+   "numero": 2,
+   "nom": "JENTIL DIESCHOOT",
+   "score": 0.6984710244324878,
+   "p_victoire": 0.077485,
+   "p_top3": 0.23449,
+   "p_top5": 0.395765
+  },
+  {
+   "numero": 1,
+   "nom": "KIKA JOSSELYN",
+   "score": 0.6880231168935365,
+   "p_victoire": 0.074795,
+   "p_top3": 0.22709,
+   "p_top5": 0.38182
+  },
+  {
+   "numero": 10,
+   "nom": "JINGLE DU PONT",
+   "score": 0.6849544516689449,
+   "p_victoire": 0.07391,
+   "p_top3": 0.225515,
+   "p_top5": 0.380355
+  },
+  {
+   "numero": 8,
+   "nom": "ISOFOU DU CHENE",
+   "score": 0.6293877592023267,
+   "p_victoire": 0.05934,
+   "p_top3": 0.1837,
+   "p_top5": 0.316855
+  },
+  {
+   "numero": 14,
+   "nom": "HANNIBAL TUILERIE",
+   "score": 0.6254109165770632,
+   "p_victoire": 0.05883,
+   "p_top3": 0.18186,
+   "p_top5": 0.312995
+  },
+  {
+   "numero": 6,
+   "nom": "ILEO PIERJI",
+   "score": 0.5914933523259974,
+   "p_victoire": 0.051055,
+   "p_top3": 0.15907,
+   "p_top5": 0.27781
+  },
+  {
+   "numero": 7,
+   "nom": "IMPERATOR D'ELA",
+   "score": 0.5645873904150183,
+   "p_victoire": 0.04476,
+   "p_top3": 0.14182,
+   "p_top5": 0.251785
+  },
+  {
+   "numero": 12,
+   "nom": "JUSTIN BOLD",
+   "score": 0.4062037501733939,
+   "p_victoire": 0.023635,
+   "p_top3": 0.07709,
+   "p_top5": 0.140225
+  },
+  {
+   "numero": 15,
+   "nom": "JEROBOAM D'ERABLE",
+   "score": 0.3001932099556921,
+   "p_victoire": 0.01593,
+   "p_top3": 0.051515,
+   "p_top5": 0.094695
+  }
+ ],
+ "ordre_predit": [
+  4,
+  9,
+  3,
+  13,
+  5
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     4,
+     9,
+     3
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.013115,
+    "par_combinaison": 0.013115
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.044485,
+    "par_combinaison": 0.01112125
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.093865,
+    "par_combinaison": 0.0093865
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.16227,
+    "par_combinaison": 0.0081135
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.007215,
+    "par_combinaison": 0.007215
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.027625,
+    "par_combinaison": 0.005525
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.067815,
+    "par_combinaison": 0.004521
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2,
+     1
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.134205,
+    "par_combinaison": 0.003834428571428571
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.0048,
+    "par_combinaison": 0.0048
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.02166,
+    "par_combinaison": 0.00361
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2,
+     1
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.060915,
+    "par_combinaison": 0.0029007142857142855
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2,
+     1,
+     10
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.13802,
+    "par_combinaison": 0.002464642857142857
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     4,
+     9,
+     3,
+     13,
+     5,
+     2,
+     1,
+     10,
+     8
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.24106,
+    "par_combinaison": 0.001913174603174603
+   }
+  ]
+ }
+}

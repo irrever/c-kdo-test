@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-06",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-06/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-05T22:02:52+00:00",
+  "presse": {
+    "parier": [
+      1,
+      13,
+      9,
+      8,
+      10,
+      4,
+      5,
+      3
+    ],
+    "cinq": null,
+    "bases": [
+      1,
+      13,
+      9
+    ],
+    "outsiders": [
+      2,
+      6,
+      7,
+      12,
+      14,
+      11
+    ],
+    "belles": [
+      8,
+      10,
+      4,
+      5,
+      3
+    ],
+    "delaisses": [
+      15
+    ]
+  },
+  "notre": [
+    {
+      "numero": 4,
+      "nom": "KATCHI QUICK",
+      "score": 0.8598,
+      "rang": 1,
+      "p_victoire": 0.1478,
+      "p_top5": 0.6248
+    },
+    {
+      "numero": 9,
+      "nom": "IBISCUS MAN",
+      "score": 0.7659,
+      "rang": 2,
+      "p_victoire": 0.1013,
+      "p_top5": 0.486
+    },
+    {
+      "numero": 3,
+      "nom": "LORD DELO",
+      "score": 0.7559,
+      "rang": 3,
+      "p_victoire": 0.0981,
+      "p_top5": 0.4729
+    },
+    {
+      "numero": 13,
+      "nom": "HULYSSE DIGEO",
+      "score": 0.7398,
+      "rang": 4,
+      "p_victoire": 0.0922,
+      "p_top5": 0.4513
+    },
+    {
+      "numero": 5,
+      "nom": "LASKO DES BROUSSES",
+      "score": 0.7108,
+      "rang": 5,
+      "p_victoire": 0.0808,
+      "p_top5": 0.4127
+    },
+    {
+      "numero": 2,
+      "nom": "JENTIL DIESCHOOT",
+      "score": 0.6985,
+      "rang": 6,
+      "p_victoire": 0.0775,
+      "p_top5": 0.3958
+    },
+    {
+      "numero": 1,
+      "nom": "KIKA JOSSELYN",
+      "score": 0.688,
+      "rang": 7,
+      "p_victoire": 0.0748,
+      "p_top5": 0.3818
+    },
+    {
+      "numero": 10,
+      "nom": "JINGLE DU PONT",
+      "score": 0.685,
+      "rang": 8,
+      "p_victoire": 0.0739,
+      "p_top5": 0.3804
+    },
+    {
+      "numero": 8,
+      "nom": "ISOFOU DU CHENE",
+      "score": 0.6294,
+      "rang": 9,
+      "p_victoire": 0.0593,
+      "p_top5": 0.3169
+    },
+    {
+      "numero": 14,
+      "nom": "HANNIBAL TUILERIE",
+      "score": 0.6254,
+      "rang": 10,
+      "p_victoire": 0.0588,
+      "p_top5": 0.313
+    },
+    {
+      "numero": 6,
+      "nom": "ILEO PIERJI",
+      "score": 0.5915,
+      "rang": 11,
+      "p_victoire": 0.0511,
+      "p_top5": 0.2778
+    },
+    {
+      "numero": 7,
+      "nom": "IMPERATOR D'ELA",
+      "score": 0.5646,
+      "rang": 12,
+      "p_victoire": 0.0448,
+      "p_top5": 0.2518
+    },
+    {
+      "numero": 12,
+      "nom": "JUSTIN BOLD",
+      "score": 0.4062,
+      "rang": 13,
+      "p_victoire": 0.0236,
+      "p_top5": 0.1402
+    },
+    {
+      "numero": 15,
+      "nom": "JEROBOAM D'ERABLE",
+      "score": 0.3002,
+      "rang": 14,
+      "p_victoire": 0.0159,
+      "p_top5": 0.0947
+    }
+  ]
+}
