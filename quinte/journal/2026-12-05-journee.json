@@ -931,7 +931,7 @@
    "heure": "11:05",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NOSTALGIE",
@@ -944,7 +944,13 @@
     "8": "NASSIRIA",
     "9": "NATURALLY DORRELLS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    7,
+    3,
+    9
+   ],
    "ordre": [
     4,
     5,
@@ -1019,7 +1025,7 @@
    "heure": "11:35",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "PRINCESS KARA",
