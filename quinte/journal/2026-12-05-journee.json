@@ -509,7 +509,7 @@
    "heure": "16:25",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MONACO",
@@ -524,7 +524,13 @@
     "10": "MOONWALK D'HERIPRE",
     "11": "MISTER BARRA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    6,
+    11,
+    7
+   ],
    "ordre": [
     7,
     9,
@@ -2431,7 +2437,7 @@
    "heure": "16:07",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MAGIC TREVILLE",
@@ -2450,7 +2456,13 @@
     "14": "LES TROIS VALLEES",
     "15": "FERNANDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    6,
+    4,
+    11,
+    1
+   ],
    "ordre": [
     3,
     4,
@@ -2525,7 +2537,7 @@
    "heure": "16:42",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "MEARAS STYLE",
@@ -4737,7 +4749,7 @@
    "heure": "16:15",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NO LIMIT SENOVILLE",
@@ -4756,7 +4768,13 @@
     "14": "NEWJOY REVERIE",
     "15": "NIKITA DE MONCHEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    10,
+    14,
+    1,
+    15
+   ],
    "ordre": [
     12,
     10,
@@ -4831,7 +4849,7 @@
    "heure": "16:45",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 15,
    "noms": {
     "1": "NATURA DE LA MOIRE",
@@ -5430,7 +5448,7 @@
    "heure": "16:00",
    "distance": 3200,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NEMEAN LION",
@@ -5446,7 +5464,13 @@
     "11": "JUST A GLANCE",
     "12": "IMAGINARIUM"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    5,
+    9,
+    11
+   ],
    "ordre": [
     11,
     8,
@@ -5521,7 +5545,7 @@
    "heure": "16:33",
    "distance": 5750,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "MARBLE SANDS",
