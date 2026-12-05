@@ -4192,7 +4192,7 @@
    "heure": "23:20",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SHIIKA",
@@ -4211,7 +4211,13 @@
     "14": "EL PUNTUO",
     "15": "OLD CITY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    3,
+    14,
+    10
+   ],
    "ordre": [
     11,
     6,
@@ -6652,7 +6658,7 @@
    "heure": "23:23",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ONE TIME WILLARD",
@@ -6664,7 +6670,13 @@
     "7": "NAME IT",
     "8": "SKIPPING STARS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    7,
+    5,
+    2
+   ],
    "ordre": [
     2,
     7,
