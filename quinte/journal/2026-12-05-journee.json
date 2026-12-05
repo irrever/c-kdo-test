@@ -407,7 +407,7 @@
    "heure": "15:50",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "LHOCIEMA",
@@ -428,7 +428,13 @@
     "16": "LUNA PARK",
     "17": "LIA DE LA MORTRIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    13,
+    7,
+    17
+   ],
    "ordre": [
     9,
     11,
@@ -1655,7 +1661,7 @@
    "heure": "14:55",
    "distance": 4600,
    "discipline": "Cross",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SPEED DES LANDES",
@@ -1668,7 +1674,13 @@
     "8": "KANDALIUS",
     "9": "PAIN BENIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    1,
+    5,
+    2
+   ],
    "ordre": [
     4,
     6,
@@ -2419,7 +2431,7 @@
    "heure": "16:07",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MAGIC TREVILLE",
@@ -4626,7 +4638,7 @@
    "heure": "15:40",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NAXA DE PLAY",
@@ -4644,7 +4656,13 @@
     "13": "NUIT DU PERCHE",
     "14": "NISABEL DIANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    13,
+    11,
+    9,
+    6
+   ],
    "ordre": [
     14,
     13,
@@ -4719,7 +4737,7 @@
    "heure": "16:15",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "NO LIMIT SENOVILLE",
@@ -5412,7 +5430,7 @@
    "heure": "16:00",
    "distance": 3200,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "NEMEAN LION",
@@ -6937,7 +6955,7 @@
    "heure": "15:55",
    "distance": 3000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NARQUOIS",
@@ -6951,7 +6969,13 @@
     "9": "NAZAREENNE",
     "10": "NESTLEY COLLONGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    4,
+    5,
+    8
+   ],
    "ordre": [
     1,
     6,
