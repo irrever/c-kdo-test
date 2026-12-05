@@ -605,7 +605,7 @@
    "heure": "17:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MOUNTAIN",
@@ -622,7 +622,13 @@
     "12": "MY DARLING DU RIS",
     "13": "MIRA DE FROULAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    12,
+    6,
+    11,
+    2
+   ],
    "ordre": [
     12,
     3,
@@ -697,7 +703,7 @@
    "heure": "17:35",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "LOULOU DE MYE",
@@ -2634,7 +2640,7 @@
    "heure": "17:17",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LA MOMY",
@@ -2650,7 +2656,13 @@
     "11": "MR GOODNIGHT",
     "12": "RECOLEROS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    12,
+    6,
+    11
+   ],
    "ordre": [
     4,
     8,
@@ -4955,7 +4967,7 @@
    "heure": "17:15",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "JIMMY DU GAZON",
@@ -4972,7 +4984,13 @@
     "12": "JAKA DU RUEL",
     "13": "KEOPS BEGONIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    12,
+    6,
+    3,
+    5
+   ],
    "ordre": [
     9,
     12,
