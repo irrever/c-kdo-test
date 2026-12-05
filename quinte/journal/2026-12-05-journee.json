@@ -799,7 +799,7 @@
    "heure": "18:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NEWZIRA JOSSELYN",
@@ -819,7 +819,13 @@
     "15": "NEEDREAM",
     "16": "NAHIA DIBAH"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    16,
+    4,
+    14,
+    7
+   ],
    "ordre": [
     6,
     3,
@@ -2841,7 +2847,7 @@
    "heure": "18:27",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "CHRISJONH",
@@ -2858,7 +2864,13 @@
     "12": "PIETASPEAR FAL",
     "13": "CARA MIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    12,
+    6,
+    4,
+    5
+   ],
    "ordre": [
     6,
     11,
@@ -3282,7 +3294,7 @@
    "heure": "18:44",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 15,
    "noms": {
     "1": "GRAN VERA",
@@ -5681,7 +5693,7 @@
    "heure": "18:23",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "VANISH",
@@ -5694,7 +5706,13 @@
     "8": "MISS BEETHOVEN",
     "9": "ELENIQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    7,
+    2,
+    3
+   ],
    "ordre": [
     6,
     4,
