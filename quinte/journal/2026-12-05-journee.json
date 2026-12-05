@@ -208,7 +208,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NIRVANA SPIRIT",
@@ -1441,7 +1441,7 @@
    "heure": "13:52",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "DENHAM RISK",
@@ -1463,7 +1463,13 @@
     "17": "DASHKA",
     "18": "FRIPON DE BALLON"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    9,
+    15,
+    3
+   ],
    "ordre": [
     2,
     1,
@@ -2098,7 +2104,7 @@
    "heure": "14:15",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LORENZO",
@@ -2116,7 +2122,13 @@
     "13": "FONTANA DI TREVI",
     "14": "ULTIMO MINUTO"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    2,
+    11,
+    9
+   ],
    "ordre": [
     11,
     4,
@@ -4384,7 +4396,7 @@
    "heure": "14:35",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "ME VOILA SACRE",
@@ -5127,7 +5139,7 @@
    "heure": "14:10",
    "distance": 4700,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LUD'OR",
@@ -5141,7 +5153,13 @@
     "9": "LORD SNOOTIE",
     "10": "PORT STATION"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    7,
+    1,
+    6
+   ],
    "ordre": [
     10,
     1,
@@ -5216,7 +5234,7 @@
    "heure": "14:45",
    "distance": 3100,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 4,
    "noms": {
     "1": "CRISTAL D'ESTRUVAL",
@@ -6600,7 +6618,7 @@
    "heure": "14:10",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "SHEARKAN",
@@ -6610,7 +6628,13 @@
     "5": "ECLAIRE LA VIE",
     "6": "MA MOME"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    2,
+    3,
+    4
+   ],
    "ordre": [
     2,
     6,
@@ -6671,7 +6695,7 @@
    "heure": "14:45",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "LUDEM",
