@@ -2945,7 +2945,7 @@
    "heure": "19:02",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "MARIA JOANA",
@@ -3294,7 +3294,7 @@
    "heure": "18:44",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "GRAN VERA",
@@ -3313,7 +3313,13 @@
     "14": "YA MAGICO",
     "15": "DOMINGO Y PRINCIPE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    1,
+    12,
+    4,
+    5
+   ],
    "ordre": [
     11,
     10,
@@ -5787,7 +5793,7 @@
    "heure": "18:53",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "I'M HOT",
@@ -5798,7 +5804,13 @@
     "6": "ONE MORE ROUND",
     "7": "VINO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    2,
+    4,
+    3
+   ],
    "ordre": [
     2,
     7,
