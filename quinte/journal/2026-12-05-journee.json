@@ -703,7 +703,7 @@
    "heure": "17:35",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LOULOU DE MYE",
@@ -718,7 +718,13 @@
     "10": "BULLET THE BLUESKY",
     "11": "DREAM MINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    6,
+    3,
+    8
+   ],
    "ordre": [
     3,
     6,
@@ -793,7 +799,7 @@
    "heure": "18:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "NEWZIRA JOSSELYN",
@@ -2737,7 +2743,7 @@
    "heure": "17:52",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "CICCIO BOY",
@@ -2754,7 +2760,13 @@
     "12": "MAESTRAL",
     "13": "CAZADERO"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    1,
+    6,
+    11
+   ],
    "ordre": [
     10,
     3,
