@@ -846,7 +846,7 @@
    "heure": "10:35",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "NABUCCO",
@@ -857,7 +857,13 @@
     "6": "NILTON",
     "7": "NEL OF THE VALLEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    1,
+    3,
+    7
+   ],
    "ordre": [
     2,
     6,
@@ -925,7 +931,7 @@
    "heure": "11:05",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "NOSTALGIE",
