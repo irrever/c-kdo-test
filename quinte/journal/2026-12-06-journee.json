@@ -111,7 +111,7 @@
    "heure": "13:58",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NARCO AS",
@@ -127,7 +127,13 @@
     "11": "NORMA JEANE",
     "12": "NEBRASKA DE GINIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    12,
+    3,
+    10,
+    1
+   ],
    "ordre": [
     12,
     10,
@@ -202,7 +208,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "JACK DES MALBERAUX",
@@ -1867,7 +1873,7 @@
    "heure": "14:15",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GOLD TWEET",
@@ -1879,7 +1885,13 @@
     "7": "VICTORY VALLEY",
     "8": "GINJA DES TAILLONS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    3,
+    1,
+    2
+   ],
    "ordre": [
     3,
     5,
@@ -3655,7 +3667,7 @@
    "heure": "14:20",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NARVAL D'ORGERES",
@@ -4508,7 +4520,7 @@
    "heure": "13:25",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MIDWAY D'OYSE",
@@ -4527,7 +4539,13 @@
     "14": "MARITZA DU PERCHE",
     "15": "MIA STEJELO"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    13,
+    14,
+    8,
+    15
+   ],
    "ordre": [
     10,
     14,
@@ -4602,7 +4620,7 @@
    "heure": "13:55",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "MUSTANGA DU NOYER",
@@ -5472,7 +5490,7 @@
    "heure": "14:35",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MORGANA JIEL",
@@ -6147,7 +6165,7 @@
    "heure": "14:45",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 8,
    "noms": {
     "1": "ALPHA DE CENTAURE",
