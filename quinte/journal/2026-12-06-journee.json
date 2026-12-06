@@ -600,7 +600,7 @@
    "heure": "17:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MUSTANG RACER",
@@ -2272,7 +2272,7 @@
    "heure": "16:42",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "WALWOOD",
@@ -2287,7 +2287,13 @@
     "10": "RUN AROUND",
     "11": "BALTA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    7,
+    8,
+    4
+   ],
    "ordre": [
     10,
     3,
@@ -4209,7 +4215,7 @@
    "heure": "16:50",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "MISTER LOVE QUICK",
@@ -5093,7 +5099,7 @@
    "heure": "15:55",
    "distance": 3025,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KOPEK BOURBON",
@@ -5112,7 +5118,13 @@
     "14": "KADOR DES TITHAIS",
     "15": "KARLIE MALCO"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    4,
+    13,
+    1,
+    7
+   ],
    "ordre": [
     13,
     3,
@@ -5986,7 +5998,7 @@
    "heure": "16:40",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JASMINE DES ETANGS",
@@ -6005,7 +6017,13 @@
     "14": "JUDICIEUSE ZAILER",
     "15": "JULIANA DES LUCAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    13,
+    5,
+    4,
+    7
+   ],
    "ordre": [
     8,
     12,
