@@ -2936,7 +2936,7 @@
    "heure": "20:35",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "THANKS STEVE",
@@ -2950,7 +2950,13 @@
     "9": "EQUAL MORRIS",
     "10": "TENGO UNA SONRISA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    2,
+    6,
+    10
+   ],
    "ordre": [
     8,
     2,
@@ -3025,7 +3031,7 @@
    "heure": "21:05",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "THESALONICA",
@@ -6565,7 +6571,7 @@
    "heure": "15:55",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SALSA TIM",
@@ -6577,7 +6583,13 @@
     "7": "CARIFTA",
     "8": "ESTRALIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    6,
+    2,
+    7
+   ],
    "ordre": [
     1,
     4,
