@@ -1003,7 +1003,7 @@
    "heure": "11:34",
    "distance": 4450,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "KLOE DE LAPRELLE",
@@ -1422,7 +1422,7 @@
    "heure": "11:17",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "MOSSDAM",
@@ -1431,7 +1431,13 @@
     "4": "SAINT LAURUS",
     "5": "LA DUCASSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
    "ordre": [
     3,
     2,
