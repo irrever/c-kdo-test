@@ -407,7 +407,7 @@
    "heure": "15:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MAGELLANO SUN",
@@ -423,7 +423,13 @@
     "11": "MILORD DE BUY",
     "12": "MALIUM"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    11,
+    6,
+    4,
+    8
+   ],
    "ordre": [
     3,
     12,
@@ -2071,7 +2077,7 @@
    "heure": "15:32",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SAINT SAVIN",
@@ -2084,7 +2090,13 @@
     "8": "BAD BOY DU BERLAIS",
     "9": "MISS MONTMARTRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    4,
+    6,
+    3
+   ],
    "ordre": [
     5,
     2,
@@ -2159,7 +2171,7 @@
    "heure": "16:07",
    "distance": 3500,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "FILE AU POTEAU",
@@ -3984,7 +3996,7 @@
    "heure": "15:50",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MENDES DE JED",
@@ -4001,7 +4013,13 @@
     "12": "MUSICA D'OURVILLE",
     "13": "MA BRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    1,
+    9,
+    12
+   ],
    "ordre": [
     5,
     12,
@@ -4855,7 +4873,7 @@
    "heure": "14:55",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LOVE ME DE MALIGUE",
@@ -4875,7 +4893,13 @@
     "15": "L'IDOLE DRY",
     "16": "LOLA DE VILLARD"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    11,
+    10,
+    9,
+    14
+   ],
    "ordre": [
     16,
     11,
@@ -4950,7 +4974,7 @@
    "heure": "15:25",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "JOSS D'ATTAQUE",
@@ -5737,7 +5761,7 @@
    "heure": "15:40",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KIWI DU BISSON",
@@ -5757,7 +5781,13 @@
     "15": "KOUIDITCH D'ABOMEY",
     "16": "KISMIE DE MEMARTIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    12,
+    15,
+    13,
+    7
+   ],
    "ordre": [
     13,
     16,
@@ -5832,7 +5862,7 @@
    "heure": "16:10",
    "distance": 2800,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "LIZA FLIGNY",
