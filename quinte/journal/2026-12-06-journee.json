@@ -504,7 +504,7 @@
    "heure": "16:25",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LEVIOSA",
@@ -519,7 +519,13 @@
     "10": "LAZAN DE PASSIEU",
     "11": "LE GRAAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    7,
+    5,
+    10
+   ],
    "ordre": [
     6,
     11,
@@ -2171,7 +2177,7 @@
    "heure": "16:07",
    "distance": 3500,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "FILE AU POTEAU",
@@ -2185,7 +2191,13 @@
     "9": "HERALISTE",
     "10": "ITIEPY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    4,
+    9,
+    8
+   ],
    "ordre": [
     5,
     2,
@@ -4094,7 +4106,7 @@
    "heure": "16:20",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "JAROD DE TRIOU",
@@ -4116,7 +4128,13 @@
     "17": "IDEAL DE NGANDA",
     "18": "IBLIS GEMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    3,
+    1,
+    6,
+    10
+   ],
    "ordre": [
     16,
     10,
@@ -4974,7 +4992,7 @@
    "heure": "15:25",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JOSS D'ATTAQUE",
@@ -4994,7 +5012,13 @@
     "15": "JUSTICE BRICKELL",
     "16": "JASMIN VIVANCIERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    14,
+    15,
+    11,
+    5
+   ],
    "ordre": [
     10,
     14,
@@ -5069,7 +5093,7 @@
    "heure": "15:55",
    "distance": 3025,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "KOPEK BOURBON",
@@ -5862,7 +5886,7 @@
    "heure": "16:10",
    "distance": 2800,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LIZA FLIGNY",
@@ -5881,7 +5905,13 @@
     "15": "KAMAY DES CORONS",
     "16": "LAURO FLIGNY"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    4,
+    16,
+    14,
+    13
+   ],
    "ordre": [
     15,
     12,
@@ -5956,7 +5986,7 @@
    "heure": "16:40",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "JASMINE DES ETANGS",
