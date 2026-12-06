@@ -3319,7 +3319,7 @@
    "heure": "22:35",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "QUINTANAR DEL REY",
@@ -3337,7 +3337,13 @@
     "14": "MAXIMUS DA LAGOA",
     "15": "REGAL COMETA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    14,
+    3,
+    1,
+    2
+   ],
    "ordre": [
     13,
     15,
@@ -3412,7 +3418,7 @@
    "heure": "23:05",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "SOMBRIO PANORAMA",
