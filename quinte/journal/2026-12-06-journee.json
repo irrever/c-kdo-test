@@ -841,7 +841,7 @@
    "heure": "10:25",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "EL PROFESSOR",
@@ -850,7 +850,13 @@
     "4": "AREYOUONTHELIST",
     "5": "SWEET MARY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    1,
+    5,
+    3
+   ],
    "ordre": [
     3,
     1,
