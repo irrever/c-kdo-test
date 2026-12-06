@@ -308,7 +308,7 @@
    "heure": "15:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "KIKA JOSSELYN",
@@ -326,7 +326,13 @@
     "14": "HANNIBAL TUILERIE",
     "15": "JEROBOAM D'ERABLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    2,
+    1,
+    7
+   ],
    "ordre": [
     4,
     9,
@@ -2065,7 +2071,7 @@
    "heure": "15:32",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "SAINT SAVIN",
@@ -3778,7 +3784,7 @@
    "heure": "14:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NEWMAN DE HOUELLE",
@@ -3796,7 +3802,13 @@
     "13": "NIMOKO STAR",
     "14": "NARANJA D'AVRAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    8,
+    14,
+    1
+   ],
    "ordre": [
     8,
     10,
@@ -3871,7 +3883,7 @@
    "heure": "15:20",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LA VITA VEETA",
@@ -3891,7 +3903,13 @@
     "15": "LOLA DE LA DOUCE",
     "16": "LIYAVA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    14,
+    11,
+    1,
+    13
+   ],
    "ordre": [
     6,
     12,
@@ -4736,7 +4754,7 @@
    "heure": "14:25",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LE SENS DE PADD",
@@ -4756,7 +4774,13 @@
     "15": "LE BOSS DANOVER",
     "16": "LEO PERRINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    7,
+    6,
+    8,
+    1
+   ],
    "ordre": [
     10,
     16,
@@ -4831,7 +4855,7 @@
    "heure": "14:55",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "LOVE ME DE MALIGUE",
@@ -5614,7 +5638,7 @@
    "heure": "15:10",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "JUMPING DU RIB",
@@ -5632,7 +5656,13 @@
     "14": "IN LOVE D'ECAJEUL",
     "15": "JOG JELOCA"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    5,
+    4,
+    9,
+    3
+   ],
    "ordre": [
     3,
     14,
@@ -5707,7 +5737,7 @@
    "heure": "15:40",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "KIWI DU BISSON",
