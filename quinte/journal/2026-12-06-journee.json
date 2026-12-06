@@ -600,7 +600,7 @@
    "heure": "17:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MUSTANG RACER",
@@ -619,7 +619,13 @@
     "14": "KISS ME AGAIN",
     "16": "HALFAN SPEED"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    11,
+    2,
+    7
+   ],
    "ordre": [
     2,
     6,
@@ -694,7 +700,7 @@
    "heure": "17:35",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "MINA DRY",
@@ -2368,7 +2374,7 @@
    "heure": "17:17",
    "distance": 2600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "AMELIORE",
@@ -2382,7 +2388,13 @@
     "9": "NUEVO QUARTZ",
     "10": "XAARTA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    4,
+    3,
+    6
+   ],
    "ordre": [
     4,
     2,
@@ -4215,7 +4227,7 @@
    "heure": "16:50",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MISTER LOVE QUICK",
@@ -4231,7 +4243,13 @@
     "11": "MYFELLITO",
     "12": "MANON DU GOUTIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    12,
+    8,
+    2,
+    10
+   ],
    "ordre": [
     7,
     8,
@@ -4306,7 +4324,7 @@
    "heure": "17:20",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "HIBISCUS DE MAISY",
