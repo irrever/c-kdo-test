@@ -3124,7 +3124,7 @@
    "heure": "21:35",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ULTRA BLACK",
@@ -3140,7 +3140,13 @@
     "11": "NOVATO FEVER",
     "12": "INGRID ZUN"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    11,
+    2,
+    3
+   ],
    "ordre": [
     4,
     5,
@@ -3215,7 +3221,7 @@
    "heure": "22:05",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "ULTIMATE BEST",
@@ -6670,7 +6676,7 @@
    "heure": "16:30",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "OUREA",
@@ -6680,7 +6686,13 @@
     "5": "MISS DARIANA",
     "6": "ONE REPUBLIK"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    2,
+    4,
+    3
+   ],
    "ordre": [
     6,
     1,
