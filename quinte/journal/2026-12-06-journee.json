@@ -910,7 +910,7 @@
    "heure": "11:00",
    "distance": 3650,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KABAL D'OC AA",
@@ -922,7 +922,13 @@
     "8": "ROSE DE BOSDA AA",
     "9": "MULAN DE LA BRUNIE AA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    1,
+    8,
+    9
+   ],
    "ordre": [
     1,
     8,
