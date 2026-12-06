@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KLASS D'ESPOIR",
@@ -30,7 +30,13 @@
     "15": "IL MIO",
     "16": "ICONE PLANCHETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    8,
+    10,
+    7,
+    12
+   ],
    "ordre": [
     8,
     12,
@@ -105,7 +111,7 @@
    "heure": "13:58",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "NARCO AS",
@@ -1290,7 +1296,7 @@
    "heure": "13:20",
    "distance": 4200,
    "discipline": "Cross",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "FIRST MARVEL",
@@ -1300,7 +1306,13 @@
     "5": "BABAORUM",
     "6": "ELLIE'STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    2,
+    4,
+    6
+   ],
    "ordre": [
     1,
     5,
@@ -1361,7 +1373,7 @@
    "heure": "13:55",
    "distance": 4650,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "JAZZ DE CANDALE AA",
@@ -1372,7 +1384,13 @@
     "6": "SHIVA DE CANDALE AA",
     "7": "NEVIS DE CANDALE AA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    1,
+    6,
+    7
+   ],
    "ordre": [
     1,
     6,
@@ -1756,7 +1774,7 @@
    "heure": "13:40",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "LOVELY JAP",
@@ -1768,7 +1786,13 @@
     "7": "MENTION SPECIALE",
     "8": "NOIRE WULF"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    7,
+    4,
+    1
+   ],
    "ordre": [
     6,
     2,
@@ -3532,7 +3556,7 @@
    "heure": "13:50",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "OLVERA BELLA",
@@ -3550,7 +3574,13 @@
     "13": "ONE TEJY",
     "14": "OLIWOOD LOUANGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    5,
+    13,
+    1,
+    4
+   ],
    "ordre": [
     8,
     9,
@@ -4379,7 +4409,7 @@
    "heure": "12:55",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NEVER LOSER",
@@ -4397,7 +4427,13 @@
     "13": "NO WIN NO GIN",
     "14": "NUMBER CASH"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    5,
+    3,
+    1
+   ],
    "ordre": [
     1,
     2,
@@ -4472,7 +4508,7 @@
    "heure": "13:25",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "MIDWAY D'OYSE",
@@ -5335,7 +5371,7 @@
    "heure": "13:55",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MAEVA DES LANDIERS",
@@ -5355,7 +5391,13 @@
     "15": "MELODY DE BENOISE",
     "16": "MOLITA"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    8,
+    5,
+    2,
+    9
+   ],
    "ordre": [
     11,
     14,
