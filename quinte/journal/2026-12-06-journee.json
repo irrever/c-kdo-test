@@ -794,7 +794,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LEOLIO",
@@ -814,7 +814,13 @@
     "15": "LE BARON BEZILLAT",
     "16": "L'ARCHANGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    4,
+    14,
+    16,
+    7
+   ],
    "ordre": [
     16,
     5,
@@ -2571,7 +2577,7 @@
    "heure": "18:29",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "COMME QUOI",
@@ -2584,7 +2590,13 @@
     "8": "CEDRUS",
     "9": "LADY VITESSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    2,
+    8,
+    1
+   ],
    "ordre": [
     3,
     4,
@@ -6134,7 +6146,7 @@
    "heure": "13:00",
    "distance": 3800,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "INTOUCHABLE AR",
@@ -6143,7 +6155,13 @@
     "4": "FLIGHT COMMODORE",
     "5": "GET D'ERONVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    1,
+    5,
+    4
+   ],
    "ordre": [
     3,
     5,
@@ -6197,7 +6215,7 @@
    "heure": "13:35",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 5,
    "noms": {
     "1": "FALA CHOP",
