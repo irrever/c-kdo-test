@@ -1003,7 +1003,7 @@
    "heure": "11:34",
    "distance": 4450,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "KLOE DE LAPRELLE",
@@ -1016,7 +1016,13 @@
     "8": "MAGIC DAVIER",
     "9": "DEMON VERT"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    4,
+    5,
+    8
+   ],
    "ordre": [
     5,
     3,
@@ -1091,7 +1097,7 @@
    "heure": "12:10",
    "distance": 3450,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "NOUS AUTRES",
@@ -1491,7 +1497,7 @@
    "heure": "11:53",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "DEDEL",
@@ -1501,7 +1507,13 @@
     "5": "PRINCESS DINO",
     "6": "L'ASTROBALE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    3,
+    6,
+    5
+   ],
    "ordre": [
     2,
     1,
