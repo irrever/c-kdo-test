@@ -1097,7 +1097,7 @@
    "heure": "12:10",
    "distance": 3450,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NOUS AUTRES",
@@ -1112,7 +1112,13 @@
     "11": "LOUDEJUMI",
     "12": "CASTEL DES CARRES"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    10,
+    6,
+    9,
+    8
+   ],
    "ordre": [
     6,
     1,
@@ -1574,7 +1580,7 @@
    "heure": "12:28",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 6,
    "noms": {
     "1": "MISTRAL MORIVIERE",
@@ -4251,7 +4257,7 @@
    "heure": "12:25",
    "distance": 2275,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "OMBREE MADRIK",
@@ -4268,7 +4274,13 @@
     "12": "OCCA D'OCCAGNES",
     "13": "ORADA BELLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    3,
+    4,
+    5,
+    13
+   ],
    "ordre": [
     1,
     2,
@@ -5001,7 +5013,7 @@
    "heure": "12:20",
    "distance": 2225,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "OCEANE D'AMOUR",
@@ -5019,7 +5031,13 @@
     "13": "ORION DREAM",
     "14": "OPERA GARNIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    14,
+    6,
+    11,
+    5
+   ],
    "ordre": [
     14,
     1,
