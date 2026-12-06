@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "KLASS D'ESPOIR",
@@ -1290,7 +1290,7 @@
    "heure": "13:20",
    "distance": 4200,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 6,
    "noms": {
     "1": "FIRST MARVEL",
@@ -1663,7 +1663,7 @@
    "heure": "13:03",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ITS NOW",
@@ -1675,7 +1675,13 @@
     "7": "ZELKER",
     "8": "MON EMINENTE STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    2,
+    3,
+    8
+   ],
    "ordre": [
     5,
     8,
@@ -3425,7 +3431,7 @@
    "heure": "13:20",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NANCA DU VIVIER",
@@ -3445,7 +3451,13 @@
     "16": "NYDAM DE FELLIERE",
     "17": "NUAGE D'ENFER"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    16,
+    17,
+    9,
+    10
+   ],
    "ordre": [
     1,
     2,
@@ -5224,7 +5236,7 @@
    "heure": "13:25",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NELUMBO PHIL",
@@ -5242,7 +5254,13 @@
     "13": "NEXON DU HANOY",
     "14": "NAPOLEON RENKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    5,
+    11,
+    13
+   ],
    "ordre": [
     6,
     11,
