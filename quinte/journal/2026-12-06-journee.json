@@ -3418,7 +3418,7 @@
    "heure": "23:05",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "SOMBRIO PANORAMA",
@@ -3433,7 +3433,13 @@
     "10": "SHINTONIC",
     "11": "JORGE DOMINGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    5,
+    7,
+    2
+   ],
    "ordre": [
     5,
     1,
@@ -3508,7 +3514,7 @@
    "heure": "23:35",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "VALTRA",
