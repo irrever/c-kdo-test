@@ -2851,7 +2851,7 @@
    "heure": "20:06",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LA REINE CHRIS",
@@ -2862,7 +2862,13 @@
     "6": "BAZOUKA",
     "7": "SAINTE ROMY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    1,
+    4,
+    7
+   ],
    "ordre": [
     1,
     2,
@@ -6381,7 +6387,7 @@
    "heure": "14:45",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ALPHA DE CENTAURE",
@@ -6393,7 +6399,13 @@
     "7": "ESPRITSAUVAGE",
     "8": "PRINCESSE MEVALIK"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    6,
+    4,
+    7
+   ],
    "ordre": [
     2,
     4,
