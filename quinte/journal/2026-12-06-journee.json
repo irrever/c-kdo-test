@@ -3221,7 +3221,7 @@
    "heure": "22:05",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "ULTIMATE BEST",
@@ -3238,7 +3238,13 @@
     "12": "LUCKY STRIKE",
     "13": "JOY FROM EDEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    11,
+    13,
+    3,
+    5
+   ],
    "ordre": [
     10,
     5,
@@ -3313,7 +3319,7 @@
    "heure": "22:35",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "QUINTANAR DEL REY",
