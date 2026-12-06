@@ -1193,7 +1193,7 @@
    "heure": "12:45",
    "distance": 3650,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LE CAULE",
@@ -1209,7 +1209,13 @@
     "11": "KATE TO WIN",
     "12": "GALET D'OUDAIRIES"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    12,
+    11,
+    6
+   ],
    "ordre": [
     10,
     4,
@@ -1580,7 +1586,7 @@
    "heure": "12:28",
    "distance": 4400,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "MISTRAL MORIVIERE",
@@ -1590,7 +1596,13 @@
     "5": "KAP OF GOLD",
     "6": "PASSIONATA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    6,
+    1,
+    5
+   ],
    "ordre": [
     2,
     1,
@@ -1651,7 +1663,7 @@
    "heure": "13:03",
    "distance": 3600,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "ITS NOW",
@@ -5112,7 +5124,7 @@
    "heure": "12:50",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NAJA MAJERO",
@@ -5131,7 +5143,13 @@
     "14": "NAOS DREAM",
     "15": "NO STRESS JERSOP"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    7,
+    15,
+    3,
+    6
+   ],
    "ordre": [
     13,
     12,
