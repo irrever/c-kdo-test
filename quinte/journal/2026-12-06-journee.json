@@ -208,7 +208,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JACK DES MALBERAUX",
@@ -227,7 +227,13 @@
     "14": "IN LOVE REGLISSE",
     "15": "GOUTIER CELESTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    6,
+    3,
+    5
+   ],
    "ordre": [
     8,
     5,
@@ -1966,7 +1972,7 @@
    "heure": "14:50",
    "distance": 4300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "COEUR D'AMOUR",
@@ -1978,7 +1984,13 @@
     "7": "JET BLUE",
     "8": "NEW YORK STRIP"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    6,
+    3,
+    7
+   ],
    "ordre": [
     8,
     5,
@@ -3667,7 +3679,7 @@
    "heure": "14:20",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NARVAL D'ORGERES",
@@ -3685,7 +3697,13 @@
     "13": "NAOMI NICE",
     "14": "NIKITA DE PAYNS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    8,
+    6,
+    12,
+    9
+   ],
    "ordre": [
     6,
     1,
@@ -3760,7 +3778,7 @@
    "heure": "14:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NEWMAN DE HOUELLE",
@@ -4620,7 +4638,7 @@
    "heure": "13:55",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MUSTANGA DU NOYER",
@@ -4637,7 +4655,13 @@
     "13": "MILZANO DU BOSSU",
     "14": "MARGOT DE BETAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    7,
+    10,
+    5
+   ],
    "ordre": [
     7,
     11,
@@ -4712,7 +4736,7 @@
    "heure": "14:25",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "LE SENS DE PADD",
@@ -5490,7 +5514,7 @@
    "heure": "14:35",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MORGANA JIEL",
@@ -5509,7 +5533,13 @@
     "14": "MONA VILI",
     "15": "MISS MOUROTAISE"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    1,
+    3,
+    10,
+    14
+   ],
    "ordre": [
     12,
     10,
@@ -5584,7 +5614,7 @@
    "heure": "15:10",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "JUMPING DU RIB",
@@ -6165,7 +6195,7 @@
    "heure": "14:45",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "before",
    "partants": 8,
    "noms": {
     "1": "ALPHA DE CENTAURE",
