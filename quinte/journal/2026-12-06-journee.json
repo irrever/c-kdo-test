@@ -700,7 +700,7 @@
    "heure": "17:35",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MINA DRY",
@@ -713,7 +713,13 @@
     "8": "MAGNOLIADARCHE",
     "9": "MAINTENANTOUJAMAIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    7,
+    6,
+    5
+   ],
    "ordre": [
     6,
     9,
@@ -788,7 +794,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "LEOLIO",
@@ -2469,7 +2475,7 @@
    "heure": "17:52",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "BOUDECHOU",
@@ -2484,7 +2490,13 @@
     "11": "ROUBO MONDIAL",
     "12": "SILVER WOMAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    10,
+    1,
+    6,
+    7
+   ],
    "ordre": [
     1,
     9,
@@ -4324,7 +4336,7 @@
    "heure": "17:20",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "HIBISCUS DE MAISY",
@@ -4344,7 +4356,13 @@
     "15": "HEGA DES LANDIERS",
     "16": "JIM CADE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    3,
+    14,
+    12
+   ],
    "ordre": [
     3,
     12,
@@ -6116,7 +6134,7 @@
    "heure": "13:00",
    "distance": 3800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 5,
    "noms": {
     "1": "INTOUCHABLE AR",
