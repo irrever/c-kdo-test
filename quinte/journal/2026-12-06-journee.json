@@ -3031,7 +3031,7 @@
    "heure": "21:05",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "THESALONICA",
@@ -3043,7 +3043,13 @@
     "7": "SERENA VITORIA",
     "8": "LINDA MUCHACHA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    5,
+    7,
+    1
+   ],
    "ordre": [
     5,
     3,
@@ -3118,7 +3124,7 @@
    "heure": "21:35",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "ULTRA BLACK",
@@ -6664,7 +6670,7 @@
    "heure": "16:30",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 6,
    "noms": {
     "1": "OUREA",
