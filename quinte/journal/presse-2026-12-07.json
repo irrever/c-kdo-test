@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-07",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-07/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-06T22:02:56+00:00",
+  "presse": {
+    "parier": [
+      12,
+      16,
+      8,
+      6,
+      13,
+      4,
+      3,
+      9
+    ],
+    "cinq": null,
+    "bases": [
+      12,
+      16
+    ],
+    "outsiders": [
+      7,
+      10,
+      14,
+      11
+    ],
+    "belles": [
+      8,
+      6,
+      13,
+      4,
+      3,
+      9
+    ],
+    "delaisses": [
+      15,
+      1,
+      5,
+      2
+    ]
+  },
+  "notre": [
+    {
+      "numero": 9,
+      "nom": "LUSANIO DE WARNOC",
+      "score": 0.8063,
+      "rang": 1,
+      "p_victoire": 0.1259,
+      "p_top5": 0.5488
+    },
+    {
+      "numero": 16,
+      "nom": "LORD TURGOT",
+      "score": 0.7808,
+      "rang": 2,
+      "p_victoire": 0.1128,
+      "p_top5": 0.5106
+    },
+    {
+      "numero": 12,
+      "nom": "LE BILLET VERT",
+      "score": 0.7125,
+      "rang": 3,
+      "p_victoire": 0.0869,
+      "p_top5": 0.4171
+    },
+    {
+      "numero": 3,
+      "nom": "LUCKY MESLOIS",
+      "score": 0.7036,
+      "rang": 4,
+      "p_victoire": 0.0841,
+      "p_top5": 0.4068
+    },
+    {
+      "numero": 13,
+      "nom": "LADY BIRD JENILAT",
+      "score": 0.6682,
+      "rang": 5,
+      "p_victoire": 0.0722,
+      "p_top5": 0.3628
+    },
+    {
+      "numero": 4,
+      "nom": "LOCO FLIGNY",
+      "score": 0.6233,
+      "rang": 6,
+      "p_victoire": 0.0595,
+      "p_top5": 0.3129
+    },
+    {
+      "numero": 8,
+      "nom": "LAGNU MAG",
+      "score": 0.5997,
+      "rang": 7,
+      "p_victoire": 0.0549,
+      "p_top5": 0.2864
+    },
+    {
+      "numero": 15,
+      "nom": "LEADER DE JOUDES",
+      "score": 0.5981,
+      "rang": 8,
+      "p_victoire": 0.0546,
+      "p_top5": 0.2853
+    },
+    {
+      "numero": 10,
+      "nom": "LINNA DE VANDEL",
+      "score": 0.5932,
+      "rang": 9,
+      "p_victoire": 0.0545,
+      "p_top5": 0.2811
+    },
+    {
+      "numero": 14,
+      "nom": "LAMONT DU DOUET",
+      "score": 0.5808,
+      "rang": 10,
+      "p_victoire": 0.051,
+      "p_top5": 0.2702
+    },
+    {
+      "numero": 7,
+      "nom": "LERIKA DU CHENE",
+      "score": 0.5632,
+      "rang": 11,
+      "p_victoire": 0.048,
+      "p_top5": 0.2547
+    },
+    {
+      "numero": 11,
+      "nom": "LORD DE LOIRON",
+      "score": 0.5558,
+      "rang": 12,
+      "p_victoire": 0.0463,
+      "p_top5": 0.2479
+    },
+    {
+      "numero": 6,
+      "nom": "LEGACY JIEL",
+      "score": 0.5194,
+      "rang": 13,
+      "p_victoire": 0.0407,
+      "p_top5": 0.2183
+    },
+    {
+      "numero": 2,
+      "nom": "L'ENVIE D'HERFRAIE",
+      "score": 0.5139,
+      "rang": 14,
+      "p_victoire": 0.0389,
+      "p_top5": 0.2119
+    },
+    {
+      "numero": 1,
+      "nom": "L'AMOUR",
+      "score": 0.5132,
+      "rang": 15,
+      "p_victoire": 0.0387,
+      "p_top5": 0.2132
+    },
+    {
+      "numero": 5,
+      "nom": "LIVANTO KALOUMA",
+      "score": 0.4584,
+      "rang": 16,
+      "p_victoire": 0.031,
+      "p_top5": 0.1722
+    }
+  ]
+}

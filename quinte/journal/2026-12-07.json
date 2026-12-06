@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-07",
+ "retroactif": false,
+ "fige_le": "2026-12-06T22:03:02",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 9,
+   "nom": "LUSANIO DE WARNOC",
+   "score": 0.8063154386994593,
+   "p_victoire": 0.12591,
+   "p_top3": 0.35424,
+   "p_top5": 0.548765
+  },
+  {
+   "numero": 16,
+   "nom": "LORD TURGOT",
+   "score": 0.7808284983222272,
+   "p_victoire": 0.11276,
+   "p_top3": 0.32317,
+   "p_top5": 0.51063
+  },
+  {
+   "numero": 12,
+   "nom": "LE BILLET VERT",
+   "score": 0.7125394021096598,
+   "p_victoire": 0.086915,
+   "p_top3": 0.254775,
+   "p_top5": 0.417095
+  },
+  {
+   "numero": 3,
+   "nom": "LUCKY MESLOIS",
+   "score": 0.703612335128368,
+   "p_victoire": 0.084105,
+   "p_top3": 0.248785,
+   "p_top5": 0.40676
+  },
+  {
+   "numero": 13,
+   "nom": "LADY BIRD JENILAT",
+   "score": 0.668154089498218,
+   "p_victoire": 0.072245,
+   "p_top3": 0.217095,
+   "p_top5": 0.36277
+  },
+  {
+   "numero": 4,
+   "nom": "LOCO FLIGNY",
+   "score": 0.6233009602094959,
+   "p_victoire": 0.059465,
+   "p_top3": 0.18414,
+   "p_top5": 0.31294
+  },
+  {
+   "numero": 8,
+   "nom": "LAGNU MAG",
+   "score": 0.5997302212488945,
+   "p_victoire": 0.054915,
+   "p_top3": 0.168125,
+   "p_top5": 0.286425
+  },
+  {
+   "numero": 15,
+   "nom": "LEADER DE JOUDES",
+   "score": 0.5980738672139103,
+   "p_victoire": 0.05463,
+   "p_top3": 0.167945,
+   "p_top5": 0.28526
+  },
+  {
+   "numero": 10,
+   "nom": "LINNA DE VANDEL",
+   "score": 0.5931506512192446,
+   "p_victoire": 0.054455,
+   "p_top3": 0.16603,
+   "p_top5": 0.281065
+  },
+  {
+   "numero": 14,
+   "nom": "LAMONT DU DOUET",
+   "score": 0.5808066917634805,
+   "p_victoire": 0.051015,
+   "p_top3": 0.157155,
+   "p_top5": 0.27017
+  },
+  {
+   "numero": 7,
+   "nom": "LERIKA DU CHENE",
+   "score": 0.5631669077385256,
+   "p_victoire": 0.04797,
+   "p_top3": 0.14817,
+   "p_top5": 0.254665
+  },
+  {
+   "numero": 11,
+   "nom": "LORD DE LOIRON",
+   "score": 0.5557612176093968,
+   "p_victoire": 0.04627,
+   "p_top3": 0.143655,
+   "p_top5": 0.247855
+  },
+  {
+   "numero": 6,
+   "nom": "LEGACY JIEL",
+   "score": 0.5194198221455733,
+   "p_victoire": 0.04071,
+   "p_top3": 0.126335,
+   "p_top5": 0.21834
+  },
+  {
+   "numero": 2,
+   "nom": "L'ENVIE D'HERFRAIE",
+   "score": 0.5138505513574215,
+   "p_victoire": 0.03893,
+   "p_top3": 0.12146,
+   "p_top5": 0.21186
+  },
+  {
+   "numero": 1,
+   "nom": "L'AMOUR",
+   "score": 0.5132464263054671,
+   "p_victoire": 0.038665,
+   "p_top3": 0.121425,
+   "p_top5": 0.21316
+  },
+  {
+   "numero": 5,
+   "nom": "LIVANTO KALOUMA",
+   "score": 0.4584120515786653,
+   "p_victoire": 0.03104,
+   "p_top3": 0.097495,
+   "p_top5": 0.17224
+  }
+ ],
+ "ordre_predit": [
+  9,
+  16,
+  12,
+  3,
+  13
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     9,
+     16,
+     12
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01055,
+    "par_combinaison": 0.01055
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.035305,
+    "par_combinaison": 0.00882625
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.072085,
+    "par_combinaison": 0.0072085
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.11672,
+    "par_combinaison": 0.005836
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.005185,
+    "par_combinaison": 0.005185
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.018915,
+    "par_combinaison": 0.0037830000000000003
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.042095,
+    "par_combinaison": 0.0028063333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4,
+     8
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.07518,
+    "par_combinaison": 0.0021479999999999997
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.002925,
+    "par_combinaison": 0.002925
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.01151,
+    "par_combinaison": 0.0019183333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4,
+     8
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.027765,
+    "par_combinaison": 0.0013221428571428572
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4,
+     8,
+     15
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.056595,
+    "par_combinaison": 0.001010625
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     9,
+     16,
+     12,
+     3,
+     13,
+     4,
+     8,
+     15,
+     10
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.10291,
+    "par_combinaison": 0.0008167460317460317
+   }
+  ]
+ }
+}

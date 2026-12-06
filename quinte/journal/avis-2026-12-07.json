@@ -1,0 +1,214 @@
+{
+  "box": [
+    9,
+    16,
+    13,
+    15,
+    7,
+    11
+  ],
+  "top5": [
+    9,
+    16,
+    12,
+    3,
+    13
+  ],
+  "a_jouer": [
+    15,
+    7,
+    11,
+    2
+  ],
+  "a_eviter": [
+    12,
+    3,
+    4,
+    6
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 9,
+      "nom": "LUSANIO DE WARNOC",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5488,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "LORD TURGOT",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5106,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "LE BILLET VERT",
+      "rang": 3,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4171,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "LUCKY MESLOIS",
+      "rang": 4,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4068,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "LADY BIRD JENILAT",
+      "rang": 5,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3628,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "LOCO FLIGNY",
+      "rang": 6,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3129,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "LAGNU MAG",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2864,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "LEADER DE JOUDES",
+      "rang": 8,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2853,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "LINNA DE VANDEL",
+      "rang": 9,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.2811,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "LAMONT DU DOUET",
+      "rang": 10,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2702,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "LERIKA DU CHENE",
+      "rang": 11,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2547,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "LORD DE LOIRON",
+      "rang": 12,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2479,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "LEGACY JIEL",
+      "rang": 13,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2183,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "L'ENVIE D'HERFRAIE",
+      "rang": 14,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2119,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "L'AMOUR",
+      "rang": 15,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2132,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "LIVANTO KALOUMA",
+      "rang": 16,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1722,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-07",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-06T22:02:59+00:00"
+}
