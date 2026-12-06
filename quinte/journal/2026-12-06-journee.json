@@ -2756,7 +2756,7 @@
    "heure": "19:34",
    "distance": 2600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "RAW ENERGY",
@@ -2770,7 +2770,13 @@
     "9": "PORT SANTA PONSA",
     "10": "HASHTAG JOA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    8,
+    2,
+    5
+   ],
    "ordre": [
     2,
     4,
@@ -6290,7 +6296,7 @@
    "heure": "14:10",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LA PANTHOURIE",
@@ -6301,7 +6307,13 @@
     "6": "CHASSEUR DE PRIME",
     "7": "RICHAUNERADOXE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    1,
+    7,
+    5
+   ],
    "ordre": [
     1,
     4,
