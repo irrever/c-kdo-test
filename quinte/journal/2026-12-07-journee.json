@@ -2795,7 +2795,7 @@
    "heure": "19:27",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SHANVICTUS",
@@ -2807,7 +2807,13 @@
     "7": "LATE NIGHT",
     "8": "ZENATA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    1,
+    7,
+    8
+   ],
    "ordre": [
     4,
     6,
@@ -2978,7 +2984,7 @@
    "heure": "19:11",
    "distance": 2840,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ETTORE ROSS",
@@ -2994,7 +3000,13 @@
     "11": "INTREPIDE MARCEAUX",
     "12": "MYSTIC DE REUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    3,
+    11,
+    6
+   ],
    "ordre": [
     8,
     12,
@@ -3898,7 +3910,7 @@
    "heure": "19:30",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MARWIN",
@@ -3913,7 +3925,13 @@
     "10": "MAHARANI",
     "12": "MAD MAX BOND"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    1,
+    2,
+    3
+   ],
    "ordre": [
     8,
     1,
