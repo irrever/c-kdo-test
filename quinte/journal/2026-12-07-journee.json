@@ -404,7 +404,7 @@
    "heure": "16:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MERCURE",
@@ -422,7 +422,13 @@
     "13": "MEXICAIN",
     "14": "METEORE ETOILE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    12,
+    11,
+    14
+   ],
    "ordre": [
     5,
     12,
@@ -2290,7 +2296,7 @@
    "heure": "16:32",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "BOOGIE",
@@ -2305,7 +2311,13 @@
     "10": "DREAM IN BROOKE",
     "11": "SONNAZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    11,
+    8,
+    4
+   ],
    "ordre": [
     11,
     7,
@@ -4985,7 +4997,7 @@
    "heure": "16:10",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "KOKIN DE ROUAISSE",
@@ -5007,7 +5019,13 @@
     "17": "KALOUGA",
     "18": "KISS ME JIHEM"
    },
-   "arrivee": [],
+   "arrivee": [
+    18,
+    17,
+    3,
+    14,
+    7
+   ],
    "ordre": [
     11,
     5,
