@@ -2604,7 +2604,7 @@
    "heure": "18:20",
    "distance": 3200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "GWO KA",
@@ -2618,7 +2618,13 @@
     "9": "REGINA LILLIE",
     "10": "ALYAQUT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    4,
+    7,
+    10
+   ],
    "ordre": [
     4,
     1,
@@ -2870,7 +2876,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "IBELLO DU BOCAGE",
@@ -3679,7 +3685,7 @@
    "heure": "18:30",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KATE DE LA MOTTE",
@@ -3699,7 +3705,13 @@
     "15": "KEVERT",
     "16": "KADOLINE WEST"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    10,
+    16,
+    4
+   ],
    "ordre": [
     7,
     16,
