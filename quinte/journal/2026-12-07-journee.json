@@ -843,7 +843,7 @@
    "heure": "11:10",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HERRSTOLLE",
@@ -859,7 +859,13 @@
     "11": "PUCK BALLACO",
     "12": "PIPPA LOBELL"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    10,
+    6,
+    5,
+    4
+   ],
    "ordre": [
     12,
     10,
@@ -934,7 +940,7 @@
    "heure": "11:35",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "INAS WINNER",
