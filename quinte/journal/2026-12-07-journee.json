@@ -503,7 +503,7 @@
    "heure": "16:50",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MILORD DE LA FONTE",
@@ -518,7 +518,13 @@
     "10": "MAESTRO MUSIC",
     "11": "MISTIGRI JIBE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    9,
+    8,
+    10,
+    6
+   ],
    "ordre": [
     9,
     7,
@@ -2392,7 +2398,7 @@
    "heure": "17:07",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "CANET DE SALARS",
