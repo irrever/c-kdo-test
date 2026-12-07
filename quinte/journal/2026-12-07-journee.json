@@ -750,7 +750,7 @@
    "heure": "10:35",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "JUICE",
@@ -762,7 +762,13 @@
     "7": "NICE ADDITION",
     "8": "OHIO PS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    6,
+    8,
+    5
+   ],
    "ordre": [
     5,
     1,
@@ -837,7 +843,7 @@
    "heure": "11:10",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "HERRSTOLLE",
