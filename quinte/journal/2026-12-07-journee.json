@@ -3474,7 +3474,7 @@
    "heure": "21:30",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LELFEST DES AULNIS",
@@ -3490,7 +3490,13 @@
     "11": "SAM DE SPAGNIE",
     "12": "KHOL SMART"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    5,
+    2,
+    12,
+    7
+   ],
    "ordre": [
     10,
     5,
@@ -4423,7 +4429,7 @@
    "heure": "22:00",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "KIDS DU BASSIN",
