@@ -1226,7 +1226,7 @@
    "heure": "13:11",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "DIAKAN CR",
@@ -1240,7 +1240,13 @@
     "9": "OIS TSCHIKAGO",
     "10": "MAJOR ASS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    2,
+    7,
+    10
+   ],
    "ordre": [
     5,
     3,
@@ -1315,7 +1321,7 @@
    "heure": "13:40",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 9,
    "noms": {
     "1": "METEORE LADEVINIE (FR)",
@@ -1762,7 +1768,7 @@
    "heure": "13:27",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "ZARALADY",
@@ -4307,7 +4313,7 @@
    "heure": "13:10",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NEXT DANCE KALOUMA",
@@ -4327,7 +4333,13 @@
     "15": "NARRETEPAS GIO",
     "16": "NACARIE PRINCESSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    5,
+    1,
+    7
+   ],
    "ordre": [
     1,
     5,
@@ -4402,7 +4414,7 @@
    "heure": "13:40",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "MADAGASCAR YAMM",
