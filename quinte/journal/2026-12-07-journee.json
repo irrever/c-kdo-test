@@ -599,7 +599,7 @@
    "heure": "17:25",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "JAMAIS",
@@ -616,7 +616,13 @@
     "12": "JACKPOT D'ORGUEIL",
     "13": "JOB DES LOUANGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    13,
+    3,
+    1,
+    11
+   ],
    "ordre": [
     6,
     10,
@@ -2398,7 +2404,7 @@
    "heure": "17:07",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CANET DE SALARS",
@@ -2414,7 +2420,13 @@
     "11": "BUISSON ROND",
     "12": "MR RIEM"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    12,
+    8,
+    3,
+    4
+   ],
    "ordre": [
     5,
     3,
@@ -2489,7 +2501,7 @@
    "heure": "17:42",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "GALIMIX",
