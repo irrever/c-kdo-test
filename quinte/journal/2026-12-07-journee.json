@@ -1035,7 +1035,7 @@
    "heure": "12:07",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ZIGTAUSEND PS",
@@ -1049,7 +1049,13 @@
     "9": "BAYOU BRABOSS",
     "10": "RUBICON BOKO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    6,
+    7,
+    1
+   ],
    "ordre": [
     6,
     8,
@@ -1124,7 +1130,7 @@
    "heure": "12:39",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "NOVELS TIGERLADY",
@@ -1555,7 +1561,7 @@
    "heure": "12:23",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "WILD FUN",
@@ -1569,7 +1575,13 @@
     "9": "MATA D'OR",
     "10": "MIGHTYWOOD"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    8,
+    9,
+    1
+   ],
    "ordre": [
     3,
     2,
