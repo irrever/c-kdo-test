@@ -2699,7 +2699,7 @@
    "heure": "18:55",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "REGAL CHOP",
@@ -2714,7 +2714,13 @@
     "10": "ILES VANILLE",
     "11": "AMORE BELLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    1,
+    8,
+    9
+   ],
    "ordre": [
     8,
     5,
@@ -2876,7 +2882,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "IBELLO DU BOCAGE",
@@ -2891,7 +2897,13 @@
     "10": "KEFIR COHIAIS",
     "11": "JOURNAC DIESCHOOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    6,
+    10,
+    2
+   ],
    "ordre": [
     6,
     7,
@@ -2966,7 +2978,7 @@
    "heure": "19:11",
    "distance": 2840,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "ETTORE ROSS",
@@ -3786,7 +3798,7 @@
    "heure": "19:00",
    "distance": 2825,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KLARA JACK",
@@ -3805,7 +3817,13 @@
     "14": "JAMY",
     "15": "JEROM BUTTERFLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    6,
+    13,
+    11,
+    10
+   ],
    "ordre": [
     12,
     11,
