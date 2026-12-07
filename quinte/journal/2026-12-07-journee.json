@@ -3081,7 +3081,7 @@
    "heure": "19:43",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "TWISTER BOLETS E",
@@ -3097,7 +3097,13 @@
     "11": "SUSKE VANHALBEEK",
     "12": "BELLISSIMA UNICA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    6,
+    7,
+    4
+   ],
    "ordre": [
     8,
     1,
@@ -3172,7 +3178,7 @@
    "heure": "20:08",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 15,
    "noms": {
     "1": "TWILIGHT",
@@ -4006,7 +4012,7 @@
    "heure": "20:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "MERANO BLEU",
