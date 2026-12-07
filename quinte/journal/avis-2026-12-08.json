@@ -1,0 +1,201 @@
+{
+  "box": [
+    14,
+    13,
+    9,
+    7,
+    15,
+    11
+  ],
+  "top5": [
+    14,
+    2,
+    4,
+    8,
+    13
+  ],
+  "a_jouer": [
+    9
+  ],
+  "a_eviter": [
+    2,
+    4,
+    8,
+    5,
+    10
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 14,
+      "nom": "HEAVEN D'ECAJEUL",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.7922,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "HORACE D'ARTHENAY",
+      "rang": 2,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4663,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "GENERAL DE CONNEE",
+      "rang": 3,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4386,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "HERDUNO",
+      "rang": 4,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3737,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "HAPPY ATOUT",
+      "rang": 5,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3694,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "GUILI GUILI",
+      "rang": 6,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3475,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "GITANO JACK",
+      "rang": 7,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.3373,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "HELALI DE MONTCEAU",
+      "rang": 8,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3184,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "HIRIUS DE GUEZ",
+      "rang": 9,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3204,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "GRANTCHESTER",
+      "rang": 10,
+      "pos": 6,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2754,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "GALOPIN DE CONDE",
+      "rang": 11,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2734,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "HAPPY DE TOUCHYVON",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1894,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "HURLEVENT",
+      "rang": 13,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1774,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "GISARO",
+      "rang": 14,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.168,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "HELLO DE LIGNY",
+      "rang": 15,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1525,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-08",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-07T22:02:45+00:00"
+}

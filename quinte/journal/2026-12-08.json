@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-08",
+ "retroactif": false,
+ "fige_le": "2026-12-07T22:02:47",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 14,
+   "nom": "HEAVEN D'ECAJEUL",
+   "score": 0.822840495018181,
+   "p_victoire": 0.232935,
+   "p_top3": 0.578065,
+   "p_top5": 0.792195
+  },
+  {
+   "numero": 2,
+   "nom": "HORACE D'ARTHENAY",
+   "score": 0.5902309015334753,
+   "p_victoire": 0.0927,
+   "p_top3": 0.28055,
+   "p_top5": 0.46635
+  },
+  {
+   "numero": 4,
+   "nom": "GENERAL DE CONNEE",
+   "score": 0.569428618807979,
+   "p_victoire": 0.0854,
+   "p_top3": 0.261855,
+   "p_top5": 0.438555
+  },
+  {
+   "numero": 8,
+   "nom": "HERDUNO",
+   "score": 0.5198604645375341,
+   "p_victoire": 0.06935,
+   "p_top3": 0.217855,
+   "p_top5": 0.373705
+  },
+  {
+   "numero": 13,
+   "nom": "HAPPY ATOUT",
+   "score": 0.5154902899967123,
+   "p_victoire": 0.067435,
+   "p_top3": 0.213745,
+   "p_top5": 0.36943
+  },
+  {
+   "numero": 9,
+   "nom": "GUILI GUILI",
+   "score": 0.4971469604659217,
+   "p_victoire": 0.063725,
+   "p_top3": 0.20026,
+   "p_top5": 0.347455
+  },
+  {
+   "numero": 7,
+   "nom": "GITANO JACK",
+   "score": 0.4899271271084108,
+   "p_victoire": 0.0619,
+   "p_top3": 0.19497,
+   "p_top5": 0.337345
+  },
+  {
+   "numero": 15,
+   "nom": "HELALI DE MONTCEAU",
+   "score": 0.4719232698629072,
+   "p_victoire": 0.057605,
+   "p_top3": 0.183245,
+   "p_top5": 0.318425
+  },
+  {
+   "numero": 5,
+   "nom": "HIRIUS DE GUEZ",
+   "score": 0.4718785180425007,
+   "p_victoire": 0.057745,
+   "p_top3": 0.18294,
+   "p_top5": 0.32036
+  },
+  {
+   "numero": 10,
+   "nom": "GRANTCHESTER",
+   "score": 0.4281278526257246,
+   "p_victoire": 0.048595,
+   "p_top3": 0.155535,
+   "p_top5": 0.27542
+  },
+  {
+   "numero": 11,
+   "nom": "GALOPIN DE CONDE",
+   "score": 0.42554296594185603,
+   "p_victoire": 0.04805,
+   "p_top3": 0.155,
+   "p_top5": 0.273395
+  },
+  {
+   "numero": 12,
+   "nom": "HAPPY DE TOUCHYVON",
+   "score": 0.3247199337746515,
+   "p_victoire": 0.032355,
+   "p_top3": 0.105175,
+   "p_top5": 0.189395
+  },
+  {
+   "numero": 6,
+   "nom": "HURLEVENT",
+   "score": 0.3087997733587495,
+   "p_victoire": 0.029305,
+   "p_top3": 0.096575,
+   "p_top5": 0.177445
+  },
+  {
+   "numero": 1,
+   "nom": "GISARO",
+   "score": 0.29071118938851936,
+   "p_victoire": 0.027585,
+   "p_top3": 0.091285,
+   "p_top5": 0.16804
+  },
+  {
+   "numero": 3,
+   "nom": "HELLO DE LIGNY",
+   "score": 0.2677225772060545,
+   "p_victoire": 0.025315,
+   "p_top3": 0.082945,
+   "p_top5": 0.152485
+  }
+ ],
+ "ordre_predit": [
+  14,
+  2,
+  4,
+  8,
+  13
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     14,
+     2,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.017945,
+    "par_combinaison": 0.017945
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.049885,
+    "par_combinaison": 0.01247125
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.09774,
+    "par_combinaison": 0.009774
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.159705,
+    "par_combinaison": 0.007985250000000001
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00745,
+    "par_combinaison": 0.00745
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.02722,
+    "par_combinaison": 0.005444
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.06316,
+    "par_combinaison": 0.004210666666666666
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9,
+     7
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.118175,
+    "par_combinaison": 0.0033764285714285715
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00433,
+    "par_combinaison": 0.00433
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.01861,
+    "par_combinaison": 0.003101666666666667
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9,
+     7
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.048955,
+    "par_combinaison": 0.0023311904761904763
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9,
+     7,
+     15
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.10193,
+    "par_combinaison": 0.0018201785714285715
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     14,
+     2,
+     4,
+     8,
+     13,
+     9,
+     7,
+     15,
+     5
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.188645,
+    "par_combinaison": 0.0014971825396825397
+   }
+  ]
+ }
+}

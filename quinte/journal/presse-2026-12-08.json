@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-08",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-08/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-07T22:02:44+00:00",
+  "presse": {
+    "parier": [
+      4,
+      14,
+      2,
+      15,
+      8,
+      5,
+      7,
+      10
+    ],
+    "cinq": null,
+    "bases": [
+      4,
+      14,
+      2
+    ],
+    "outsiders": [
+      13,
+      1,
+      9,
+      6,
+      11
+    ],
+    "belles": [
+      15,
+      8,
+      5,
+      7,
+      10
+    ],
+    "delaisses": [
+      3,
+      12
+    ]
+  },
+  "notre": [
+    {
+      "numero": 14,
+      "nom": "HEAVEN D'ECAJEUL",
+      "score": 0.8228,
+      "rang": 1,
+      "p_victoire": 0.2329,
+      "p_top5": 0.7922
+    },
+    {
+      "numero": 2,
+      "nom": "HORACE D'ARTHENAY",
+      "score": 0.5902,
+      "rang": 2,
+      "p_victoire": 0.0927,
+      "p_top5": 0.4663
+    },
+    {
+      "numero": 4,
+      "nom": "GENERAL DE CONNEE",
+      "score": 0.5694,
+      "rang": 3,
+      "p_victoire": 0.0854,
+      "p_top5": 0.4386
+    },
+    {
+      "numero": 8,
+      "nom": "HERDUNO",
+      "score": 0.5199,
+      "rang": 4,
+      "p_victoire": 0.0693,
+      "p_top5": 0.3737
+    },
+    {
+      "numero": 13,
+      "nom": "HAPPY ATOUT",
+      "score": 0.5155,
+      "rang": 5,
+      "p_victoire": 0.0674,
+      "p_top5": 0.3694
+    },
+    {
+      "numero": 9,
+      "nom": "GUILI GUILI",
+      "score": 0.4971,
+      "rang": 6,
+      "p_victoire": 0.0637,
+      "p_top5": 0.3475
+    },
+    {
+      "numero": 7,
+      "nom": "GITANO JACK",
+      "score": 0.4899,
+      "rang": 7,
+      "p_victoire": 0.0619,
+      "p_top5": 0.3373
+    },
+    {
+      "numero": 15,
+      "nom": "HELALI DE MONTCEAU",
+      "score": 0.4719,
+      "rang": 8,
+      "p_victoire": 0.0576,
+      "p_top5": 0.3184
+    },
+    {
+      "numero": 5,
+      "nom": "HIRIUS DE GUEZ",
+      "score": 0.4719,
+      "rang": 9,
+      "p_victoire": 0.0577,
+      "p_top5": 0.3204
+    },
+    {
+      "numero": 10,
+      "nom": "GRANTCHESTER",
+      "score": 0.4281,
+      "rang": 10,
+      "p_victoire": 0.0486,
+      "p_top5": 0.2754
+    },
+    {
+      "numero": 11,
+      "nom": "GALOPIN DE CONDE",
+      "score": 0.4255,
+      "rang": 11,
+      "p_victoire": 0.0481,
+      "p_top5": 0.2734
+    },
+    {
+      "numero": 12,
+      "nom": "HAPPY DE TOUCHYVON",
+      "score": 0.3247,
+      "rang": 12,
+      "p_victoire": 0.0324,
+      "p_top5": 0.1894
+    },
+    {
+      "numero": 6,
+      "nom": "HURLEVENT",
+      "score": 0.3088,
+      "rang": 13,
+      "p_victoire": 0.0293,
+      "p_top5": 0.1774
+    },
+    {
+      "numero": 1,
+      "nom": "GISARO",
+      "score": 0.2907,
+      "rang": 14,
+      "p_victoire": 0.0276,
+      "p_top5": 0.168
+    },
+    {
+      "numero": 3,
+      "nom": "HELLO DE LIGNY",
+      "score": 0.2677,
+      "rang": 15,
+      "p_victoire": 0.0253,
+      "p_top5": 0.1525
+    }
+  ]
+}
