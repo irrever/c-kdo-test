@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "L'AMOUR",
@@ -30,7 +30,13 @@
     "15": "LEADER DE JOUDES",
     "16": "LORD TURGOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    16,
+    12,
+    14,
+    13
+   ],
    "ordre": [
     9,
     16,
@@ -1321,7 +1327,7 @@
    "heure": "13:40",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "METEORE LADEVINIE (FR)",
@@ -1334,7 +1340,13 @@
     "8": "IDEAL DE CHAHAINS (FR)",
     "9": "FALTO DES LANDIERS (FR)"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    2,
+    8,
+    3
+   ],
    "ordre": [
     7,
     1,
@@ -1409,7 +1421,7 @@
    "heure": "14:03",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "NAMIA SALLAZ",
@@ -1768,7 +1780,7 @@
    "heure": "13:27",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "ZARALADY",
@@ -1787,7 +1799,13 @@
     "14": "GWADA CONCEPT",
     "15": "GET LUCKY"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    12,
+    6,
+    15,
+    11
+   ],
    "ordre": [
     12,
     6,
@@ -1862,7 +1880,7 @@
    "heure": "14:12",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "KEL STORY",
@@ -4414,7 +4432,7 @@
    "heure": "13:40",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MADAGASCAR YAMM",
@@ -4434,7 +4452,13 @@
     "15": "MAKE A WISH",
     "16": "MILADY DU PADOUENG"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    7,
+    11,
+    2
+   ],
    "ordre": [
     5,
     2,
@@ -4509,7 +4533,7 @@
    "heure": "14:10",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "JASPER DU BELLAY",
