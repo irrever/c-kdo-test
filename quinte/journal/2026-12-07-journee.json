@@ -3656,7 +3656,7 @@
    "heure": "22:30",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "OTHELLO DE PUTTE",
@@ -3670,7 +3670,13 @@
     "9": "VEUVE CLICQUOT",
     "10": "VALBUENO FLAC"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    7,
+    5,
+    3
+   ],
    "ordre": [
     9,
     10,
