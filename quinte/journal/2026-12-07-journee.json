@@ -3377,7 +3377,7 @@
    "heure": "21:00",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NUIT DES FANES",
@@ -3393,7 +3393,13 @@
     "11": "NINA JOMUNA",
     "12": "NICOLETTE MESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    4,
+    10,
+    8,
+    9
+   ],
    "ordre": [
     10,
     8,
@@ -3468,7 +3474,7 @@
    "heure": "21:30",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "LELFEST DES AULNIS",
@@ -4317,7 +4323,7 @@
    "heure": "21:30",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LA SAMBA DE LOU",
@@ -4336,7 +4342,13 @@
     "14": "LOUVE D'ALBATRE",
     "15": "LEONY DE LA VITARD"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    4,
+    3,
+    13
+   ],
    "ordre": [
     1,
     7,
