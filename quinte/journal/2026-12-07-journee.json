@@ -1130,7 +1130,7 @@
    "heure": "12:39",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NOVELS TIGERLADY",
@@ -1145,7 +1145,13 @@
     "10": "DUVAL DI MASI",
     "11": "FOXTROT JET"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    11,
+    4,
+    6,
+    10
+   ],
    "ordre": [
     8,
     11,
@@ -1220,7 +1226,7 @@
    "heure": "13:11",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "DIAKAN CR",
@@ -1656,7 +1662,7 @@
    "heure": "12:55",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "DEAL DAILY",
@@ -1675,7 +1681,13 @@
     "14": "NEVADOS",
     "15": "TAPIS VOLANT"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    13,
+    1,
+    9,
+    7
+   ],
    "ordre": [
     13,
     9,
@@ -4295,7 +4307,7 @@
    "heure": "13:10",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "NEXT DANCE KALOUMA",
