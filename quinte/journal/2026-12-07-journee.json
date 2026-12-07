@@ -111,7 +111,7 @@
    "heure": "14:30",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "OBELIX QUICK",
@@ -127,7 +127,13 @@
     "11": "ORPAILLEUR PECE",
     "12": "OURAGAN DE BEYLEV"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    9,
+    8,
+    3,
+    2
+   ],
    "ordre": [
     11,
     12,
@@ -1421,7 +1427,7 @@
    "heure": "14:03",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NAMIA SALLAZ",
@@ -1433,7 +1439,13 @@
     "7": "LAKANAS",
     "8": "MISCLICK"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    5,
+    3,
+    6
+   ],
    "ordre": [
     7,
     6,
@@ -1880,7 +1892,7 @@
    "heure": "14:12",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KEL STORY",
@@ -1892,7 +1904,13 @@
     "7": "SHAZAM",
     "8": "L'AZIZA DES PLACES"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    6,
+    2,
+    3
+   ],
    "ordre": [
     5,
     2,
@@ -4533,7 +4551,7 @@
    "heure": "14:10",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JASPER DU BELLAY",
@@ -4553,7 +4571,13 @@
     "15": "JOE LOUIS",
     "16": "JASMIN DE COEUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    2,
+    12,
+    1
+   ],
    "ordre": [
     13,
     3,
@@ -4628,7 +4652,7 @@
    "heure": "14:40",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "LEON JERSOP",
