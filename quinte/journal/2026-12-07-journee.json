@@ -3278,7 +3278,7 @@
    "heure": "20:33",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NEPTUNE DES FANES",
@@ -3296,7 +3296,13 @@
     "13": "NO LO SE DIESCHOOT",
     "14": "NERO DU CHIFFRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    5,
+    9,
+    11,
+    10
+   ],
    "ordre": [
     14,
     13,
@@ -4210,7 +4216,7 @@
    "heure": "21:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "HOPE YOU CAN",
@@ -4230,7 +4236,13 @@
     "15": "IBRA DE LOU",
     "16": "IVON DE LA MONERIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    10,
+    11,
+    16,
+    12
+   ],
    "ordre": [
     10,
     9,
