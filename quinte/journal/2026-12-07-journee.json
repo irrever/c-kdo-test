@@ -3178,7 +3178,7 @@
    "heure": "20:08",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "TWILIGHT",
@@ -3197,7 +3197,13 @@
     "14": "PLEASURE DESIGN",
     "15": "MAXELL MAD"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    5,
+    11,
+    1,
+    7
+   ],
    "ordre": [
     4,
     1,
@@ -4012,7 +4018,7 @@
    "heure": "20:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MERANO BLEU",
@@ -4027,7 +4033,13 @@
     "10": "MATCHO DE LEPINE",
     "11": "MADEMOISELLE DJEMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    7,
+    9,
+    5
+   ],
    "ordre": [
     6,
     7,
@@ -4102,7 +4114,7 @@
    "heure": "20:30",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MINIE DE TOUCHYVON",
@@ -4117,7 +4129,13 @@
     "10": "MAYA DU DOME",
     "11": "MAGIC MAESTRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    3,
+    5,
+    2
+   ],
    "ordre": [
     10,
     6,
