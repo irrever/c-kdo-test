@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-09",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-09/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-08T22:02:48+00:00",
+  "presse": {
+    "parier": [
+      9,
+      4,
+      2,
+      8,
+      10,
+      1,
+      5,
+      3
+    ],
+    "cinq": null,
+    "bases": [
+      9,
+      4,
+      2
+    ],
+    "outsiders": [
+      6,
+      7,
+      12,
+      14,
+      13,
+      11
+    ],
+    "belles": [
+      8,
+      10,
+      1,
+      5,
+      3
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 2,
+      "nom": "KAROLINE CALINE",
+      "score": 0.6885,
+      "rang": 1,
+      "p_victoire": 0.1298,
+      "p_top5": 0.5749
+    },
+    {
+      "numero": 10,
+      "nom": "EXMES AS",
+      "score": 0.6853,
+      "rang": 2,
+      "p_victoire": 0.1275,
+      "p_top5": 0.5685
+    },
+    {
+      "numero": 4,
+      "nom": "KASSIOPEE DREAM",
+      "score": 0.6125,
+      "rang": 3,
+      "p_victoire": 0.0959,
+      "p_top5": 0.4643
+    },
+    {
+      "numero": 5,
+      "nom": "NICE STEEL",
+      "score": 0.6102,
+      "rang": 4,
+      "p_victoire": 0.0951,
+      "p_top5": 0.4605
+    },
+    {
+      "numero": 1,
+      "nom": "ELTYME",
+      "score": 0.5768,
+      "rang": 5,
+      "p_victoire": 0.0824,
+      "p_top5": 0.4184
+    },
+    {
+      "numero": 8,
+      "nom": "ELLEN RIPLEY",
+      "score": 0.5745,
+      "rang": 6,
+      "p_victoire": 0.0821,
+      "p_top5": 0.4125
+    },
+    {
+      "numero": 7,
+      "nom": "KOREA",
+      "score": 0.5251,
+      "rang": 7,
+      "p_victoire": 0.0676,
+      "p_top5": 0.3514
+    },
+    {
+      "numero": 12,
+      "nom": "PERFECT",
+      "score": 0.5035,
+      "rang": 8,
+      "p_victoire": 0.062,
+      "p_top5": 0.3293
+    },
+    {
+      "numero": 3,
+      "nom": "KACEY BELL",
+      "score": 0.4915,
+      "rang": 9,
+      "p_victoire": 0.0596,
+      "p_top5": 0.3162
+    },
+    {
+      "numero": 6,
+      "nom": "KINJAL DE BELLANDE",
+      "score": 0.4796,
+      "rang": 10,
+      "p_victoire": 0.0567,
+      "p_top5": 0.304
+    },
+    {
+      "numero": 14,
+      "nom": "RAGAZZA DU CHENE",
+      "score": 0.4403,
+      "rang": 11,
+      "p_victoire": 0.0489,
+      "p_top5": 0.2653
+    },
+    {
+      "numero": 11,
+      "nom": "QUEEN OF THE NIGHT",
+      "score": 0.3843,
+      "rang": 12,
+      "p_victoire": 0.0376,
+      "p_top5": 0.2155
+    },
+    {
+      "numero": 9,
+      "nom": "KLASS HAUFOR",
+      "score": 0.3069,
+      "rang": 13,
+      "p_victoire": 0.0281,
+      "p_top5": 0.1639
+    },
+    {
+      "numero": 13,
+      "nom": "XANTHIS IBIZA",
+      "score": 0.2958,
+      "rang": 14,
+      "p_victoire": 0.0269,
+      "p_top5": 0.1554
+    }
+  ]
+}

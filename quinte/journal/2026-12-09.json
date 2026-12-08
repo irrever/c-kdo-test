@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-09",
+ "retroactif": false,
+ "fige_le": "2026-12-08T22:02:51",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 2,
+   "nom": "KAROLINE CALINE",
+   "score": 0.6884616919990654,
+   "p_victoire": 0.12979,
+   "p_top3": 0.368825,
+   "p_top5": 0.574885
+  },
+  {
+   "numero": 10,
+   "nom": "EXMES AS",
+   "score": 0.6853236012002509,
+   "p_victoire": 0.127495,
+   "p_top3": 0.362235,
+   "p_top5": 0.56852
+  },
+  {
+   "numero": 4,
+   "nom": "KASSIOPEE DREAM",
+   "score": 0.6124549588633171,
+   "p_victoire": 0.095905,
+   "p_top3": 0.282455,
+   "p_top5": 0.464335
+  },
+  {
+   "numero": 5,
+   "nom": "NICE STEEL",
+   "score": 0.6101644295925327,
+   "p_victoire": 0.09508,
+   "p_top3": 0.281155,
+   "p_top5": 0.460505
+  },
+  {
+   "numero": 1,
+   "nom": "ELTYME",
+   "score": 0.576760764893959,
+   "p_victoire": 0.08235,
+   "p_top3": 0.25098,
+   "p_top5": 0.418355
+  },
+  {
+   "numero": 8,
+   "nom": "ELLEN RIPLEY",
+   "score": 0.5744776755826151,
+   "p_victoire": 0.082125,
+   "p_top3": 0.24628,
+   "p_top5": 0.41247
+  },
+  {
+   "numero": 7,
+   "nom": "KOREA",
+   "score": 0.52507843416575,
+   "p_victoire": 0.06764,
+   "p_top3": 0.207275,
+   "p_top5": 0.351355
+  },
+  {
+   "numero": 12,
+   "nom": "PERFECT",
+   "score": 0.5034689648411597,
+   "p_victoire": 0.06202,
+   "p_top3": 0.192295,
+   "p_top5": 0.329265
+  },
+  {
+   "numero": 3,
+   "nom": "KACEY BELL",
+   "score": 0.49147964708186004,
+   "p_victoire": 0.05957,
+   "p_top3": 0.183835,
+   "p_top5": 0.31618
+  },
+  {
+   "numero": 6,
+   "nom": "KINJAL DE BELLANDE",
+   "score": 0.4795863210605562,
+   "p_victoire": 0.05668,
+   "p_top3": 0.175715,
+   "p_top5": 0.303995
+  },
+  {
+   "numero": 14,
+   "nom": "RAGAZZA DU CHENE",
+   "score": 0.44034592274807255,
+   "p_victoire": 0.048855,
+   "p_top3": 0.152365,
+   "p_top5": 0.265315
+  },
+  {
+   "numero": 11,
+   "nom": "QUEEN OF THE NIGHT",
+   "score": 0.384290641625366,
+   "p_victoire": 0.03757,
+   "p_top3": 0.120245,
+   "p_top5": 0.215485
+  },
+  {
+   "numero": 9,
+   "nom": "KLASS HAUFOR",
+   "score": 0.30691130680557366,
+   "p_victoire": 0.02806,
+   "p_top3": 0.09028,
+   "p_top5": 0.163935
+  },
+  {
+   "numero": 13,
+   "nom": "XANTHIS IBIZA",
+   "score": 0.2957595222270819,
+   "p_victoire": 0.02686,
+   "p_top3": 0.08606,
+   "p_top5": 0.1554
+  }
+ ],
+ "ordre_predit": [
+  2,
+  10,
+  4,
+  5,
+  1
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     2,
+     10,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.014125,
+    "par_combinaison": 0.014125
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.048255,
+    "par_combinaison": 0.01206375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.101395,
+    "par_combinaison": 0.0101395
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.17726,
+    "par_combinaison": 0.008863
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00823,
+    "par_combinaison": 0.00823
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.030985,
+    "par_combinaison": 0.006196999999999999
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.077465,
+    "par_combinaison": 0.005164333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8,
+     7
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.14219,
+    "par_combinaison": 0.004062571428571429
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.005605,
+    "par_combinaison": 0.005605
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.02595,
+    "par_combinaison": 0.004325
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8,
+     7
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.06594,
+    "par_combinaison": 0.00314
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8,
+     7,
+     12
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.132875,
+    "par_combinaison": 0.002372767857142857
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     2,
+     10,
+     4,
+     5,
+     1,
+     8,
+     7,
+     12,
+     3
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.233235,
+    "par_combinaison": 0.0018510714285714285
+   }
+  ]
+ }
+}
