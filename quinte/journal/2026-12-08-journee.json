@@ -701,7 +701,7 @@
    "heure": "18:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "MISS DE LA FERME",
@@ -722,7 +722,13 @@
     "16": "MELISSA MATCH",
     "17": "METSUYANE ERA"
    },
-   "arrivee": [],
+   "arrivee": [
+    17,
+    3,
+    2,
+    13,
+    16
+   ],
    "ordre": [
     16,
     10,
@@ -2396,7 +2402,7 @@
    "heure": "17:07",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MA BARBIE'K",
@@ -2413,7 +2419,13 @@
     "12": "BALINA GARY",
     "13": "LOUNA BEACH"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    4,
+    8,
+    10
+   ],
    "ordre": [
     5,
     11,
@@ -3030,7 +3042,7 @@
    "heure": "17:37",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "IDAHODARCHE",
@@ -3045,7 +3057,13 @@
     "10": "KEOPS DU CHATAULT",
     "11": "JARNAC DE L'ITON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    10,
+    11,
+    9
+   ],
    "ordre": [
     9,
     10,
@@ -3120,7 +3138,7 @@
    "heure": "18:07",
    "distance": 2650,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "JILOU DU RADON",
