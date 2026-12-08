@@ -943,7 +943,7 @@
    "heure": "11:59",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SIGURD MAN",
@@ -957,7 +957,13 @@
     "11": "SWEET CAROLINA",
     "12": "NASDAQ DU SEUIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    7,
+    8,
+    1
+   ],
    "ordre": [
     7,
     5,
@@ -1442,7 +1448,7 @@
    "heure": "11:42",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "BALAKIREV",
@@ -1455,7 +1461,13 @@
     "8": "SAYVILLE",
     "9": "CHARMING ZEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    5,
+    4,
+    7
+   ],
    "ordre": [
     8,
     1,
