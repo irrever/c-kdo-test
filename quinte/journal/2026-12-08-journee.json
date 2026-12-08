@@ -2790,7 +2790,7 @@
    "heure": "19:27",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "YES OR NO",
@@ -2804,7 +2804,13 @@
     "10": "KEN LIFE",
     "11": "VISTA ALEGRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    7,
+    10,
+    1
+   ],
    "ordre": [
     10,
     11,
@@ -3448,7 +3454,7 @@
    "heure": "19:43",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MAMBO JENILOU",
@@ -3465,7 +3471,13 @@
     "12": "MAFIOSO DRY",
     "13": "MADISON ATALANTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    7,
+    10,
+    12
+   ],
    "ordre": [
     10,
     7,
