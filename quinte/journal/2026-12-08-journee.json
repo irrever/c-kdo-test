@@ -2594,7 +2594,7 @@
    "heure": "18:20",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "SHALOHA",
@@ -2611,7 +2611,13 @@
     "12": "BYGOUDINE",
     "13": "ELAUNEIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    3,
+    7,
+    2,
+    11
+   ],
    "ordre": [
     2,
     10,
@@ -3238,7 +3244,7 @@
    "heure": "18:37",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "HORUS DES CHAMPS",
@@ -3257,7 +3263,13 @@
     "14": "GOLDEN VISAIS",
     "15": "IRON MESLOIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    13,
+    6,
+    5,
+    4
+   ],
    "ordre": [
     11,
     6,
@@ -3332,7 +3344,7 @@
    "heure": "19:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "JOYEUX D'OUXY",
