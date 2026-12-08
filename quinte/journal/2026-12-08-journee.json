@@ -1038,7 +1038,7 @@
    "heure": "12:34",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MR RAFFLES",
@@ -1052,7 +1052,13 @@
     "10": "FAKIR DE MIX",
     "11": "SANGRE DE DRAGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    5,
+    2,
+    11
+   ],
    "ordre": [
     11,
     4,
@@ -1127,7 +1133,7 @@
    "heure": "13:09",
    "distance": 4200,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "BAR TENDER",
@@ -1636,7 +1642,7 @@
    "heure": "12:52",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "UTXA",
@@ -1649,7 +1655,13 @@
     "9": "ME ME MYSELF AND I",
     "10": "TARQUINI"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    1,
+    5,
+    6
+   ],
    "ordre": [
     2,
     6,
