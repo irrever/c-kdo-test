@@ -2984,7 +2984,7 @@
    "heure": "20:31",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "LE SAGE",
@@ -3653,7 +3653,7 @@
    "heure": "20:47",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KOCKTAIL",
@@ -3670,7 +3670,13 @@
     "12": "KANTISSIME WINNER",
     "13": "KHALEESI SMART"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    2,
+    5,
+    13
+   ],
    "ordre": [
     10,
     12,
