@@ -2500,7 +2500,7 @@
    "heure": "17:42",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DUTY",
@@ -2513,7 +2513,13 @@
     "8": "MEKTOUB ELMY",
     "9": "LYCKAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    5,
+    2,
+    3
+   ],
    "ordre": [
     2,
     4,
@@ -3138,7 +3144,7 @@
    "heure": "18:07",
    "distance": 2650,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "JILOU DU RADON",
@@ -3151,7 +3157,13 @@
     "8": "JO DE CAZOULENE",
     "9": "JILANZA DU MOULIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    2,
+    9,
+    4
+   ],
    "ordre": [
     4,
     9,
@@ -3226,7 +3238,7 @@
    "heure": "18:37",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "HORUS DES CHAMPS",
