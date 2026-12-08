@@ -2984,7 +2984,7 @@
    "heure": "20:31",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "LE SAGE",
@@ -2997,7 +2997,13 @@
     "8": "IRISH MAXIMUS",
     "9": "LORCAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    2,
+    6,
+    1
+   ],
    "ordre": [
     7,
     6,
