@@ -598,7 +598,7 @@
    "heure": "17:25",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "JOELYNN",
@@ -620,7 +620,13 @@
     "17": "LEGENDE DE NILREM",
     "18": "FUNNY GIRL (ITY)"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    11,
+    12,
+    14,
+    16
+   ],
    "ordre": [
     17,
     12,
@@ -3024,7 +3030,7 @@
    "heure": "17:37",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "IDAHODARCHE",
