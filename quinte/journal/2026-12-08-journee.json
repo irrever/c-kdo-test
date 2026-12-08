@@ -755,7 +755,7 @@
    "heure": "10:54",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SUCCESS STEPS",
@@ -768,7 +768,13 @@
     "8": "FLEUVE ROUGE",
     "9": "PASTOR AND COLLUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    9,
+    4,
+    6
+   ],
    "ordre": [
     1,
     5,
