@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "GISARO",
@@ -29,7 +29,13 @@
     "14": "HEAVEN D'ECAJEUL",
     "15": "HELALI DE MONTCEAU"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    14,
+    5,
+    2
+   ],
    "ordre": [
     14,
     2,
@@ -1230,7 +1236,7 @@
    "heure": "13:41",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "MISS DE BALGO",
@@ -1240,7 +1246,13 @@
     "6": "LUNAROSA",
     "8": "JUST HAPPY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    8,
+    1,
+    2
+   ],
    "ordre": [
     6,
     5,
@@ -1301,7 +1313,7 @@
    "heure": "14:11",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 6,
    "noms": {
     "1": "NIMITZ",
@@ -1837,7 +1849,7 @@
    "heure": "14:12",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "COOPER",
