@@ -1133,7 +1133,7 @@
    "heure": "13:09",
    "distance": 4200,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "BAR TENDER",
@@ -1149,7 +1149,13 @@
     "12": "LEVE TOT",
     "13": "CAITLIN'S COURT"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    12,
+    1,
+    10,
+    4
+   ],
    "ordre": [
     1,
     4,
@@ -1224,7 +1230,7 @@
    "heure": "13:41",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 6,
    "noms": {
     "1": "MISS DE BALGO",
@@ -1736,7 +1742,7 @@
    "heure": "13:27",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SWEET CHOP",
@@ -1750,7 +1756,13 @@
     "9": "HATFAVILLE",
     "10": "TALES OF THE HEART"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    6,
+    3,
+    1
+   ],
    "ordre": [
     5,
     8,
