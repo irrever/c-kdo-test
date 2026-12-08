@@ -2885,7 +2885,7 @@
    "heure": "19:59",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LE TRIOMPHANT",
@@ -2903,7 +2903,13 @@
     "13": "O'LYMPIC GAMES",
     "14": "VICTRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    11,
+    8,
+    3,
+    14
+   ],
    "ordre": [
     12,
     13,
@@ -3552,7 +3558,7 @@
    "heure": "20:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NOUBA DU PREY",
@@ -3566,7 +3572,13 @@
     "9": "NORMAND VILLETOT",
     "10": "NEMO DES BROUETS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    10,
+    5,
+    1
+   ],
    "ordre": [
     7,
     8,
