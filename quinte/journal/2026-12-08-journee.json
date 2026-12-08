@@ -501,7 +501,7 @@
    "heure": "16:50",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KALYPSO DU CAUX",
@@ -517,7 +517,13 @@
     "11": "KOME ON ERCA",
     "12": "KRISTO STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    3,
+    9,
+    11,
+    4
+   ],
    "ordre": [
     8,
     2,
@@ -2287,7 +2293,7 @@
    "heure": "16:32",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SOCIANDO",
@@ -2303,7 +2309,13 @@
     "11": "BLOOM DANCER",
     "12": "IVAWAI"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    9,
+    1,
+    3,
+    5
+   ],
    "ordre": [
     9,
     4,
