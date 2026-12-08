@@ -311,7 +311,7 @@
    "heure": "15:40",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LUXELLA",
@@ -325,7 +325,13 @@
     "9": "LADY DE GREZ",
     "10": "LOUMA DE MALOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    3,
+    9,
+    4
+   ],
    "ordre": [
     3,
     10,
@@ -2175,7 +2181,7 @@
    "heure": "15:57",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "HAPPY AGAIN",
@@ -2194,7 +2200,13 @@
     "15": "COPAN",
     "16": "LOVELY DREAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    16,
+    11,
+    6
+   ],
    "ordre": [
     4,
     5,
