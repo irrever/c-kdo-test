@@ -110,7 +110,7 @@
    "heure": "14:30",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "OFFENSIVE LINE",
@@ -130,7 +130,13 @@
     "15": "ONDINE FRANCE",
     "16": "OLYMPE KAYZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    12,
+    16,
+    14,
+    1
+   ],
    "ordre": [
     1,
     2,
@@ -1313,7 +1319,7 @@
    "heure": "14:11",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "NIMITZ",
@@ -1323,7 +1329,13 @@
     "5": "CHOEUR D OPERA",
     "7": "SCARLANA DE GREZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    5,
+    3,
+    7
+   ],
    "ordre": [
     2,
     1,
@@ -1384,7 +1396,7 @@
    "heure": "14:41",
    "distance": 4600,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 9,
    "noms": {
     "1": "ELCOND'OR FORLONGE",
@@ -1849,7 +1861,7 @@
    "heure": "14:12",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "COOPER",
@@ -1867,7 +1879,13 @@
     "13": "VIVIANNE",
     "14": "ANJELIF"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    13,
+    12,
+    9,
+    6
+   ],
    "ordre": [
     12,
     14,
