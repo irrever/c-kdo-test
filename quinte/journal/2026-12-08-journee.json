@@ -849,7 +849,7 @@
    "heure": "11:24",
    "distance": 3550,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "IRUPTA MATUTA",
@@ -862,7 +862,13 @@
     "8": "MIKARITON",
     "9": "RYGIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    3,
+    1,
+    4
+   ],
    "ordre": [
     3,
     6,
@@ -1436,7 +1442,7 @@
    "heure": "11:42",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "BALAKIREV",
