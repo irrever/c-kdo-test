@@ -1038,7 +1038,7 @@
    "heure": "12:34",
    "distance": 3600,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "MR RAFFLES",
@@ -1542,7 +1542,7 @@
    "heure": "12:17",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "JEMAA EL FNA",
@@ -1555,7 +1555,13 @@
     "8": "VOLLT",
     "9": "DREAMS CHOPE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    4,
+    8,
+    3
+   ],
    "ordre": [
     3,
     6,
