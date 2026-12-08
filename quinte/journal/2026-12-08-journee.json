@@ -211,7 +211,7 @@
    "heure": "15:05",
    "distance": 2200,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NIKITA DUAL",
@@ -230,7 +230,13 @@
     "14": "NORALIE TENSAU",
     "15": "NEIGE EMESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    6,
+    7,
+    14
+   ],
    "ordre": [
     7,
     13,
@@ -305,7 +311,7 @@
    "heure": "15:40",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "LUXELLA",
@@ -2068,7 +2074,7 @@
    "heure": "15:22",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "WHATAHERO",
@@ -2088,7 +2094,13 @@
     "15": "PALIMERO",
     "16": "WHIZALIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    1,
+    13,
+    12
+   ],
    "ordre": [
     9,
     10,
