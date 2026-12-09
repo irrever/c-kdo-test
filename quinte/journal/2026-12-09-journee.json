@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ELTYME",
@@ -28,7 +28,13 @@
     "13": "XANTHIS IBIZA",
     "14": "RAGAZZA DU CHENE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    10,
+    8,
+    14
+   ],
    "ordre": [
     2,
     10,
@@ -1123,7 +1129,7 @@
    "heure": "14:12",
    "distance": 4000,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "3min",
    "partants": 8,
    "noms": {
     "1": "BELIZE",
@@ -1855,7 +1861,7 @@
    "heure": "13:40",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "WIN METHOD",
@@ -1871,7 +1877,13 @@
     "11": "FLYING AMANI",
     "12": "RED BRICK WARRIOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    4,
+    3,
+    9,
+    2
+   ],
    "ordre": [
     9,
     7,
@@ -1946,7 +1958,7 @@
    "heure": "14:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "DRAGON FOUR SEAS",
