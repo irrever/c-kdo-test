@@ -1,0 +1,210 @@
+{
+  "box": [
+    3,
+    12,
+    10,
+    8,
+    14,
+    7
+  ],
+  "top5": [
+    9,
+    3,
+    12,
+    10,
+    8
+  ],
+  "a_jouer": [
+    14
+  ],
+  "a_eviter": [
+    9,
+    4,
+    6
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 9,
+      "nom": "KUIPER",
+      "rang": 1,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.6233,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "JILORD VIVA",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4726,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "PHANTOM EXPRESS",
+      "rang": 3,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4541,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "CHITCHAT",
+      "rang": 4,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4241,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "HURRICANE CARTER",
+      "rang": 5,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4204,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "IBIZA BELLA",
+      "rang": 6,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3326,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "INDY ROCK",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3121,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "INDUS VAL",
+      "rang": 8,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2736,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "IRON DU GERS",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2587,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "KARAMBAR",
+      "rang": 10,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2382,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "INVICTUS MADIBA",
+      "rang": 11,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2388,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "RIKITA JP",
+      "rang": 12,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.2319,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "JANGO VICI",
+      "rang": 13,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2288,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "JE REVE DU BOIS",
+      "rang": 14,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1951,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "JONGLEUSE DE LUNE",
+      "rang": 15,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.194,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "HORATIUS D'ELA",
+      "rang": 16,
+      "pos": null,
+      "excusee": true,
+      "forte": false,
+      "top5": 0.1018,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-10",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-09T22:05:59+00:00"
+}

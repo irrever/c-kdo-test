@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-10",
+ "retroactif": false,
+ "fige_le": "2026-12-09T22:06:00",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 9,
+   "nom": "KUIPER",
+   "score": 0.8634898612595486,
+   "p_victoire": 0.15122,
+   "p_top3": 0.41471,
+   "p_top5": 0.623345
+  },
+  {
+   "numero": 3,
+   "nom": "JILORD VIVA",
+   "score": 0.760019557056423,
+   "p_victoire": 0.09972,
+   "p_top3": 0.291605,
+   "p_top5": 0.47261
+  },
+  {
+   "numero": 12,
+   "nom": "PHANTOM EXPRESS",
+   "score": 0.7459460099474287,
+   "p_victoire": 0.095165,
+   "p_top3": 0.278695,
+   "p_top5": 0.45415
+  },
+  {
+   "numero": 10,
+   "nom": "CHITCHAT",
+   "score": 0.7244911741802582,
+   "p_victoire": 0.087445,
+   "p_top3": 0.25898,
+   "p_top5": 0.42406
+  },
+  {
+   "numero": 8,
+   "nom": "HURRICANE CARTER",
+   "score": 0.7207363960957316,
+   "p_victoire": 0.0846,
+   "p_top3": 0.254915,
+   "p_top5": 0.420395
+  },
+  {
+   "numero": 4,
+   "nom": "IBIZA BELLA",
+   "score": 0.6474381022906497,
+   "p_victoire": 0.06401,
+   "p_top3": 0.19521,
+   "p_top5": 0.332595
+  },
+  {
+   "numero": 7,
+   "nom": "INDY ROCK",
+   "score": 0.6321516854428365,
+   "p_victoire": 0.059545,
+   "p_top3": 0.183805,
+   "p_top5": 0.312065
+  },
+  {
+   "numero": 1,
+   "nom": "INDUS VAL",
+   "score": 0.591645439456997,
+   "p_victoire": 0.051745,
+   "p_top3": 0.159395,
+   "p_top5": 0.27359
+  },
+  {
+   "numero": 14,
+   "nom": "IRON DU GERS",
+   "score": 0.574771360429733,
+   "p_victoire": 0.047945,
+   "p_top3": 0.14979,
+   "p_top5": 0.25873
+  },
+  {
+   "numero": 13,
+   "nom": "KARAMBAR",
+   "score": 0.5511068293328878,
+   "p_victoire": 0.0439,
+   "p_top3": 0.136245,
+   "p_top5": 0.23815
+  },
+  {
+   "numero": 2,
+   "nom": "INVICTUS MADIBA",
+   "score": 0.5510211256727164,
+   "p_victoire": 0.043675,
+   "p_top3": 0.136685,
+   "p_top5": 0.238845
+  },
+  {
+   "numero": 15,
+   "nom": "RIKITA JP",
+   "score": 0.5441774767844457,
+   "p_victoire": 0.0428,
+   "p_top3": 0.133755,
+   "p_top5": 0.23185
+  },
+  {
+   "numero": 6,
+   "nom": "JANGO VICI",
+   "score": 0.5395561461007004,
+   "p_victoire": 0.04202,
+   "p_top3": 0.13119,
+   "p_top5": 0.228775
+  },
+  {
+   "numero": 11,
+   "nom": "JE REVE DU BOIS",
+   "score": 0.49799695348708517,
+   "p_victoire": 0.034325,
+   "p_top3": 0.109695,
+   "p_top5": 0.195105
+  },
+  {
+   "numero": 16,
+   "nom": "JONGLEUSE DE LUNE",
+   "score": 0.49627437838154526,
+   "p_victoire": 0.034415,
+   "p_top3": 0.10916,
+   "p_top5": 0.19398
+  },
+  {
+   "numero": 5,
+   "nom": "HORATIUS D'ELA",
+   "score": 0.3217340401799076,
+   "p_victoire": 0.01747,
+   "p_top3": 0.056165,
+   "p_top5": 0.101755
+  }
+ ],
+ "ordre_predit": [
+  9,
+  3,
+  12,
+  10,
+  8
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     9,
+     3,
+     12
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.012865,
+    "par_combinaison": 0.012865
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.04206,
+    "par_combinaison": 0.010515
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.092365,
+    "par_combinaison": 0.0092365
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.147265,
+    "par_combinaison": 0.00736325
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00662,
+    "par_combinaison": 0.00662
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.02692,
+    "par_combinaison": 0.005384
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.058755,
+    "par_combinaison": 0.003917
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4,
+     7
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.10579,
+    "par_combinaison": 0.0030225714285714283
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004595,
+    "par_combinaison": 0.004595
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.01775,
+    "par_combinaison": 0.002958333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4,
+     7
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.0435,
+    "par_combinaison": 0.0020714285714285713
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4,
+     7,
+     1
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.082515,
+    "par_combinaison": 0.001473482142857143
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     9,
+     3,
+     12,
+     10,
+     8,
+     4,
+     7,
+     1,
+     14
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.138935,
+    "par_combinaison": 0.0011026587301587302
+   }
+  ]
+ }
+}

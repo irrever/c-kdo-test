@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-10",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-10/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-09T22:05:54+00:00",
+  "presse": {
+    "parier": [
+      3,
+      12,
+      9,
+      10,
+      8,
+      7,
+      4,
+      6
+    ],
+    "cinq": null,
+    "bases": [
+      3,
+      12
+    ],
+    "outsiders": [
+      13,
+      1,
+      11,
+      15,
+      16,
+      2
+    ],
+    "belles": [
+      9,
+      10,
+      8,
+      7,
+      4,
+      6
+    ],
+    "delaisses": [
+      5,
+      14
+    ]
+  },
+  "notre": [
+    {
+      "numero": 9,
+      "nom": "KUIPER",
+      "score": 0.8635,
+      "rang": 1,
+      "p_victoire": 0.1512,
+      "p_top5": 0.6233
+    },
+    {
+      "numero": 3,
+      "nom": "JILORD VIVA",
+      "score": 0.76,
+      "rang": 2,
+      "p_victoire": 0.0997,
+      "p_top5": 0.4726
+    },
+    {
+      "numero": 12,
+      "nom": "PHANTOM EXPRESS",
+      "score": 0.7459,
+      "rang": 3,
+      "p_victoire": 0.0952,
+      "p_top5": 0.4541
+    },
+    {
+      "numero": 10,
+      "nom": "CHITCHAT",
+      "score": 0.7245,
+      "rang": 4,
+      "p_victoire": 0.0874,
+      "p_top5": 0.4241
+    },
+    {
+      "numero": 8,
+      "nom": "HURRICANE CARTER",
+      "score": 0.7207,
+      "rang": 5,
+      "p_victoire": 0.0846,
+      "p_top5": 0.4204
+    },
+    {
+      "numero": 4,
+      "nom": "IBIZA BELLA",
+      "score": 0.6474,
+      "rang": 6,
+      "p_victoire": 0.064,
+      "p_top5": 0.3326
+    },
+    {
+      "numero": 7,
+      "nom": "INDY ROCK",
+      "score": 0.6322,
+      "rang": 7,
+      "p_victoire": 0.0595,
+      "p_top5": 0.3121
+    },
+    {
+      "numero": 1,
+      "nom": "INDUS VAL",
+      "score": 0.5916,
+      "rang": 8,
+      "p_victoire": 0.0517,
+      "p_top5": 0.2736
+    },
+    {
+      "numero": 14,
+      "nom": "IRON DU GERS",
+      "score": 0.5748,
+      "rang": 9,
+      "p_victoire": 0.0479,
+      "p_top5": 0.2587
+    },
+    {
+      "numero": 13,
+      "nom": "KARAMBAR",
+      "score": 0.5511,
+      "rang": 10,
+      "p_victoire": 0.0439,
+      "p_top5": 0.2382
+    },
+    {
+      "numero": 2,
+      "nom": "INVICTUS MADIBA",
+      "score": 0.551,
+      "rang": 11,
+      "p_victoire": 0.0437,
+      "p_top5": 0.2388
+    },
+    {
+      "numero": 15,
+      "nom": "RIKITA JP",
+      "score": 0.5442,
+      "rang": 12,
+      "p_victoire": 0.0428,
+      "p_top5": 0.2319
+    },
+    {
+      "numero": 6,
+      "nom": "JANGO VICI",
+      "score": 0.5396,
+      "rang": 13,
+      "p_victoire": 0.042,
+      "p_top5": 0.2288
+    },
+    {
+      "numero": 11,
+      "nom": "JE REVE DU BOIS",
+      "score": 0.498,
+      "rang": 14,
+      "p_victoire": 0.0343,
+      "p_top5": 0.1951
+    },
+    {
+      "numero": 16,
+      "nom": "JONGLEUSE DE LUNE",
+      "score": 0.4963,
+      "rang": 15,
+      "p_victoire": 0.0344,
+      "p_top5": 0.194
+    },
+    {
+      "numero": 5,
+      "nom": "HORATIUS D'ELA",
+      "score": 0.3217,
+      "rang": 16,
+      "p_victoire": 0.0175,
+      "p_top5": 0.1018
+    }
+  ]
+}
