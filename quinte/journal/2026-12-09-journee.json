@@ -743,7 +743,7 @@
    "heure": "11:45",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "NINJA D'AUBRELLE",
@@ -1445,7 +1445,7 @@
    "heure": "11:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CASA PRIMO",
@@ -1461,7 +1461,13 @@
     "11": "ALWAYS FLUKE",
     "12": "MY FLYING ANGEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    11,
+    7,
+    9,
+    12
+   ],
    "ordre": [
     1,
     4,
