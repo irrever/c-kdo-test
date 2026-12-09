@@ -1030,7 +1030,7 @@
    "heure": "13:27",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MOLOTOF COCKTAIL",
@@ -1043,7 +1043,12 @@
     "8": "LA VICOMTESSE",
     "9": "ISI DORA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    9,
+    6,
+    5
+   ],
    "ordre": [
     2,
     6,
@@ -1753,7 +1758,7 @@
    "heure": "13:10",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "JEDI SPURS",
@@ -1769,7 +1774,13 @@
     "11": "COMET RADIANCE",
     "12": "GOLDEN FRIENDSHIP"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    1,
+    5,
+    2
+   ],
    "ordre": [
     4,
     7,
@@ -1844,7 +1855,7 @@
    "heure": "13:40",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "WIN METHOD",
