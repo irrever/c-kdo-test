@@ -4896,7 +4896,7 @@
    "heure": "21:51",
    "distance": 1640,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "DICKS MONEY",
@@ -4910,7 +4910,13 @@
     "9": "ZARITASZONY M.J.",
     "10": "PUNJAB"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    10,
+    1,
+    8
+   ],
    "ordre": [
     10,
     9,
