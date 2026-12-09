@@ -202,7 +202,7 @@
    "heure": "15:05",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "MELANOURA",
@@ -1227,7 +1227,7 @@
    "heure": "14:47",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MON COEUR DU NORD",
@@ -1238,7 +1238,13 @@
     "6": "MADELIO",
     "7": "VILLEQUIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    2,
+    4,
+    6
+   ],
    "ordre": [
     2,
     1,
@@ -2066,7 +2072,7 @@
    "heure": "14:40",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SOLID WIN",
@@ -2082,7 +2088,13 @@
     "11": "EMBRACES",
     "12": "TURIN CHAMPIONS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    10,
+    9,
+    8
+   ],
    "ordre": [
     3,
     7,
@@ -2157,7 +2169,7 @@
    "heure": "15:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "ON THE WAY",
