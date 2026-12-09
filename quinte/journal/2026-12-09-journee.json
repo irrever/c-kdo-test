@@ -692,7 +692,7 @@
    "heure": "18:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KAPITANO DE LOU",
@@ -709,7 +709,13 @@
     "12": "KRICK DE CONDE",
     "13": "THE FLYING EAGLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    11,
+    2,
+    7,
+    10
+   ],
    "ordre": [
     7,
     10,
@@ -2602,7 +2608,7 @@
    "heure": "17:42",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "JACARTO DE HOUELLE",
@@ -2620,7 +2626,13 @@
     "13": "JOMIZIO",
     "14": "JONAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    2,
+    1,
+    5
+   ],
    "ordre": [
     4,
     2,
@@ -2695,7 +2707,7 @@
    "heure": "18:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "JACOTTE DE TIZE",
@@ -3157,7 +3169,7 @@
    "heure": "17:30",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "HARLINGTON",
@@ -3170,7 +3182,13 @@
     "8": "BOOGIE INTHEJUNGLE",
     "9": "MAYWEDANCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    8,
+    1,
+    9
+   ],
    "ordre": [
     4,
     6,
@@ -3245,7 +3263,7 @@
    "heure": "18:00",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "CARTER",
@@ -3259,7 +3277,13 @@
     "9": "POLITICAL RESIDENT",
     "10": "REGGIE BARNES"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    6,
+    1,
+    2
+   ],
    "ordre": [
     4,
     1,
@@ -3969,7 +3993,7 @@
    "heure": "18:15",
    "distance": 2640,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "GIGI L'AMOROSO",
