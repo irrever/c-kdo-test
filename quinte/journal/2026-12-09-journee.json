@@ -2707,7 +2707,7 @@
    "heure": "18:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JACOTTE DE TIZE",
@@ -2727,7 +2727,13 @@
     "15": "JANDICE STAR",
     "16": "IGLIANO DES IRIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    10,
+    3,
+    16
+   ],
    "ordre": [
     5,
     14,
@@ -2802,7 +2808,7 @@
    "heure": "18:45",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "KARLTON DE JOUX",
@@ -3358,7 +3364,7 @@
    "heure": "18:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "SUPERSTORM",
@@ -3993,7 +3999,7 @@
    "heure": "18:15",
    "distance": 2640,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GIGI L'AMOROSO",
@@ -4005,7 +4011,13 @@
     "7": "MISTERIS",
     "8": "RIENZI BOKO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    4,
+    8,
+    1
+   ],
    "ordre": [
     5,
     4,
@@ -4080,7 +4092,7 @@
    "heure": "18:39",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "HENESSI DEFENDER",
