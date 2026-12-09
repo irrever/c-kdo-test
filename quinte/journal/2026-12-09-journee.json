@@ -3965,7 +3965,7 @@
    "heure": "21:30",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "COORAMOOK",
@@ -3983,7 +3983,13 @@
     "13": "ARARAT",
     "14": "SIOUX WARRIOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    9,
+    2,
+    4,
+    5
+   ],
    "ordre": [
     10,
     2,
@@ -4796,7 +4802,7 @@
    "heure": "21:26",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SOLO TRAVELER",
@@ -4809,7 +4815,13 @@
     "8": "KEEP ASKING",
     "9": "STARO MACK CROWE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    9,
+    2,
+    1
+   ],
    "ordre": [
     8,
     3,
