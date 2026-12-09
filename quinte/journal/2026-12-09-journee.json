@@ -743,7 +743,7 @@
    "heure": "11:45",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NINJA D'AUBRELLE",
@@ -755,7 +755,13 @@
     "7": "GLORIO",
     "8": "NO LIMIT DU SEUIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    8,
+    6,
+    5
+   ],
    "ordre": [
     1,
     2,
@@ -830,7 +836,7 @@
    "heure": "12:15",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "DALIVANA",
@@ -1542,7 +1548,7 @@
    "heure": "12:00",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "A AMERIC TE SPECSO",
@@ -1558,7 +1564,12 @@
     "11": "STORM RUNNER",
     "12": "SILVERY KNIGHT"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    11,
+    8,
+    3
+   ],
    "ordre": [
     8,
     2,
