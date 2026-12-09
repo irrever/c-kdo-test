@@ -3769,7 +3769,7 @@
    "heure": "20:30",
    "distance": 3200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ROARING LEGEND",
@@ -3787,7 +3787,13 @@
     "13": "MUST BELIEVE",
     "14": "ENVIRONMENT AMIGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    8,
+    4,
+    13
+   ],
    "ordre": [
     11,
     7,
@@ -3862,7 +3868,7 @@
    "heure": "21:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GENEROUS RASCAL",
@@ -3878,7 +3884,13 @@
     "11": "JACKABI",
     "12": "BRAZEN IDOL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    12,
+    8,
+    4,
+    2
+   ],
    "ordre": [
     9,
     2,
@@ -4593,7 +4605,7 @@
    "heure": "20:41",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "TRANSCUTANEOUS",
@@ -4606,7 +4618,13 @@
     "8": "CAPO",
     "9": "IRON DICE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    6,
+    4,
+    2
+   ],
    "ordre": [
     6,
     8,
@@ -4681,7 +4699,7 @@
    "heure": "21:03",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ELEKTRA POWER",
@@ -4697,7 +4715,13 @@
     "11": "ALESSIA TROT",
     "12": "IMBERBIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    7,
+    9,
+    1
+   ],
    "ordre": [
     7,
     12,
