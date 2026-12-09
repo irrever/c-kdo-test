@@ -3105,7 +3105,7 @@
    "heure": "20:15",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "LISE DE LA MARFEE",
@@ -3118,7 +3118,13 @@
     "8": "LOLITA DES CHAMPS",
     "9": "LAPON DE BERTRANGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    9,
+    1,
+    5
+   ],
    "ordre": [
     4,
     6,
@@ -3763,7 +3769,7 @@
    "heure": "20:30",
    "distance": 3200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "ROARING LEGEND",
@@ -4494,7 +4500,7 @@
    "heure": "20:13",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GOOD LORD",
@@ -4506,7 +4512,13 @@
     "7": "QUICK BO",
     "8": "NIGEL DI QUATTRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    4,
+    3,
+    1
+   ],
    "ordre": [
     5,
     2,
@@ -4581,7 +4593,7 @@
    "heure": "20:41",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "TRANSCUTANEOUS",
