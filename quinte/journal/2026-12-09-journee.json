@@ -2904,7 +2904,7 @@
    "heure": "19:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LAIOS JULRY",
@@ -2923,7 +2923,13 @@
     "14": "LOLLIPOP THE BEST",
     "15": "LE POULIGUEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    12,
+    8,
+    4,
+    14
+   ],
    "ordre": [
     15,
     11,
@@ -2998,7 +3004,7 @@
    "heure": "19:45",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "NO COMMENT ONE",
@@ -3564,7 +3570,7 @@
    "heure": "19:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "CHAMPAGNE POETRY",
@@ -3578,7 +3584,12 @@
     "9": "TYMBER",
     "10": "GOLDEN SHAMRA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    6,
+    7
+   ],
    "ordre": [
     2,
     4,
@@ -4283,7 +4294,7 @@
    "heure": "19:29",
    "distance": 2640,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DIAMOND JACKIE",
@@ -4296,7 +4307,13 @@
     "8": "LINDY'SLEADINGMAN",
     "9": "ULTIMATE SCOTCH"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    4,
+    3,
+    1
+   ],
    "ordre": [
     8,
     9,
