@@ -836,7 +836,7 @@
    "heure": "12:15",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "DALIVANA",
@@ -855,7 +855,13 @@
     "14": "BROCELIANDE",
     "15": "FOUR CARDS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    12,
+    15,
+    13,
+    8
+   ],
    "ordre": [
     1,
     2,
@@ -1644,7 +1650,7 @@
    "heure": "12:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KING LOTUS",
@@ -1660,7 +1666,13 @@
     "11": "CLASSIC TRIPLE",
     "12": "ENJOY GOLF"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    5,
+    10,
+    2
+   ],
    "ordre": [
     6,
     9,
