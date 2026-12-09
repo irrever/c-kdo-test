@@ -2808,7 +2808,7 @@
    "heure": "18:45",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KARLTON DE JOUX",
@@ -2823,7 +2823,13 @@
     "10": "KOBE EIGHT",
     "11": "KARTER LEWIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    11,
+    10,
+    3
+   ],
    "ordre": [
     5,
     10,
@@ -2898,7 +2904,7 @@
    "heure": "19:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "LAIOS JULRY",
@@ -3364,7 +3370,7 @@
    "heure": "18:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "SUPERSTORM",
@@ -3382,7 +3388,13 @@
     "13": "WARRNAMBOOL",
     "14": "GRAND CITADEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    4,
+    8,
+    9
+   ],
    "ordre": [
     2,
     5,
@@ -3457,7 +3469,7 @@
    "heure": "19:00",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ALBION BEAUTY",
@@ -3471,7 +3483,13 @@
     "9": "QUORUM",
     "10": "WOWADITAKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    3,
+    6,
+    8
+   ],
    "ordre": [
     2,
     4,
@@ -4092,7 +4110,7 @@
    "heure": "18:39",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "HENESSI DEFENDER",
@@ -4107,7 +4125,13 @@
     "10": "HAVANA MOON S.",
     "11": "JOE RICKEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    9,
+    5,
+    4
+   ],
    "ordre": [
     1,
     7,
@@ -4182,7 +4206,7 @@
    "heure": "19:03",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "SLIVOVITZ LOVER",
@@ -4192,7 +4216,13 @@
     "5": "TIBERIUS VICTORY",
     "6": "GAUDI LAKSMY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    3,
+    1,
+    2
+   ],
    "ordre": [
     2,
     5,
