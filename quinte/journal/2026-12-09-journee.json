@@ -589,7 +589,7 @@
    "heure": "17:25",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "L'AMOUR MEARAS",
@@ -611,7 +611,13 @@
     "17": "LONGWOOD D'HERIPRE",
     "18": "LEXINGTON DANICA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    17,
+    16,
+    4,
+    10
+   ],
    "ordre": [
     14,
     8,
@@ -2498,7 +2504,7 @@
    "heure": "17:07",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MUST PLEIN CHENE",
@@ -2515,7 +2521,13 @@
     "13": "MINI LULU",
     "14": "MOCKINGJAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    9,
+    7,
+    8
+   ],
    "ordre": [
     7,
     6,
@@ -2590,7 +2602,7 @@
    "heure": "17:42",
    "distance": 2050,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "JACARTO DE HOUELLE",
@@ -3145,7 +3157,7 @@
    "heure": "17:30",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "HARLINGTON",
