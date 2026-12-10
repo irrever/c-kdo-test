@@ -949,7 +949,7 @@
    "heure": "13:09",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SO FAR SO GOOD",
@@ -965,7 +965,13 @@
     "12": "LUIGI DE LAFAYETTE",
     "14": "JEMPIKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    9,
+    2,
+    8
+   ],
    "ordre": [
     10,
     2,
@@ -1040,7 +1046,7 @@
    "heure": "13:44",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "3min",
    "partants": 9,
    "noms": {
     "1": "SERIAL WINNER",
@@ -1503,7 +1509,7 @@
    "heure": "13:27",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GANDARI",
@@ -1519,7 +1525,13 @@
     "11": "ZVETBAC",
     "12": "ALTARIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    4,
+    5,
+    1,
+    6
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
