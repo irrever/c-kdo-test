@@ -3365,7 +3365,7 @@
    "heure": "21:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "EUROFIGHTER",
@@ -3378,7 +3378,13 @@
     "8": "CELTIC STORM",
     "9": "TIEMPO DE ROSAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    7,
+    1,
+    8,
+    9
+   ],
    "ordre": [
     8,
     9,
@@ -3453,7 +3459,7 @@
    "heure": "22:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "GRAN MANUEL",
@@ -4329,7 +4335,7 @@
    "heure": "21:53",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MARY'S MEMPHIS",
@@ -4341,7 +4347,13 @@
     "7": "ROCKON ROCKALL",
     "8": "THUNDER ZEUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    8,
+    2,
+    5
+   ],
    "ordre": [
     2,
     8,
