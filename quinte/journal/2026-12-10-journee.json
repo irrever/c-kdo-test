@@ -3272,7 +3272,7 @@
    "heure": "21:15",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ES BRAVA LA CHICA",
@@ -3284,7 +3284,13 @@
     "7": "MANHATTAN BLONDE",
     "8": "CHIMICHURRI"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    3,
+    1,
+    6
+   ],
    "ordre": [
     1,
     2,
@@ -3359,7 +3365,7 @@
    "heure": "21:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 9,
    "noms": {
     "1": "EUROFIGHTER",
@@ -4238,7 +4244,7 @@
    "heure": "21:23",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "BODACIOUS QUEEN",
@@ -4249,7 +4255,13 @@
     "6": "WARM UP THE BUS",
     "7": "FULLY ENTITLED"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    6,
+    2,
+    3
+   ],
    "ordre": [
     3,
     1,
