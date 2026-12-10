@@ -2497,7 +2497,7 @@
    "heure": "19:27",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NANDERA BELLA",
@@ -2513,7 +2513,13 @@
     "11": "NACRE DE FIERVILLE",
     "12": "NOUMEA DU CHATELET"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    11,
+    10,
+    4,
+    2
+   ],
    "ordre": [
     9,
     10,
@@ -2869,7 +2875,7 @@
    "heure": "19:11",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "TODAS VUELVEN",
@@ -2885,7 +2891,13 @@
     "11": "SIMONE BULL",
     "12": "MAKINEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    11,
+    12,
+    1,
+    5
+   ],
    "ordre": [
     2,
     11,
@@ -2960,7 +2972,7 @@
    "heure": "19:43",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "STELLARIO",
@@ -3855,7 +3867,7 @@
    "heure": "19:23",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NEONATE",
@@ -3867,7 +3879,13 @@
     "7": "BIG LOUIE",
     "8": "GABALDON"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    1,
+    4,
+    5
+   ],
    "ordre": [
     5,
     8,
