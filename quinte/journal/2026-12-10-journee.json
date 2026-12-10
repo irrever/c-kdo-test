@@ -3459,7 +3459,7 @@
    "heure": "22:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "GRAN MANUEL",
@@ -3474,7 +3474,13 @@
     "10": "JOVENTURFMAN",
     "11": "TATARISTAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    11,
+    3,
+    2
+   ],
    "ordre": [
     3,
     6,
