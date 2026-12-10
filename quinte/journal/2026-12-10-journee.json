@@ -3555,7 +3555,7 @@
    "heure": "22:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "DISOLUTO",
@@ -3569,7 +3569,13 @@
     "9": "ONKEL BRUNO",
     "10": "PERTINAX"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    10,
+    6,
+    4,
+    7
+   ],
    "ordre": [
     1,
     4,
