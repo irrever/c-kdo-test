@@ -949,7 +949,7 @@
    "heure": "13:09",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "SO FAR SO GOOD",
@@ -1426,7 +1426,7 @@
    "heure": "12:52",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "RENCONTRE SPORTIVE",
@@ -1436,7 +1436,13 @@
     "5": "DEAL",
     "6": "FASHION CITY"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    5,
+    3,
+    1
+   ],
    "ordre": [
     6,
     4,
