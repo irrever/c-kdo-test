@@ -2301,7 +2301,7 @@
    "heure": "18:20",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "IROCKO STRYCK",
@@ -2319,7 +2319,13 @@
     "13": "JACK QUICK",
     "14": "HYPSO DES CAILLONS"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    2,
+    9,
+    11
+   ],
    "ordre": [
     3,
     1,
@@ -2759,7 +2765,7 @@
    "heure": "18:37",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "DESERT CAT",
@@ -3656,7 +3662,7 @@
    "heure": "18:23",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MABIE'S TAVERN",
@@ -3671,7 +3677,13 @@
     "10": "EXPECTATIONS",
     "11": "GRAND HEIRESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    3,
+    9,
+    5
+   ],
    "ordre": [
     7,
     5,
