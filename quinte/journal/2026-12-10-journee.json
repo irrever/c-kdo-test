@@ -854,7 +854,7 @@
    "heure": "11:59",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MALACA",
@@ -868,7 +868,13 @@
     "9": "PROMESSE TENUE",
     "10": "NANO DU MESNIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    7,
+    9,
+    8
+   ],
    "ordre": [
     3,
     2,
@@ -1300,7 +1306,7 @@
    "heure": "11:42",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "BELIEVER",
@@ -1311,7 +1317,13 @@
     "6": "SERIE",
     "7": "DIVINE CHRISNAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    3,
+    1,
+    6
+   ],
    "ordre": [
     4,
     1,
