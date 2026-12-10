@@ -403,7 +403,7 @@
    "heure": "16:50",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "DAYAK (ITY)",
@@ -419,7 +419,13 @@
     "12": "ILTON ROYAL",
     "13": "HOLD UP DES VENTES"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    13,
+    8,
+    2
+   ],
    "ordre": [
     1,
     8,
@@ -1989,7 +1995,7 @@
    "heure": "16:32",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MIBORA BUISSONAY",
@@ -2006,7 +2012,13 @@
     "12": "MARQUISE GRIFF",
     "13": "MUTINE DE L'ITON"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    4,
+    1,
+    10
+   ],
    "ordre": [
     1,
     10,
@@ -2081,7 +2093,7 @@
    "heure": "17:07",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "MAJOR DE LA BASLE",
