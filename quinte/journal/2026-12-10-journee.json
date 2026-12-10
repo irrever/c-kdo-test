@@ -757,7 +757,7 @@
    "heure": "11:24",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NICKY BEACH",
@@ -773,7 +773,13 @@
     "11": "FUNLANDE",
     "12": "GIN TA DE BELLEVUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    8,
+    3,
+    4
+   ],
    "ordre": [
     2,
     8,
@@ -1294,7 +1300,7 @@
    "heure": "11:42",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 7,
    "noms": {
     "1": "BELIEVER",
