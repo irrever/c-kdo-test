@@ -601,7 +601,7 @@
    "heure": "18:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "LADY POP",
@@ -623,7 +623,13 @@
     "17": "LAISSEZ FAIRE",
     "18": "LA STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    2,
+    6,
+    15
+   ],
    "ordre": [
     1,
     2,
@@ -2196,7 +2202,7 @@
    "heure": "17:42",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LEANE DU PARC",
@@ -2214,7 +2220,13 @@
     "13": "LOULOUTE DE BOUERE",
     "14": "LEONORA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    6,
+    5,
+    13
+   ],
    "ordre": [
     7,
     5,
