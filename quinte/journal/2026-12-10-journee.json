@@ -3177,7 +3177,7 @@
    "heure": "20:47",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "HERE I GO AGAIN",
@@ -3191,7 +3191,13 @@
     "9": "WITTY GIRL",
     "10": "ESCAPE PLAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    7,
+    5,
+    6
+   ],
    "ordre": [
     9,
     2,
@@ -3266,7 +3272,7 @@
    "heure": "21:15",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "ES BRAVA LA CHICA",
@@ -4155,7 +4161,7 @@
    "heure": "20:53",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "HE BE HOPPIN",
@@ -4165,7 +4171,13 @@
     "5": "CONSUL DORADO",
     "6": "GUNS LOADED"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    1,
+    2,
+    5
+   ],
    "ordre": [
     3,
     4,
