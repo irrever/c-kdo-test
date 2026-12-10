@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-11",
+ "retroactif": false,
+ "fige_le": "2026-12-10T22:02:55",
+ "hippodrome": "DEAUVILLE",
+ "course": "R1C8",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 6,
+   "nom": "GUINESS STAR",
+   "score": 0.7443243817243479,
+   "p_victoire": 0.101715,
+   "p_top3": 0.292705,
+   "p_top5": 0.466985
+  },
+  {
+   "numero": 1,
+   "nom": "DON'T SHUT ME DOWN",
+   "score": 0.7018154771406719,
+   "p_victoire": 0.083955,
+   "p_top3": 0.24954,
+   "p_top5": 0.40853
+  },
+  {
+   "numero": 16,
+   "nom": "VENDOMYA",
+   "score": 0.6983615727207992,
+   "p_victoire": 0.08464,
+   "p_top3": 0.24785,
+   "p_top5": 0.404985
+  },
+  {
+   "numero": 2,
+   "nom": "ZAHYANA",
+   "score": 0.694846357690553,
+   "p_victoire": 0.08299,
+   "p_top3": 0.243945,
+   "p_top5": 0.3995
+  },
+  {
+   "numero": 11,
+   "nom": "ANIOL",
+   "score": 0.6701860337828776,
+   "p_victoire": 0.0757,
+   "p_top3": 0.22493,
+   "p_top5": 0.370075
+  },
+  {
+   "numero": 10,
+   "nom": "SIGTUNA",
+   "score": 0.6589707860456134,
+   "p_victoire": 0.071575,
+   "p_top3": 0.21521,
+   "p_top5": 0.357575
+  },
+  {
+   "numero": 12,
+   "nom": "VENTOSILLA",
+   "score": 0.6490439266328473,
+   "p_victoire": 0.06855,
+   "p_top3": 0.206545,
+   "p_top5": 0.344835
+  },
+  {
+   "numero": 14,
+   "nom": "BLACK ULTRA",
+   "score": 0.6305390099835759,
+   "p_victoire": 0.063645,
+   "p_top3": 0.19306,
+   "p_top5": 0.322045
+  },
+  {
+   "numero": 5,
+   "nom": "MIGHTY BOY",
+   "score": 0.6265255705608809,
+   "p_victoire": 0.063735,
+   "p_top3": 0.191475,
+   "p_top5": 0.319665
+  },
+  {
+   "numero": 13,
+   "nom": "DEMPY",
+   "score": 0.6264746795943407,
+   "p_victoire": 0.063315,
+   "p_top3": 0.191565,
+   "p_top5": 0.32142
+  },
+  {
+   "numero": 7,
+   "nom": "DARK ROCKSTER",
+   "score": 0.5795788897611415,
+   "p_victoire": 0.05273,
+   "p_top3": 0.16068,
+   "p_top5": 0.274165
+  },
+  {
+   "numero": 4,
+   "nom": "A BEAUREGARD",
+   "score": 0.5337655723959186,
+   "p_victoire": 0.04399,
+   "p_top3": 0.1361,
+   "p_top5": 0.232225
+  },
+  {
+   "numero": 15,
+   "nom": "BELLA D'ANJOU",
+   "score": 0.5159213768954759,
+   "p_victoire": 0.041295,
+   "p_top3": 0.127,
+   "p_top5": 0.21833
+  },
+  {
+   "numero": 8,
+   "nom": "PRETTY QUEEN",
+   "score": 0.4929570989769852,
+   "p_victoire": 0.036415,
+   "p_top3": 0.11389,
+   "p_top5": 0.19888
+  },
+  {
+   "numero": 3,
+   "nom": "MISTER GATZ",
+   "score": 0.4904436761306599,
+   "p_victoire": 0.036515,
+   "p_top3": 0.11386,
+   "p_top5": 0.19982
+  },
+  {
+   "numero": 9,
+   "nom": "MISTERWINNER",
+   "score": 0.4356143100065373,
+   "p_victoire": 0.029235,
+   "p_top3": 0.091645,
+   "p_top5": 0.160965
+  }
+ ],
+ "ordre_predit": [
+  6,
+  1,
+  16,
+  2,
+  11
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     6,
+     1,
+     16
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00572,
+    "par_combinaison": 0.00572
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.02182,
+    "par_combinaison": 0.005455
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.04999,
+    "par_combinaison": 0.004999
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.0915,
+    "par_combinaison": 0.004575
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00269,
+    "par_combinaison": 0.00269
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.01152,
+    "par_combinaison": 0.002304
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.030425,
+    "par_combinaison": 0.0020283333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10,
+     12
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.062755,
+    "par_combinaison": 0.001793
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00154,
+    "par_combinaison": 0.00154
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.007575,
+    "par_combinaison": 0.0012625
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10,
+     12
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.022365,
+    "par_combinaison": 0.001065
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10,
+     12,
+     14
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.05054,
+    "par_combinaison": 0.0009025
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     6,
+     1,
+     16,
+     2,
+     11,
+     10,
+     12,
+     14,
+     5
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.099665,
+    "par_combinaison": 0.0007909920634920635
+   }
+  ]
+ }
+}

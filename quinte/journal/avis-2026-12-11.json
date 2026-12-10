@@ -1,0 +1,213 @@
+{
+  "box": [
+    1,
+    16,
+    2,
+    11,
+    10,
+    12
+  ],
+  "top5": [
+    6,
+    1,
+    16,
+    2,
+    11
+  ],
+  "a_jouer": [
+    10
+  ],
+  "a_eviter": [
+    6,
+    14,
+    5,
+    13,
+    7,
+    9
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 6,
+      "nom": "GUINESS STAR",
+      "rang": 1,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.467,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "DON'T SHUT ME DOWN",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4085,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "VENDOMYA",
+      "rang": 3,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.405,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "ZAHYANA",
+      "rang": 4,
+      "pos": 7,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3995,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "ANIOL",
+      "rang": 5,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3701,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "SIGTUNA",
+      "rang": 6,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3576,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "VENTOSILLA",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3448,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "BLACK ULTRA",
+      "rang": 8,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.322,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "MIGHTY BOY",
+      "rang": 9,
+      "pos": 9,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3197,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "DEMPY",
+      "rang": 10,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.3214,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "DARK ROCKSTER",
+      "rang": 11,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2742,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "A BEAUREGARD",
+      "rang": 12,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2322,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "BELLA D'ANJOU",
+      "rang": 13,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2183,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "PRETTY QUEEN",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1989,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "MISTER GATZ",
+      "rang": 15,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1998,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "MISTERWINNER",
+      "rang": 16,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.161,
+      "categorie": "belle",
+      "retenu": true
+    }
+  ],
+  "date": "2026-12-11",
+  "r": 1,
+  "c": 8,
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "20:15",
+  "fige_le_utc": "2026-12-10T22:02:53+00:00"
+}
