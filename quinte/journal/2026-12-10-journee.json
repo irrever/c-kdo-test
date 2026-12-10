@@ -1391,7 +1391,7 @@
    "heure": "12:17",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MAID DREAM",
@@ -1404,7 +1404,13 @@
     "8": "MAS QUE NADA",
     "9": "GOLDEN ZARAK"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    2,
+    3,
+    8
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
