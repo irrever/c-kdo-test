@@ -500,7 +500,7 @@
    "heure": "17:25",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ELEONORA GRIF",
@@ -520,7 +520,13 @@
     "15": "JALOUZ D'OLIVERIE",
     "16": "INITIALE HERAULT"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    9,
+    1,
+    10,
+    6
+   ],
    "ordre": [
     9,
     14,
@@ -2093,7 +2099,7 @@
    "heure": "17:07",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MAJOR DE LA BASLE",
@@ -2109,7 +2115,13 @@
     "11": "MA BRO",
     "12": "MAXIMUS DECIMUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    7,
+    6,
+    12,
+    2
+   ],
    "ordre": [
     7,
     8,
@@ -2184,7 +2196,7 @@
    "heure": "17:42",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "LEANE DU PARC",
