@@ -208,7 +208,7 @@
    "heure": "15:05",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ONOLULU BAY",
@@ -222,7 +222,13 @@
     "10": "OVER THE HILL",
     "11": "ORACIO DE LAUNI"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    10,
+    11,
+    2
+   ],
    "ordre": [
     9,
     7,
@@ -297,7 +303,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "NOURKIS",
@@ -1677,7 +1683,7 @@
    "heure": "14:47",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "ORANGE VIF",
@@ -1696,7 +1702,13 @@
     "14": "HARMATTAN",
     "15": "RHEINLAND"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    4,
+    7,
+    5
+   ],
    "ordre": [
     13,
     3,
@@ -1771,7 +1783,7 @@
    "heure": "15:22",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "BENIMARU",
@@ -1790,7 +1802,13 @@
     "14": "JUDICIOUS GAME",
     "15": "THE PRESIDENT"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    14,
+    12,
+    4
+   ],
    "ordre": [
     4,
     10,
