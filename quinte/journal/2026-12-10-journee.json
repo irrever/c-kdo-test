@@ -2688,7 +2688,7 @@
    "heure": "20:31",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "METAPHORE DE GINAI",
@@ -2708,7 +2708,13 @@
     "15": "MAKAO DAIRPET",
     "16": "MA BELLE ASSCHADEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    3,
+    14,
+    4,
+    15
+   ],
    "ordre": [
     14,
     11,
@@ -3074,7 +3080,7 @@
    "heure": "20:15",
    "distance": 900,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "DOMINGA MISTERIO",
@@ -3090,7 +3096,13 @@
     "11": "MAGO DE NAIPES",
     "12": "BEL CUORE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    9,
+    6,
+    1
+   ],
    "ordre": [
     8,
     12,
@@ -4049,7 +4061,7 @@
    "heure": "20:23",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "OUR WILLOW",
@@ -4062,7 +4074,13 @@
     "8": "FIGHT AND PRAY",
     "9": "ORO PURO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    7,
+    6,
+    2
+   ],
    "ordre": [
     1,
     9,
