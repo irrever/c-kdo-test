@@ -662,7 +662,7 @@
    "heure": "10:54",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NICKLAUS",
@@ -676,7 +676,13 @@
     "9": "PERFECT SONG",
     "10": "NORTHERN HARBOUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    2,
+    5,
+    10
+   ],
    "ordre": [
     1,
     5,
