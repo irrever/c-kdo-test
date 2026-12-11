@@ -762,7 +762,7 @@
    "heure": "11:32",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "KING MARCEAU",
@@ -773,7 +773,13 @@
     "6": "SAY HAY",
     "7": "TACTICIEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    3,
+    7,
+    4
+   ],
    "ordre": [
     1,
     4,
@@ -1466,7 +1472,7 @@
    "heure": "11:16",
    "distance": 2350,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KING SUN DRALIAM",
@@ -1485,7 +1491,13 @@
     "14": "KALIE PRIMO",
     "15": "KAPRICE D'EVAILLES"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    11,
+    7,
+    6
+   ],
    "ordre": [
     13,
     3,
