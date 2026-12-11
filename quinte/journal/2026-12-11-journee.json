@@ -514,7 +514,7 @@
    "heure": "18:58",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MARIUS DEL MYRE",
@@ -532,7 +532,13 @@
     "13": "ALL DONE",
     "14": "STRIKE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    8,
+    4,
+    11
+   ],
    "ordre": [
     12,
     13,
@@ -2849,7 +2855,7 @@
    "heure": "18:40",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "PICOBELLO",
@@ -2871,7 +2877,13 @@
     "17": "GLOBAL DUTY",
     "18": "KAMIKAZE"
    },
-   "arrivee": [],
+   "arrivee": [
+    18,
+    14,
+    7,
+    15,
+    4
+   ],
    "ordre": [
     8,
     18,
@@ -2946,7 +2958,7 @@
    "heure": "19:15",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 14,
    "noms": {
     "1": "MELISSE D'ELOGES",
@@ -3828,7 +3840,7 @@
    "heure": "18:35",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NARRJOO",
@@ -3843,7 +3855,13 @@
     "10": "OLYMPIAD TEXAS",
     "11": "WADDY SINJAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    5,
+    1,
+    7
+   ],
    "ordre": [
     4,
     1,
@@ -3918,7 +3936,7 @@
    "heure": "19:10",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 19,
    "noms": {
     "2": "HIGH SEASON",
