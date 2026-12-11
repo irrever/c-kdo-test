@@ -709,7 +709,7 @@
    "heure": "20:15",
    "distance": 3400,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "DON'T SHUT ME DOWN",
@@ -729,7 +729,13 @@
     "15": "BELLA D'ANJOU",
     "16": "VENDOMYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    14,
+    16,
+    6
+   ],
    "ordre": [
     6,
     1,
@@ -4161,7 +4167,7 @@
    "heure": "20:23",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "CEPHAS",
@@ -4173,7 +4179,13 @@
     "7": "SUBTLE SIR",
     "8": "CONFIDENCEFROM MOM"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    3,
+    5,
+    4
+   ],
    "ordre": [
     1,
     6,
@@ -4881,7 +4893,7 @@
    "heure": "20:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "INDY NET",
