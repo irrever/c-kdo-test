@@ -1033,7 +1033,7 @@
    "heure": "13:08",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MISS SAUVAGE",
@@ -1046,7 +1046,13 @@
     "8": "MADONA DES PICTONS",
     "9": "MIRAGE DES PINS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    2,
+    3,
+    9
+   ],
    "ordre": [
     1,
     8,
@@ -1121,7 +1127,7 @@
    "heure": "13:43",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "DAME ST ELOI",
@@ -1884,7 +1890,7 @@
    "heure": "13:25",
    "distance": 2350,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MANDARINO CUT",
@@ -1901,7 +1907,13 @@
     "12": "MONFORT DE VIRE",
     "13": "MIRACULOUS DANOVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    6,
+    8,
+    9
+   ],
    "ordre": [
     5,
     6,
