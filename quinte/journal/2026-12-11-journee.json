@@ -847,7 +847,7 @@
    "heure": "12:04",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "ANOTHER WORLD",
@@ -1572,7 +1572,7 @@
    "heure": "11:48",
    "distance": 2425,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MUSCAT DE L'ITON",
@@ -1590,7 +1590,13 @@
     "13": "MISS BELLEVUE",
     "14": "MALO D'AVEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    8,
+    11,
+    13,
+    5
+   ],
    "ordre": [
     11,
     8,
