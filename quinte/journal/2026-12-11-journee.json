@@ -211,7 +211,7 @@
    "heure": "17:13",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ROMANCIER NOCTURNE",
@@ -231,7 +231,13 @@
     "15": "TOMOE GOZEN",
     "16": "NAIDEE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    1,
+    3,
+    10,
+    6
+   ],
    "ordre": [
     12,
     15,
@@ -2631,7 +2637,7 @@
    "heure": "17:30",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LANIA DU MESLE",
@@ -2651,7 +2657,13 @@
     "15": "LEGENDE INDIGO",
     "16": "LOU D'ECROVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    15,
+    4,
+    6,
+    16
+   ],
    "ordre": [
     15,
     13,
@@ -3597,7 +3609,7 @@
    "heure": "17:25",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "BILLY WEBSTER",
@@ -3612,7 +3624,13 @@
     "10": "ALAMEED",
     "11": "ALLAJAYN"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    10,
+    2,
+    9
+   ],
    "ordre": [
     2,
     5,
