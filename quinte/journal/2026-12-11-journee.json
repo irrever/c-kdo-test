@@ -940,7 +940,7 @@
    "heure": "12:36",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ETXEAN EGINA",
@@ -952,7 +952,13 @@
     "7": "MANATHAN KABOUL",
     "8": "CAETANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    3,
+    1,
+    7
+   ],
    "ordre": [
     2,
     1,
@@ -1027,7 +1033,7 @@
    "heure": "13:08",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "MISS SAUVAGE",
@@ -1778,7 +1784,7 @@
    "heure": "12:52",
    "distance": 2350,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MAVINA DES ETANGS",
@@ -1797,7 +1803,13 @@
     "15": "MISS WINNER",
     "16": "MAYFLOWER DULONRAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    14,
+    6,
+    5,
+    2
+   ],
    "ordre": [
     6,
     12,
