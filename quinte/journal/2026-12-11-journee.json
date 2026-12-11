@@ -1416,7 +1416,7 @@
    "heure": "15:28",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "HAMANDIO",
@@ -1433,7 +1433,13 @@
     "12": "PARFUM D'UNE REINE",
     "13": "LOU FAST"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    11,
+    6,
+    3
+   ],
    "ordre": [
     5,
     10,
@@ -2208,7 +2214,7 @@
    "heure": "15:10",
    "distance": 3125,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "JASMINE DU MAXFRAN",
@@ -2229,7 +2235,13 @@
     "16": "KISS ME DU LIVET",
     "17": "KANCALAIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    11,
+    7,
+    17,
+    16
+   ],
    "ordre": [
     11,
     17,
@@ -2304,7 +2316,7 @@
    "heure": "15:45",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "KASIMIR JELOCA",
@@ -3158,7 +3170,7 @@
    "heure": "15:05",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 19,
    "noms": {
     "1": "DIOPTASE",
@@ -3181,7 +3193,13 @@
     "19": "THE ICE PHOENIX",
     "20": "CASTLE GATES"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    11,
+    16,
+    8
+   ],
    "ordre": [
     14,
     15,
@@ -3256,7 +3274,7 @@
    "heure": "15:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "ALMUTANABBI",
