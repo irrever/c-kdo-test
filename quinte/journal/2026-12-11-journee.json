@@ -4421,7 +4421,7 @@
    "heure": "21:50",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LIGHTS OF BROADWAY",
@@ -4432,7 +4432,13 @@
     "6": "ETON",
     "7": "NEVER SAY NEVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    1,
+    2,
+    5
+   ],
    "ordre": [
     2,
     3,
@@ -5092,7 +5098,7 @@
    "heure": "21:30",
    "distance": 800,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MISTER CHISPA",
@@ -5103,7 +5109,13 @@
     "6": "TOP DRAWER",
     "7": "UNHAPPY BOY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    4,
+    5,
+    1
+   ],
    "ordre": [
     1,
     2,
@@ -5171,7 +5183,7 @@
    "heure": "22:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "LA DURZINA",
