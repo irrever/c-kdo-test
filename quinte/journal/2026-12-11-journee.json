@@ -10,7 +10,7 @@
    "heure": "16:03",
    "distance": 3400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MOONEY VISION",
@@ -2316,7 +2316,7 @@
    "heure": "15:45",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KASIMIR JELOCA",
@@ -2336,7 +2336,13 @@
     "15": "KANEM",
     "16": "KENDO CASTELETS"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    14,
+    16,
+    9
+   ],
    "ordre": [
     16,
     13,
@@ -3274,7 +3280,7 @@
    "heure": "15:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ALMUTANABBI",
@@ -3294,7 +3300,13 @@
     "15": "MUSTAKBAL",
     "16": "ALNAYAZEK"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    14,
+    11,
+    7,
+    2
+   ],
    "ordre": [
     11,
     7,
@@ -3369,7 +3381,7 @@
    "heure": "16:15",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "QUEQUEN",
