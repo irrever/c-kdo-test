@@ -4600,7 +4600,7 @@
    "heure": "22:50",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "SANTAL",
@@ -4611,7 +4611,13 @@
     "6": "STRATEGIC RESERVE",
     "7": "JUST COMPLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    2,
+    5,
+    3
+   ],
    "ordre": [
     3,
     5,
@@ -5382,7 +5388,7 @@
    "heure": "23:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MISILERO",
@@ -5397,7 +5403,13 @@
     "10": "CARTERO ROULIN",
     "11": "SINCERADO ENCUENTRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    6,
+    9,
+    5,
+    3
+   ],
    "ordre": [
     8,
     11,
