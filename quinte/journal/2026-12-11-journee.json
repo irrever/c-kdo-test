@@ -10,7 +10,7 @@
    "heure": "16:03",
    "distance": 3400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MOONEY VISION",
@@ -29,7 +29,13 @@
     "15": "COCOON QUATRE",
     "16": "LEMPIRA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    9,
+    11,
+    14
+   ],
    "ordre": [
     7,
     5,
@@ -104,7 +110,7 @@
    "heure": "16:38",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "SVEREVA",
@@ -2417,7 +2423,7 @@
    "heure": "16:20",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LUDO DU VEILLEROT",
@@ -2437,7 +2443,13 @@
     "15": "LORD THOMAS",
     "16": "L'EXPERT"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    14,
+    7,
+    11,
+    8
+   ],
    "ordre": [
     6,
     5,
@@ -3381,7 +3393,7 @@
    "heure": "16:15",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "QUEQUEN",
@@ -3397,7 +3409,13 @@
     "11": "DOLAH",
     "12": "MIST AT DAWN"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    6,
+    7,
+    12
+   ],
    "ordre": [
     4,
     9,
