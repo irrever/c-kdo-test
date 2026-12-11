@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-12",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-12/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-11T22:02:46+00:00",
+  "presse": {
+    "parier": [
+      15,
+      11,
+      14,
+      16,
+      13,
+      4,
+      5,
+      8
+    ],
+    "cinq": null,
+    "bases": [
+      15,
+      11,
+      14
+    ],
+    "outsiders": [
+      7,
+      9,
+      6,
+      10,
+      2,
+      3,
+      1
+    ],
+    "belles": [
+      16,
+      13,
+      4,
+      5,
+      8
+    ],
+    "delaisses": [
+      12
+    ]
+  },
+  "notre": [
+    {
+      "numero": 10,
+      "nom": "RECYCLE CASH",
+      "score": 0.8232,
+      "rang": 1,
+      "p_victoire": 0.1132,
+      "p_top5": 0.5149
+    },
+    {
+      "numero": 7,
+      "nom": "GAP KRONOS",
+      "score": 0.8059,
+      "rang": 2,
+      "p_victoire": 0.104,
+      "p_top5": 0.4879
+    },
+    {
+      "numero": 4,
+      "nom": "MANHATTAN EMGE",
+      "score": 0.7893,
+      "rang": 3,
+      "p_victoire": 0.0991,
+      "p_top5": 0.4651
+    },
+    {
+      "numero": 8,
+      "nom": "GIOTTO EK",
+      "score": 0.786,
+      "rang": 4,
+      "p_victoire": 0.0977,
+      "p_top5": 0.4613
+    },
+    {
+      "numero": 11,
+      "nom": "MENTOR DE PLAY",
+      "score": 0.7753,
+      "rang": 5,
+      "p_victoire": 0.0922,
+      "p_top5": 0.4469
+    },
+    {
+      "numero": 15,
+      "nom": "GUGLIELMO JET",
+      "score": 0.7312,
+      "rang": 6,
+      "p_victoire": 0.0777,
+      "p_top5": 0.3895
+    },
+    {
+      "numero": 5,
+      "nom": "GOLDEN GIO",
+      "score": 0.6948,
+      "rang": 7,
+      "p_victoire": 0.0673,
+      "p_top5": 0.3436
+    },
+    {
+      "numero": 3,
+      "nom": "MAGICO DE LOU",
+      "score": 0.6406,
+      "rang": 8,
+      "p_victoire": 0.055,
+      "p_top5": 0.288
+    },
+    {
+      "numero": 9,
+      "nom": "PERFECT CHEST",
+      "score": 0.6394,
+      "rang": 9,
+      "p_victoire": 0.054,
+      "p_top5": 0.2878
+    },
+    {
+      "numero": 16,
+      "nom": "MACK DE BLARY",
+      "score": 0.6302,
+      "rang": 10,
+      "p_victoire": 0.0525,
+      "p_top5": 0.2784
+    },
+    {
+      "numero": 12,
+      "nom": "MAESTRO VRIE",
+      "score": 0.5984,
+      "rang": 11,
+      "p_victoire": 0.0464,
+      "p_top5": 0.2495
+    },
+    {
+      "numero": 14,
+      "nom": "MAITRE JACQUES",
+      "score": 0.5863,
+      "rang": 12,
+      "p_victoire": 0.0445,
+      "p_top5": 0.2389
+    },
+    {
+      "numero": 6,
+      "nom": "GOLDEN BOY (ITY)",
+      "score": 0.5639,
+      "rang": 13,
+      "p_victoire": 0.0391,
+      "p_top5": 0.2181
+    },
+    {
+      "numero": 13,
+      "nom": "WISE GUY",
+      "score": 0.5006,
+      "rang": 14,
+      "p_victoire": 0.0308,
+      "p_top5": 0.1753
+    },
+    {
+      "numero": 1,
+      "nom": "BARKLEY",
+      "score": 0.3045,
+      "rang": 15,
+      "p_victoire": 0.0139,
+      "p_top5": 0.0818
+    },
+    {
+      "numero": 2,
+      "nom": "GANGSTER VENDIL",
+      "score": 0.2711,
+      "rang": 16,
+      "p_victoire": 0.0126,
+      "p_top5": 0.0729
+    }
+  ]
+}

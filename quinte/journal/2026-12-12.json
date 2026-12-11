@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-12",
+ "retroactif": false,
+ "fige_le": "2026-12-11T22:02:55",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 10,
+   "nom": "RECYCLE CASH",
+   "score": 0.8232118027518703,
+   "p_victoire": 0.113185,
+   "p_top3": 0.32496,
+   "p_top5": 0.514925
+  },
+  {
+   "numero": 7,
+   "nom": "GAP KRONOS",
+   "score": 0.805902452100464,
+   "p_victoire": 0.10402,
+   "p_top3": 0.3034,
+   "p_top5": 0.48791
+  },
+  {
+   "numero": 4,
+   "nom": "MANHATTAN EMGE",
+   "score": 0.7893195733132283,
+   "p_victoire": 0.099065,
+   "p_top3": 0.287705,
+   "p_top5": 0.46514
+  },
+  {
+   "numero": 8,
+   "nom": "GIOTTO EK",
+   "score": 0.7860319451317508,
+   "p_victoire": 0.09768,
+   "p_top3": 0.28571,
+   "p_top5": 0.4613
+  },
+  {
+   "numero": 11,
+   "nom": "MENTOR DE PLAY",
+   "score": 0.7752514351677616,
+   "p_victoire": 0.09218,
+   "p_top3": 0.273225,
+   "p_top5": 0.44691
+  },
+  {
+   "numero": 15,
+   "nom": "GUGLIELMO JET",
+   "score": 0.7312372716028295,
+   "p_victoire": 0.07769,
+   "p_top3": 0.23401,
+   "p_top5": 0.38949
+  },
+  {
+   "numero": 5,
+   "nom": "GOLDEN GIO",
+   "score": 0.6948336851963464,
+   "p_victoire": 0.06731,
+   "p_top3": 0.204225,
+   "p_top5": 0.343565
+  },
+  {
+   "numero": 3,
+   "nom": "MAGICO DE LOU",
+   "score": 0.640553339474281,
+   "p_victoire": 0.05502,
+   "p_top3": 0.16894,
+   "p_top5": 0.287995
+  },
+  {
+   "numero": 9,
+   "nom": "PERFECT CHEST",
+   "score": 0.6393972148376615,
+   "p_victoire": 0.054025,
+   "p_top3": 0.166835,
+   "p_top5": 0.28776
+  },
+  {
+   "numero": 16,
+   "nom": "MACK DE BLARY",
+   "score": 0.6301616192832128,
+   "p_victoire": 0.052475,
+   "p_top3": 0.16157,
+   "p_top5": 0.278435
+  },
+  {
+   "numero": 12,
+   "nom": "MAESTRO VRIE",
+   "score": 0.5983658931431818,
+   "p_victoire": 0.04644,
+   "p_top3": 0.144735,
+   "p_top5": 0.249485
+  },
+  {
+   "numero": 14,
+   "nom": "MAITRE JACQUES",
+   "score": 0.5863222897352902,
+   "p_victoire": 0.044505,
+   "p_top3": 0.137775,
+   "p_top5": 0.23891
+  },
+  {
+   "numero": 6,
+   "nom": "GOLDEN BOY (ITY)",
+   "score": 0.5638866798798264,
+   "p_victoire": 0.03913,
+   "p_top3": 0.12348,
+   "p_top5": 0.21811
+  },
+  {
+   "numero": 13,
+   "nom": "WISE GUY",
+   "score": 0.50059052055084,
+   "p_victoire": 0.030835,
+   "p_top3": 0.0983,
+   "p_top5": 0.17532
+  },
+  {
+   "numero": 1,
+   "nom": "BARKLEY",
+   "score": 0.3044818792848051,
+   "p_victoire": 0.01389,
+   "p_top3": 0.045005,
+   "p_top5": 0.081835
+  },
+  {
+   "numero": 2,
+   "nom": "GANGSTER VENDIL",
+   "score": 0.2711158890627322,
+   "p_victoire": 0.01255,
+   "p_top3": 0.040125,
+   "p_top5": 0.07291
+  }
+ ],
+ "ordre_predit": [
+  10,
+  7,
+  4,
+  8,
+  11
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     10,
+     7,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.009885,
+    "par_combinaison": 0.009885
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.03749,
+    "par_combinaison": 0.0093725
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.08731,
+    "par_combinaison": 0.008731
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.152275,
+    "par_combinaison": 0.00761375
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00584,
+    "par_combinaison": 0.00584
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.02543,
+    "par_combinaison": 0.005086
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.06254,
+    "par_combinaison": 0.004169333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15,
+     5
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.117135,
+    "par_combinaison": 0.0033467142857142858
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.0044,
+    "par_combinaison": 0.0044
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.019665,
+    "par_combinaison": 0.0032774999999999996
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15,
+     5
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.051035,
+    "par_combinaison": 0.002430238095238095
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15,
+     5,
+     3
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.09699,
+    "par_combinaison": 0.001731964285714286
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     10,
+     7,
+     4,
+     8,
+     11,
+     15,
+     5,
+     3,
+     9
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.168255,
+    "par_combinaison": 0.0013353571428571427
+   }
+  ]
+ }
+}
