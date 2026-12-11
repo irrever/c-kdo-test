@@ -4260,7 +4260,7 @@
    "heure": "20:52",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "GEAUX AMY",
@@ -4270,7 +4270,12 @@
     "5": "HIDDEN RECIPE",
     "6": "GULLFAXI"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    4,
+    3
+   ],
    "ordre": [
     1,
     5,
@@ -4893,7 +4898,7 @@
    "heure": "20:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "INDY NET",
@@ -4905,7 +4910,13 @@
     "7": "THE NEW STAR",
     "8": "AUSTEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    5,
+    7,
+    1
+   ],
    "ordre": [
     6,
     3,
@@ -4980,7 +4991,7 @@
    "heure": "21:00",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "KALADY",
