@@ -613,7 +613,7 @@
    "heure": "19:33",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "WALMORYA",
@@ -628,7 +628,13 @@
     "10": "CORYPHEENE",
     "11": "NUITS PARISIENNES"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    8,
+    6,
+    2
+   ],
    "ordre": [
     6,
     5,
@@ -703,7 +709,7 @@
    "heure": "20:15",
    "distance": 3400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "DON'T SHUT ME DOWN",
@@ -3057,7 +3063,7 @@
    "heure": "19:50",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NACH DU CHAL",
@@ -3077,7 +3083,13 @@
     "15": "NATCHELLO GLYCINES",
     "16": "NAUTIC FIX"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    14,
+    10,
+    7,
+    11
+   ],
    "ordre": [
     9,
     1,
@@ -4046,7 +4058,7 @@
    "heure": "19:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "DYONISOS",
@@ -4068,7 +4080,13 @@
     "17": "HOT PROPERTY",
     "18": "SAARIM"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    14,
+    15,
+    9,
+    6
+   ],
    "ordre": [
     15,
     4,
