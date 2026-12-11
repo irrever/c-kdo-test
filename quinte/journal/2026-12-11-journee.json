@@ -1318,7 +1318,7 @@
    "heure": "14:53",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LADY DI LA COLMINE",
@@ -1335,7 +1335,13 @@
     "12": "CHASUBLE",
     "13": "NOVA SCOTIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    13,
+    5,
+    10,
+    4
+   ],
    "ordre": [
     3,
     8,
@@ -2101,7 +2107,7 @@
    "heure": "14:35",
    "distance": 2350,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LOULOU EFBE",
@@ -2121,7 +2127,13 @@
     "15": "LORD SAINT MARTIN",
     "16": "LEXUS DE GUIBRAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    13,
+    16,
+    8
+   ],
    "ordre": [
     14,
     6,
@@ -2196,7 +2208,7 @@
    "heure": "15:10",
    "distance": 3125,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 17,
    "noms": {
     "1": "JASMINE DU MAXFRAN",
@@ -3146,7 +3158,7 @@
    "heure": "15:05",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 19,
    "noms": {
     "1": "DIOPTASE",
