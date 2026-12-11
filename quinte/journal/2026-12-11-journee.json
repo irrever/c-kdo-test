@@ -4506,7 +4506,7 @@
    "heure": "22:20",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ROCKSIE GIRL",
@@ -4519,7 +4519,13 @@
     "8": "MY MISS SHERRY",
     "9": "VELOCISTA"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    6,
+    8,
+    3
+   ],
    "ordre": [
     7,
     9,
@@ -4831,7 +4837,7 @@
    "heure": "00:22",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "SISTA SOL",
@@ -4842,7 +4848,13 @@
     "6": "STARSHIP SPECTACLE",
     "7": "LOYALIST"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    6,
+    5,
+    7
+   ],
    "ordre": [
     2,
     7,
@@ -5183,7 +5195,7 @@
    "heure": "22:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "LA DURZINA",
@@ -5196,7 +5208,13 @@
     "8": "ESCAPADA FRANK",
     "9": "TIARA CANELA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    9,
+    6,
+    3,
+    8
+   ],
    "ordre": [
     2,
     4,
@@ -5271,7 +5289,7 @@
    "heure": "22:30",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MIRIAM STRIPES",
@@ -5283,7 +5301,13 @@
     "7": "SABATINI",
     "8": "CARINA CAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    8,
+    3,
+    7
+   ],
    "ordre": [
     1,
     5,
