@@ -613,7 +613,7 @@
    "heure": "19:33",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "WALMORYA",
@@ -2958,7 +2958,7 @@
    "heure": "19:15",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MELISSE D'ELOGES",
@@ -2976,7 +2976,13 @@
     "13": "MYSTIC LYL",
     "14": "MAGNIFIK BOSDARROS"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    5,
+    3,
+    1,
+    12
+   ],
    "ordre": [
     8,
     2,
@@ -3936,7 +3942,7 @@
    "heure": "19:10",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 19,
    "noms": {
     "2": "HIGH SEASON",
@@ -3959,7 +3965,13 @@
     "19": "BE THE STANDARD",
     "20": "ORIGINAL OUTLAW"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    16,
+    2,
+    17,
+    5
+   ],
    "ordre": [
     6,
     13,
@@ -4034,7 +4046,7 @@
    "heure": "19:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 18,
    "noms": {
     "1": "DYONISOS",
