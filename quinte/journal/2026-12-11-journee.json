@@ -847,7 +847,7 @@
    "heure": "12:04",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ANOTHER WORLD",
@@ -859,7 +859,13 @@
     "7": "SUROIT",
     "8": "LADY IN THE LAKE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    4,
+    6,
+    5
+   ],
    "ordre": [
     6,
     4,
@@ -934,7 +940,7 @@
    "heure": "12:36",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "ETXEAN EGINA",
@@ -1671,7 +1677,7 @@
    "heure": "12:20",
    "distance": 2350,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NEW COUET",
@@ -1691,7 +1697,13 @@
     "15": "NOUBA ROCQ PIERJI",
     "16": "NO ONE DE SOUVELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    8,
+    9,
+    10
+   ],
    "ordre": [
     8,
     7,
