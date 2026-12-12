@@ -3884,7 +3884,7 @@
    "heure": "20:20",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MEMORY STAR ELGE",
@@ -3902,7 +3902,13 @@
     "13": "LOVER MAUZUN",
     "14": "LARA CROFT"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    9,
+    11,
+    13,
+    10
+   ],
    "ordre": [
     13,
     1,
@@ -3977,7 +3983,7 @@
    "heure": "20:45",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "MANZANA ERA",
@@ -5111,7 +5117,7 @@
    "heure": "20:51",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "HOLY WARRIOR",
@@ -5121,7 +5127,13 @@
     "5": "UNCLE HARLEY",
     "6": "IRISH BRIGADE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    3,
+    4,
+    5
+   ],
    "ordre": [
     1,
     3,
@@ -5811,7 +5823,7 @@
    "heure": "20:55",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "COLIFATO NOVO",
