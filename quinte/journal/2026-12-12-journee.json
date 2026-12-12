@@ -5378,7 +5378,7 @@
    "heure": "22:20",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "HAUTE DIVA",
@@ -5390,7 +5390,13 @@
     "7": "BAYOU BRIGID",
     "8": "SOVEREIGN GOLD"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    1,
+    2,
+    4
+   ],
    "ordre": [
     3,
     7,
@@ -6034,7 +6040,7 @@
    "heure": "22:05",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 24,
    "noms": {
     "1": "IGUAL NO SOY",
@@ -6062,7 +6068,13 @@
     "23": "NOCHE ALTA",
     "24": "DEEP FEELING"
    },
-   "arrivee": [],
+   "arrivee": [
+    18,
+    3,
+    12,
+    15,
+    2
+   ],
    "ordre": [
     2,
     12,
