@@ -1124,7 +1124,7 @@
    "heure": "12:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SILVER GIRL BOKO",
@@ -1138,7 +1138,13 @@
     "9": "SHAMELESS",
     "10": "SENNA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    4,
+    1,
+    3
+   ],
    "ordre": [
     7,
     4,
@@ -1900,7 +1906,7 @@
    "heure": "12:31",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "NOSY BE D'HERFRAIE",
