@@ -106,7 +106,7 @@
    "heure": "13:58",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NOLLY WOOD",
@@ -125,7 +125,13 @@
     "14": "NICE HAUFOR",
     "15": "NAIADE VRIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    13,
+    3,
+    14
+   ],
    "ordre": [
     14,
     5,
@@ -1407,7 +1413,7 @@
    "heure": "13:47",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "PEBBLES NEWPORT",
@@ -1417,7 +1423,13 @@
     "5": "FEUDALE DEGLI DEI",
     "6": "FRAGOLINO ROSSO"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    1,
+    4,
+    3
+   ],
    "ordre": [
     2,
     6,
@@ -2124,7 +2136,7 @@
    "heure": "13:40",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LITTLE CANY",
@@ -2144,7 +2156,13 @@
     "15": "LUCKY RED",
     "16": "LETS GO DE MONCHEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    1,
+    15,
+    14
+   ],
    "ordre": [
     15,
     13,
@@ -2219,7 +2237,7 @@
    "heure": "14:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "MIMI DE L'ENCLOS",
@@ -3973,7 +3991,7 @@
    "heure": "13:40",
    "distance": 5000,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "QUEBECOIS",
@@ -3984,7 +4002,13 @@
     "6": "ETNA BIANCO",
     "7": "CALL ME LEGEND"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    7,
+    1,
+    6
+   ],
    "ordre": [
     7,
     2,
@@ -4052,7 +4076,7 @@
    "heure": "14:15",
    "distance": 4050,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "ONEFOURNINE",
