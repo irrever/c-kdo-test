@@ -602,7 +602,7 @@
    "heure": "17:00",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "KAISER LUDOIS",
@@ -623,7 +623,13 @@
     "16": "KER POULGWEN",
     "17": "KRAK DE BUSSIERES"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    7,
+    1,
+    17,
+    8
+   ],
    "ordre": [
     15,
     17,
@@ -2670,7 +2676,7 @@
    "heure": "16:42",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ABLOOM",
@@ -2690,7 +2696,13 @@
     "15": "SONATINE",
     "16": "LADY LIVA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    12,
+    13,
+    6
+   ],
    "ordre": [
     13,
     7,
@@ -3232,7 +3244,7 @@
    "heure": "17:15",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "ODILLIA DU CAMPUS",
@@ -4491,7 +4503,7 @@
    "heure": "16:35",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "TAKE NO CHANCES",
@@ -4506,7 +4518,13 @@
     "10": "HORNICA",
     "11": "SPRINGS A GIRL"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    3,
+    8,
+    2,
+    5
+   ],
    "ordre": [
     10,
     7,
