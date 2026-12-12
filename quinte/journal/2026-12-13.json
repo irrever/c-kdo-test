@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-13",
+ "retroactif": false,
+ "fige_le": "2026-12-12T22:03:00",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 18,
+   "nom": "IDAO DE TILLARD",
+   "score": 0.8489922632682112,
+   "p_victoire": 0.11814,
+   "p_top3": 0.333125,
+   "p_top5": 0.518195
+  },
+  {
+   "numero": 14,
+   "nom": "JUSHUA TREE",
+   "score": 0.8333952226667416,
+   "p_victoire": 0.10961,
+   "p_top3": 0.313165,
+   "p_top5": 0.493565
+  },
+  {
+   "numero": 5,
+   "nom": "KANTO AVIS",
+   "score": 0.7655867188936305,
+   "p_victoire": 0.085035,
+   "p_top3": 0.247465,
+   "p_top5": 0.402735
+  },
+  {
+   "numero": 1,
+   "nom": "READY STAR",
+   "score": 0.7352236227986855,
+   "p_victoire": 0.074935,
+   "p_top3": 0.22347,
+   "p_top5": 0.367715
+  },
+  {
+   "numero": 10,
+   "nom": "LOMBOK JIEL",
+   "score": 0.6962638500204146,
+   "p_victoire": 0.06387,
+   "p_top3": 0.19178,
+   "p_top5": 0.320385
+  },
+  {
+   "numero": 12,
+   "nom": "IGUSKI SAUTONNE",
+   "score": 0.6766758384747752,
+   "p_victoire": 0.058455,
+   "p_top3": 0.17939,
+   "p_top5": 0.30249
+  },
+  {
+   "numero": 15,
+   "nom": "KOCTEL DU DAIN",
+   "score": 0.6531822090813666,
+   "p_victoire": 0.0538,
+   "p_top3": 0.16381,
+   "p_top5": 0.278165
+  },
+  {
+   "numero": 13,
+   "nom": "JOSH POWER",
+   "score": 0.6234651194865646,
+   "p_victoire": 0.04779,
+   "p_top3": 0.146435,
+   "p_top5": 0.248355
+  },
+  {
+   "numero": 9,
+   "nom": "IDEAL LIGNERIES",
+   "score": 0.6219243571016152,
+   "p_victoire": 0.04745,
+   "p_top3": 0.14599,
+   "p_top5": 0.24781
+  },
+  {
+   "numero": 7,
+   "nom": "HARLEY GEMA",
+   "score": 0.6206222028577123,
+   "p_victoire": 0.0477,
+   "p_top3": 0.14586,
+   "p_top5": 0.24764
+  },
+  {
+   "numero": 17,
+   "nom": "HOOKER BERRY",
+   "score": 0.6137959487914986,
+   "p_victoire": 0.04589,
+   "p_top3": 0.14142,
+   "p_top5": 0.242465
+  },
+  {
+   "numero": 2,
+   "nom": "JET EXPRESS",
+   "score": 0.612024400157405,
+   "p_victoire": 0.046075,
+   "p_top3": 0.14152,
+   "p_top5": 0.24171
+  },
+  {
+   "numero": 6,
+   "nom": "HARMONY DU RABUTIN",
+   "score": 0.5656921882578915,
+   "p_victoire": 0.038315,
+   "p_top3": 0.118395,
+   "p_top5": 0.204025
+  },
+  {
+   "numero": 16,
+   "nom": "HOKKAIDO JIEL",
+   "score": 0.5520076977899958,
+   "p_victoire": 0.03652,
+   "p_top3": 0.113155,
+   "p_top5": 0.19515
+  },
+  {
+   "numero": 11,
+   "nom": "KRACK TIME ATOUT",
+   "score": 0.5507705767631209,
+   "p_victoire": 0.03608,
+   "p_top3": 0.11131,
+   "p_top5": 0.192585
+  },
+  {
+   "numero": 3,
+   "nom": "JEANNETTE PRIORY",
+   "score": 0.5395358347379081,
+   "p_victoire": 0.033425,
+   "p_top3": 0.105355,
+   "p_top5": 0.18404
+  },
+  {
+   "numero": 8,
+   "nom": "KEEP GOING",
+   "score": 0.5372145168042992,
+   "p_victoire": 0.0335,
+   "p_top3": 0.10507,
+   "p_top5": 0.183565
+  },
+  {
+   "numero": 4,
+   "nom": "KING OPERA",
+   "score": 0.4440409493329826,
+   "p_victoire": 0.02341,
+   "p_top3": 0.073285,
+   "p_top5": 0.129405
+  }
+ ],
+ "ordre_predit": [
+  18,
+  14,
+  5,
+  1,
+  10
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     18,
+     14,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00918,
+    "par_combinaison": 0.00918
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.029205,
+    "par_combinaison": 0.00730125
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.057905,
+    "par_combinaison": 0.0057905
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.09552,
+    "par_combinaison": 0.004776
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004065,
+    "par_combinaison": 0.004065
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.01393,
+    "par_combinaison": 0.002786
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.031715,
+    "par_combinaison": 0.0021143333333333335
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12,
+     15
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.05751,
+    "par_combinaison": 0.0016431428571428571
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00192,
+    "par_combinaison": 0.00192
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.007905,
+    "par_combinaison": 0.0013175
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12,
+     15
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.01948,
+    "par_combinaison": 0.0009276190476190477
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12,
+     15,
+     13
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.038245,
+    "par_combinaison": 0.0006829464285714286
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     18,
+     14,
+     5,
+     1,
+     10,
+     12,
+     15,
+     13,
+     9
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.067375,
+    "par_combinaison": 0.0005347222222222222
+   }
+  ]
+ }
+}

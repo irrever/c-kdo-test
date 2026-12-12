@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-13",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-13/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-12T22:02:53+00:00",
+  "presse": {
+    "parier": [
+      10,
+      18,
+      9,
+      15,
+      14,
+      12,
+      8,
+      13
+    ],
+    "cinq": null,
+    "bases": [
+      10,
+      18,
+      9
+    ],
+    "outsiders": [
+      17,
+      5,
+      1,
+      6,
+      16,
+      7,
+      3,
+      11,
+      4,
+      2
+    ],
+    "belles": [
+      15,
+      14,
+      12,
+      8,
+      13
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 18,
+      "nom": "IDAO DE TILLARD",
+      "score": 0.849,
+      "rang": 1,
+      "p_victoire": 0.1181,
+      "p_top5": 0.5182
+    },
+    {
+      "numero": 14,
+      "nom": "JUSHUA TREE",
+      "score": 0.8334,
+      "rang": 2,
+      "p_victoire": 0.1096,
+      "p_top5": 0.4936
+    },
+    {
+      "numero": 5,
+      "nom": "KANTO AVIS",
+      "score": 0.7656,
+      "rang": 3,
+      "p_victoire": 0.085,
+      "p_top5": 0.4027
+    },
+    {
+      "numero": 1,
+      "nom": "READY STAR",
+      "score": 0.7352,
+      "rang": 4,
+      "p_victoire": 0.0749,
+      "p_top5": 0.3677
+    },
+    {
+      "numero": 10,
+      "nom": "LOMBOK JIEL",
+      "score": 0.6963,
+      "rang": 5,
+      "p_victoire": 0.0639,
+      "p_top5": 0.3204
+    },
+    {
+      "numero": 12,
+      "nom": "IGUSKI SAUTONNE",
+      "score": 0.6767,
+      "rang": 6,
+      "p_victoire": 0.0585,
+      "p_top5": 0.3025
+    },
+    {
+      "numero": 15,
+      "nom": "KOCTEL DU DAIN",
+      "score": 0.6532,
+      "rang": 7,
+      "p_victoire": 0.0538,
+      "p_top5": 0.2782
+    },
+    {
+      "numero": 13,
+      "nom": "JOSH POWER",
+      "score": 0.6235,
+      "rang": 8,
+      "p_victoire": 0.0478,
+      "p_top5": 0.2484
+    },
+    {
+      "numero": 9,
+      "nom": "IDEAL LIGNERIES",
+      "score": 0.6219,
+      "rang": 9,
+      "p_victoire": 0.0474,
+      "p_top5": 0.2478
+    },
+    {
+      "numero": 7,
+      "nom": "HARLEY GEMA",
+      "score": 0.6206,
+      "rang": 10,
+      "p_victoire": 0.0477,
+      "p_top5": 0.2476
+    },
+    {
+      "numero": 17,
+      "nom": "HOOKER BERRY",
+      "score": 0.6138,
+      "rang": 11,
+      "p_victoire": 0.0459,
+      "p_top5": 0.2425
+    },
+    {
+      "numero": 2,
+      "nom": "JET EXPRESS",
+      "score": 0.612,
+      "rang": 12,
+      "p_victoire": 0.0461,
+      "p_top5": 0.2417
+    },
+    {
+      "numero": 6,
+      "nom": "HARMONY DU RABUTIN",
+      "score": 0.5657,
+      "rang": 13,
+      "p_victoire": 0.0383,
+      "p_top5": 0.204
+    },
+    {
+      "numero": 16,
+      "nom": "HOKKAIDO JIEL",
+      "score": 0.552,
+      "rang": 14,
+      "p_victoire": 0.0365,
+      "p_top5": 0.1951
+    },
+    {
+      "numero": 11,
+      "nom": "KRACK TIME ATOUT",
+      "score": 0.5508,
+      "rang": 15,
+      "p_victoire": 0.0361,
+      "p_top5": 0.1926
+    },
+    {
+      "numero": 3,
+      "nom": "JEANNETTE PRIORY",
+      "score": 0.5395,
+      "rang": 16,
+      "p_victoire": 0.0334,
+      "p_top5": 0.184
+    },
+    {
+      "numero": 8,
+      "nom": "KEEP GOING",
+      "score": 0.5372,
+      "rang": 17,
+      "p_victoire": 0.0335,
+      "p_top5": 0.1836
+    },
+    {
+      "numero": 4,
+      "nom": "KING OPERA",
+      "score": 0.444,
+      "rang": 18,
+      "p_victoire": 0.0234,
+      "p_top5": 0.1294
+    }
+  ]
+}
