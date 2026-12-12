@@ -937,7 +937,7 @@
    "heure": "11:11",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SEM BOKO",
@@ -949,7 +949,13 @@
     "7": "SVEN DI QUATTRO",
     "8": "DEEJAY GARDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    6,
+    5,
+    1
+   ],
    "ordre": [
     4,
     8,
@@ -1024,7 +1030,7 @@
    "heure": "11:43",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "KUMBI DE PHYT'S",
@@ -1693,7 +1699,7 @@
    "heure": "11:27",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MOLENE DE L'ITON",
@@ -1710,7 +1716,13 @@
     "12": "MERITE JULRY",
     "13": "MON BEAU MEC"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    7,
+    1,
+    3,
+    5
+   ],
    "ordre": [
     4,
     7,
