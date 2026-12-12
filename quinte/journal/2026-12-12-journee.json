@@ -704,7 +704,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "GIAVA WISE L",
@@ -723,7 +723,13 @@
     "14": "MILLE ETOILES",
     "15": "MAGIC NIGHT"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    10,
+    5,
+    12,
+    13
+   ],
    "ordre": [
     7,
     9,
@@ -798,7 +804,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "NINA DES VALLEES",
@@ -2878,7 +2884,7 @@
    "heure": "17:52",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NAKED MEMORIES",
@@ -2898,7 +2904,13 @@
     "15": "SNOW GHOST",
     "16": "KODIACOLOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    14,
+    13,
+    12,
+    16
+   ],
    "ordre": [
     2,
     3,
@@ -3347,7 +3359,7 @@
    "heure": "17:45",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KISS PAULCA",
@@ -3367,7 +3379,13 @@
     "15": "IDOCTRO DE HOUELLE",
     "16": "IL PRESIDENTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    2,
+    4,
+    13
+   ],
    "ordre": [
     13,
     9,
@@ -3442,7 +3460,7 @@
    "heure": "18:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "NEPTUNE DES ARRIS",
