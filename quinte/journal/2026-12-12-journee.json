@@ -704,7 +704,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "GIAVA WISE L",
@@ -2777,7 +2777,7 @@
    "heure": "17:17",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "XTREME",
@@ -2797,7 +2797,13 @@
     "15": "NOUS AIMONS",
     "16": "NUIT CELESTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    6,
+    7,
+    3,
+    4
+   ],
    "ordre": [
     6,
     4,
@@ -3244,7 +3250,7 @@
    "heure": "17:15",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ODILLIA DU CAMPUS",
@@ -3260,7 +3266,13 @@
     "11": "OPTIMUS",
     "12": "OLYMPIA AMERICA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    2,
+    3,
+    8
+   ],
    "ordre": [
     2,
     3,
@@ -3335,7 +3347,7 @@
    "heure": "17:45",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "KISS PAULCA",
