@@ -804,7 +804,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NINA DES VALLEES",
@@ -817,7 +817,13 @@
     "8": "NETIQUETTE",
     "9": "NONALISA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    9,
+    4,
+    3
+   ],
    "ordre": [
     6,
     5,
@@ -2985,7 +2991,7 @@
    "heure": "18:27",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LE TEXAN",
@@ -3003,7 +3009,13 @@
     "14": "BLUE STAR",
     "15": "DICIAMO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    2,
+    13,
+    15
+   ],
    "ordre": [
     1,
     3,
@@ -3460,7 +3472,7 @@
    "heure": "18:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NEPTUNE DES ARRIS",
@@ -3480,7 +3492,13 @@
     "15": "NINA ERA",
     "16": "NAPOLEON DE GOUYE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    10,
+    8,
+    14
+   ],
    "ordre": [
     7,
     2,
@@ -4629,7 +4647,7 @@
    "heure": "18:23",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "VALUE INTHE CLOUDS",
@@ -4643,7 +4661,13 @@
     "9": "BERNARDO'S LEGACY",
     "10": "KY'S LAW"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    4,
+    7,
+    10
+   ],
    "ordre": [
     6,
     2,
