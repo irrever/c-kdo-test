@@ -5556,7 +5556,7 @@
    "heure": "23:20",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GEE TEE",
@@ -5568,7 +5568,13 @@
     "7": "GILDED MEMORY",
     "8": "STARSHIP PATRIOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    1,
+    5,
+    7
+   ],
    "ordre": [
     8,
     4,
@@ -6240,7 +6246,7 @@
    "heure": "23:30",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 21,
    "noms": {
     "1": "CAHUEL WIN",
