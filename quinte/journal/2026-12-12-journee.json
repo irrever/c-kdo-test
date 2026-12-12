@@ -3186,7 +3186,7 @@
    "heure": "19:34",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "ASLAN SENORA",
@@ -3205,7 +3205,13 @@
     "14": "BEAUTIFUL ASPEN",
     "15": "DALYAMIX"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    6,
+    2,
+    13
+   ],
    "ordre": [
     5,
     13,
@@ -3779,7 +3785,7 @@
    "heure": "19:50",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "KAZAR",
@@ -4921,7 +4927,7 @@
    "heure": "19:51",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "ROGER THAT DANA",
@@ -4933,7 +4939,13 @@
     "7": "SWASHBUCKLE",
     "8": "KHOPESH"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    5,
+    8,
+    1
+   ],
    "ordre": [
     2,
     1,
@@ -5577,7 +5589,7 @@
    "heure": "19:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "A BAILAR",
@@ -5598,7 +5610,13 @@
     "16": "HOLD ME TIGHT",
     "17": "LEJANIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    14,
+    4,
+    13,
+    1
+   ],
    "ordre": [
     4,
     5,
