@@ -3983,7 +3983,7 @@
    "heure": "20:45",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MANZANA ERA",
@@ -4003,7 +4003,13 @@
     "15": "MEYOU DU CAMPUS",
     "16": "MOJITO DE BANVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    6,
+    2,
+    7
+   ],
    "ordre": [
     4,
     2,
@@ -5194,7 +5200,7 @@
    "heure": "21:21",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NO PRESSURE",
@@ -5206,7 +5212,13 @@
     "7": "CONDUCTED",
     "8": "BOURBON DREAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    6,
+    3,
+    2
+   ],
    "ordre": [
     1,
     4,
@@ -5823,7 +5835,7 @@
    "heure": "20:55",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "COLIFATO NOVO",
@@ -5841,7 +5853,13 @@
     "13": "HOP ON",
     "14": "EFECTO DOMINO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    12,
+    7,
+    3
+   ],
    "ordre": [
     2,
     8,
@@ -5916,7 +5934,7 @@
    "heure": "21:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "CAPITAL BOSS",
