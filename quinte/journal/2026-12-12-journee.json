@@ -407,7 +407,7 @@
    "heure": "15:50",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "2": "LIFELONG JOURNEY",
@@ -423,7 +423,13 @@
     "12": "LITTLE BROWN",
     "13": "LORD DELO"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    5,
+    4,
+    3
+   ],
    "ordre": [
     10,
     4,
@@ -2558,7 +2564,7 @@
    "heure": "16:07",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "LADY GATSBY",
@@ -4388,7 +4394,7 @@
    "heure": "16:00",
    "distance": 4800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "LOCK STOCK",
