@@ -306,7 +306,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 16,
    "noms": {
     "1": "BARKLEY",
@@ -1581,7 +1581,7 @@
    "heure": "14:45",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "PLAYBOY SUPREME",
@@ -1591,7 +1591,12 @@
     "5": "POMONA FLEVO",
     "6": "MCENROE LASER"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    1,
+    4
+   ],
    "ordre": [
     6,
     2,
@@ -2348,7 +2353,7 @@
    "heure": "14:50",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "HALFAN SPEED",
@@ -2365,7 +2370,13 @@
     "12": "JOBALASKO BLEU",
     "13": "ICARE DES VALOIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    10,
+    2,
+    5
+   ],
    "ordre": [
     4,
     6,
@@ -4193,7 +4204,7 @@
    "heure": "14:50",
    "distance": 4050,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MEETMEBYTHESEA",
@@ -4208,7 +4219,13 @@
     "10": "U CANT BE SERIOUS",
     "11": "SONY BILL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    9,
+    1,
+    6,
+    5
+   ],
    "ordre": [
     1,
     2,
