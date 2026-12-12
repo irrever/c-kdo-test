@@ -1219,7 +1219,7 @@
    "heure": "12:47",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MONSIEUR ROUGE",
@@ -1235,7 +1235,13 @@
     "11": "LUMINEUSE WELL",
     "12": "JESTER TONIC"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    10,
+    4,
+    8
+   ],
    "ordre": [
     2,
     8,
@@ -1906,7 +1912,7 @@
    "heure": "12:31",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NOSY BE D'HERFRAIE",
@@ -1926,7 +1932,13 @@
     "15": "NELSON VOLTIGEUR",
     "16": "NICKEL DE VAUVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    14,
+    7,
+    10,
+    3
+   ],
    "ordre": [
     3,
     7,
@@ -2001,7 +2013,7 @@
    "heure": "13:03",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MOELAND",
@@ -3875,7 +3887,7 @@
    "heure": "13:05",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 5,
    "noms": {
     "1": "DON DANDY",
