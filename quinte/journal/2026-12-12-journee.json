@@ -3090,7 +3090,7 @@
    "heure": "19:02",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "CENTRAL PARK WEST",
@@ -3105,7 +3105,13 @@
     "10": "FEVE",
     "11": "CELENTA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    2,
+    6,
+    1
+   ],
    "ordre": [
     1,
     6,
@@ -3180,7 +3186,7 @@
    "heure": "19:34",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "ASLAN SENORA",
@@ -3674,7 +3680,7 @@
    "heure": "19:18",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "INES DE MAJEAN",
@@ -3692,7 +3698,13 @@
     "13": "HALTESS GRIFF",
     "14": "ICARE FILE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    7,
+    3,
+    4
+   ],
    "ordre": [
     7,
     12,
@@ -4824,7 +4836,7 @@
    "heure": "19:21",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "NOBLE PRIDE",
@@ -4835,7 +4847,13 @@
     "6": "CHARCOAL BLUE",
     "7": "DR DANIEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    1,
+    7,
+    4
+   ],
    "ordre": [
     4,
     1,
@@ -5559,7 +5577,7 @@
    "heure": "19:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 17,
    "noms": {
     "1": "A BAILAR",
