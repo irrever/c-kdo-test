@@ -3785,7 +3785,7 @@
    "heure": "19:50",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "KAZAR",
@@ -3803,7 +3803,13 @@
     "13": "KALAGA DU CADRAN",
     "14": "KATMAI"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    5,
+    8,
+    13,
+    1
+   ],
    "ordre": [
     13,
     5,
@@ -3878,7 +3884,7 @@
    "heure": "20:20",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MEMORY STAR ELGE",
@@ -5020,7 +5026,7 @@
    "heure": "20:22",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "IRISH ADIEU",
@@ -5031,7 +5037,13 @@
     "6": "SWEET DANI BOY",
     "7": "GENERAL BRADLEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    1,
+    3,
+    5
+   ],
    "ordre": [
     2,
     5,
@@ -5691,7 +5703,7 @@
    "heure": "20:20",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 23,
    "noms": {
     "1": "EL MADRUGADOR",
@@ -5718,7 +5730,13 @@
     "22": "PELAYO",
     "23": "MACHU PICHU"
    },
-   "arrivee": [],
+   "arrivee": [
+    21,
+    6,
+    2,
+    19,
+    14
+   ],
    "ordre": [
     22,
     11,
