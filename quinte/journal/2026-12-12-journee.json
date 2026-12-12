@@ -1030,7 +1030,7 @@
    "heure": "11:43",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "KUMBI DE PHYT'S",
@@ -1043,7 +1043,13 @@
     "8": "KASSIDY KID",
     "9": "IMAKER"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    9,
+    5,
+    7,
+    8
+   ],
    "ordre": [
     5,
     7,
@@ -1118,7 +1124,7 @@
    "heure": "12:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "SILVER GIRL BOKO",
@@ -1797,7 +1803,7 @@
    "heure": "11:59",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "OBAO DE LA VALLEE",
@@ -1813,7 +1819,13 @@
     "11": "OLYMPE HOUR",
     "12": "OPEN D'OAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    12,
+    10,
+    2,
+    3
+   ],
    "ordre": [
     8,
     5,
