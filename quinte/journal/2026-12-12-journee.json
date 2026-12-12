@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "JOSHUA PEJI",
@@ -25,7 +25,13 @@
     "10": "JOKER DE FROULAY",
     "11": "JANE AIMEE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    11,
+    9,
+    4,
+    8
+   ],
    "ordre": [
     10,
     8,
@@ -1316,7 +1322,7 @@
    "heure": "13:17",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "PATRICK J",
@@ -1327,7 +1333,13 @@
     "6": "KRISTAL",
     "7": "RADINKA VRIJTHOUT"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    1,
+    6,
+    7
+   ],
    "ordre": [
     3,
     4,
@@ -2013,7 +2025,7 @@
    "heure": "13:03",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MOELAND",
@@ -2031,7 +2043,13 @@
     "13": "MAMBO DU GOUTIER",
     "14": "MARQUIS D'ARM"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    11,
+    10,
+    6,
+    1
+   ],
    "ordre": [
     6,
     4,
@@ -2106,7 +2124,7 @@
    "heure": "13:40",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "LITTLE CANY",
@@ -3887,7 +3905,7 @@
    "heure": "13:05",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "DON DANDY",
@@ -3896,7 +3914,12 @@
     "4": "TELEVISION",
     "5": "TOKYO TOWER"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    2,
+    3
+   ],
    "ordre": [
     1,
     2,
@@ -3950,7 +3973,7 @@
    "heure": "13:40",
    "distance": 5000,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 7,
    "noms": {
     "1": "QUEBECOIS",
