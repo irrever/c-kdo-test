@@ -504,7 +504,7 @@
    "heure": "16:25",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MATEO DI QUATTRO",
@@ -521,7 +521,13 @@
     "12": "JACKPOT MEARAS",
     "13": "KAXIG IN"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    9,
+    10,
+    8,
+    13
+   ],
    "ordre": [
     9,
     12,
@@ -2564,7 +2570,7 @@
    "heure": "16:07",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LADY GATSBY",
@@ -2583,7 +2589,13 @@
     "14": "REVE DE VIE",
     "15": "LA MARCA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    5,
+    4,
+    13
+   ],
    "ordre": [
     5,
     8,
@@ -2658,7 +2670,7 @@
    "heure": "16:42",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 16,
    "noms": {
     "1": "ABLOOM",
@@ -4394,7 +4406,7 @@
    "heure": "16:00",
    "distance": 4800,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LOCK STOCK",
@@ -4405,7 +4417,13 @@
     "6": "LORD BYRON",
     "7": "THEYBOUNCEWELL"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    6,
+    4,
+    1
+   ],
    "ordre": [
     4,
     1,
@@ -4473,7 +4491,7 @@
    "heure": "16:35",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "TAKE NO CHANCES",
