@@ -5293,7 +5293,7 @@
    "heure": "21:50",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "QUEEN OF ROCK",
@@ -5304,7 +5304,13 @@
     "6": "LOLA'S ROMANCE",
     "7": "HUMOR ME BROTHER"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    6,
+    1,
+    7
+   ],
    "ordre": [
     6,
     1,
@@ -5934,7 +5940,7 @@
    "heure": "21:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "CAPITAL BOSS",
@@ -5947,7 +5953,13 @@
     "8": "ELBERTON",
     "9": "PERFECT PORT"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    7,
+    6,
+    8
+   ],
    "ordre": [
     6,
     8,
@@ -6022,7 +6034,7 @@
    "heure": "22:05",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 24,
    "noms": {
     "1": "IGUAL NO SOY",
