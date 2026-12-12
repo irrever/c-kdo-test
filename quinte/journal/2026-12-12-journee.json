@@ -306,7 +306,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "BARKLEY",
@@ -326,7 +326,13 @@
     "15": "GUGLIELMO JET",
     "16": "MACK DE BLARY"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    11,
+    15,
+    16,
+    8
+   ],
    "ordre": [
     10,
     7,
@@ -2451,7 +2457,7 @@
    "heure": "15:32",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "SAINT MONCHIK",
@@ -2471,7 +2477,13 @@
     "15": "VICTORIA SECRET",
     "16": "GREY WOLF"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    5,
+    12,
+    3
+   ],
    "ordre": [
     5,
     14,
@@ -4300,7 +4312,7 @@
    "heure": "15:25",
    "distance": 3200,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "CALICO",
@@ -4310,7 +4322,12 @@
     "5": "AUTHOCELTIC",
     "6": "JET OF DREAMS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    4,
+    1
+   ],
    "ordre": [
     5,
     6,
