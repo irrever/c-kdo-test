@@ -1232,7 +1232,7 @@
    "heure": "12:47",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ROYAL EMERTHER",
@@ -1248,7 +1248,13 @@
     "11": "RAAGI",
     "12": "INVINCIBLE ROYALE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    11,
+    6,
+    4
+   ],
    "ordre": [
     8,
     3,
@@ -1597,7 +1603,7 @@
    "heure": "12:31",
    "distance": 3900,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GEMMA DODVILLE",
@@ -1609,7 +1615,13 @@
     "8": "MAJOR DU LARGE",
     "9": "SCILLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    7,
+    4,
+    9
+   ],
    "ordre": [
     1,
     7,
@@ -1684,7 +1696,7 @@
    "heure": "13:03",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "MAVERICK'AMSYL",
@@ -2726,7 +2738,7 @@
    "heure": "12:35",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NAYATIKI",
@@ -2744,7 +2756,13 @@
     "13": "NO LIMIT HAUFOR",
     "14": "NOPORTO DE HOUELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    14,
+    6,
+    12,
+    8
+   ],
    "ordre": [
     13,
     1,
@@ -2819,7 +2837,7 @@
    "heure": "13:05",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NATTY PERRINE",
@@ -3560,7 +3578,7 @@
    "heure": "13:00",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ONE TURGOT",
@@ -3578,7 +3596,13 @@
     "13": "OCEANA GALAA",
     "14": "OCOCO NICE DE FRAD"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    1,
+    4,
+    10,
+    3
+   ],
    "ordre": [
     7,
     2,
@@ -4310,7 +4334,7 @@
    "heure": "12:40",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NIKITA PEJI",
@@ -4326,7 +4350,13 @@
     "11": "NEW STAR ROC",
     "12": "NINA DES LIARDS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    11,
+    4,
+    9,
+    8
+   ],
    "ordre": [
     3,
     7,
@@ -4401,7 +4431,7 @@
    "heure": "13:10",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "LIBERION D'ARJEANC",
@@ -5897,7 +5927,7 @@
    "heure": "13:00",
    "distance": 2900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "N'HESITE PAS",
@@ -5910,7 +5940,13 @@
     "8": "NARQUOS'K",
     "9": "NEKFEU D'AIRY"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    4,
+    1,
+    2,
+    8
+   ],
    "ordre": [
     2,
     5,
