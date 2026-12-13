@@ -297,7 +297,7 @@
    "heure": "15:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "READY STAR",
@@ -319,7 +319,13 @@
     "17": "HOOKER BERRY",
     "18": "IDAO DE TILLARD"
    },
-   "arrivee": [],
+   "arrivee": [
+    18,
+    10,
+    3,
+    7,
+    2
+   ],
    "ordre": [
     18,
     14,
@@ -2093,7 +2099,7 @@
    "heure": "15:32",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "MARBRE ROSE AA",
@@ -3277,7 +3283,7 @@
    "heure": "15:05",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "IKAKOU",
@@ -3294,7 +3300,13 @@
     "12": "JOEY DU NOYER",
     "13": "JUSTICIA SMART"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    13,
+    6,
+    9
+   ],
    "ordre": [
     12,
     9,
@@ -3369,7 +3381,7 @@
    "heure": "15:35",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MICHELANGELO ZEN",
@@ -4051,7 +4063,7 @@
    "heure": "15:00",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KYOKA BOCNEUF",
@@ -4068,7 +4080,13 @@
     "12": "JOIE DE VIVRE",
     "13": "JUSTIN DES MARAIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    11,
+    6,
+    2,
+    10
+   ],
    "ordre": [
     5,
     6,
@@ -4143,7 +4161,7 @@
    "heure": "15:30",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "LANA DE BRUYERE",
@@ -4915,7 +4933,7 @@
    "heure": "15:10",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MAROILLES DE KIDOR",
@@ -4933,7 +4951,13 @@
     "13": "MONTH DE BEAUM",
     "14": "MADE IN CLEMAXELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    13,
+    6,
+    9,
+    8
+   ],
    "ordre": [
     12,
     11,
@@ -5008,7 +5032,7 @@
    "heure": "15:40",
    "distance": 2625,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "JALIDA DE LA ROQUE",
@@ -5682,7 +5706,7 @@
    "heure": "15:20",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "JIVASO EFBE",
@@ -5704,7 +5728,13 @@
     "17": "JALONA",
     "18": "JANGO ELEVEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    11,
+    15,
+    14
+   ],
    "ordre": [
     15,
     14,
@@ -6437,7 +6467,7 @@
    "heure": "15:00",
    "distance": 4250,
    "discipline": "Cross",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LE DIVIN",
@@ -6453,7 +6483,13 @@
     "11": "MER DU LARGE",
     "12": "FORLIA DU FOUQUET"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    7,
+    11,
+    3
+   ],
    "ordre": [
     2,
     6,
@@ -6528,7 +6564,7 @@
    "heure": "15:30",
    "distance": 4900,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "NORTH WAY",
