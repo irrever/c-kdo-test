@@ -841,7 +841,7 @@
    "heure": "10:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "GALILEO JAG",
