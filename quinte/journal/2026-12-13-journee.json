@@ -841,7 +841,7 @@
    "heure": "10:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "GALILEO JAG",
@@ -859,7 +859,13 @@
     "13": "EMJAYTWENTYTHREE",
     "14": "NATION OF STARS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    7,
+    3,
+    10
+   ],
    "ordre": [
     7,
     3,
@@ -934,7 +940,7 @@
    "heure": "11:15",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "RUA",
