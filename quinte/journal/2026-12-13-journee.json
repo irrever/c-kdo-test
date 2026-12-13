@@ -940,7 +940,7 @@
    "heure": "11:15",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "RUA",
@@ -956,7 +956,13 @@
     "11": "MANDANT",
     "12": "PLUESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    4,
+    7,
+    6
+   ],
    "ordre": [
     10,
     7,
@@ -1031,7 +1037,7 @@
    "heure": "11:45",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "JARDINO",
@@ -1393,7 +1399,7 @@
    "heure": "11:30",
    "distance": 3400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "SPANISH BOY",
