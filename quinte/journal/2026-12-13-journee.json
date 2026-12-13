@@ -400,7 +400,7 @@
    "heure": "15:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KASSIOPEE",
@@ -420,7 +420,13 @@
     "15": "KOSY D'ERONVILLE",
     "16": "KUNAMATATA"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    1,
+    10,
+    5,
+    3
+   ],
    "ordre": [
     12,
     16,
@@ -2099,7 +2105,7 @@
    "heure": "15:32",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MARBRE ROSE AA",
@@ -2115,7 +2121,13 @@
     "11": "LUPIN D'OC AA",
     "12": "KHEOPS DE BUJ AA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    12,
+    10,
+    5
+   ],
    "ordre": [
     10,
     11,
@@ -2190,7 +2202,7 @@
    "heure": "16:07",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "ALMIRO",
@@ -3381,7 +3393,7 @@
    "heure": "15:35",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MICHELANGELO ZEN",
@@ -3399,7 +3411,13 @@
     "13": "MUST DE LOU",
     "14": "MADE IN ALDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    1,
+    14,
+    3
+   ],
    "ordre": [
     10,
     14,
@@ -3474,7 +3492,7 @@
    "heure": "16:05",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "ITOU COCO",
@@ -4161,7 +4179,7 @@
    "heure": "15:30",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LANA DE BRUYERE",
@@ -4181,7 +4199,13 @@
     "15": "LILA PIERJI",
     "16": "L'EGLANTINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    3,
+    13,
+    7
+   ],
    "ordre": [
     3,
     4,
@@ -4256,7 +4280,7 @@
    "heure": "16:00",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "KALANSKA",
@@ -5032,7 +5056,7 @@
    "heure": "15:40",
    "distance": 2625,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JALIDA DE LA ROQUE",
@@ -5046,7 +5070,13 @@
     "9": "IRAFARA",
     "10": "INTREPIDE NEMO"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    10,
+    4,
+    3,
+    7
+   ],
    "ordre": [
     7,
     4,
@@ -5121,7 +5151,7 @@
    "heure": "16:10",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "LUTIN DE BAFFAIS",
@@ -5809,7 +5839,7 @@
    "heure": "15:50",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LYFISANO",
@@ -5828,7 +5858,13 @@
     "14": "LUCKY FIX",
     "15": "LUCIFER MELOC"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    6,
+    8,
+    14
+   ],
    "ordre": [
     7,
     4,
@@ -6564,7 +6600,7 @@
    "heure": "15:30",
    "distance": 4900,
    "discipline": "Cross",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NORTH WAY",
@@ -6578,7 +6614,13 @@
     "9": "FLY TO THE SKA",
     "10": "ETOILE DU PILORI"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    2,
+    5,
+    3
+   ],
    "ordre": [
     2,
     5,
