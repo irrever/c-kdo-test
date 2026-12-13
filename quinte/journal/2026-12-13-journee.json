@@ -2698,7 +2698,7 @@
    "heure": "19:02",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "LIZA CHOPE",
@@ -2710,7 +2710,13 @@
     "7": "L'APPARITION",
     "8": "DISTINCTION"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    7,
+    5,
+    2
+   ],
    "ordre": [
     7,
     8,
