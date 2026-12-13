@@ -695,7 +695,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MALINE DU PLESSIS",
@@ -713,7 +713,13 @@
     "13": "MAYA DE MAHEY",
     "14": "MAGIQUE HAUFOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    11,
+    10,
+    2,
+    5
+   ],
    "ordre": [
     11,
     6,
@@ -788,7 +794,7 @@
    "heure": "18:10",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "NEMO DE BEYLEV",
@@ -2507,7 +2513,7 @@
    "heure": "17:52",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NUITS DE COUGNY",
@@ -2520,7 +2526,13 @@
     "10": "MARAKANA",
     "11": "LITTLE BOB STORY"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    10,
+    8,
+    9
+   ],
    "ordre": [
     11,
     3,
