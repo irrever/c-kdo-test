@@ -2791,7 +2791,7 @@
    "heure": "19:34",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "KILLWINING",
@@ -2801,7 +2801,13 @@
     "5": "VICTOR VITAE",
     "6": "MON PAULIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    4,
+    3,
+    5
+   ],
    "ordre": [
     4,
     2,
