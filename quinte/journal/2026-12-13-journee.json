@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MAJUSCULE",
@@ -24,7 +24,11 @@
     "10": "MIRATISSIME",
     "11": "MILLESIMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    1
+   ],
    "ordre": [
     7,
     11,
@@ -1329,7 +1333,7 @@
    "heure": "13:20",
    "distance": 1950,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MR PABLO",
@@ -1342,7 +1346,13 @@
     "8": "NACHTHIMMEL",
     "9": "CORAZON BLANCO"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    3,
+    6,
+    7
+   ],
    "ordre": [
     4,
     1,
@@ -1696,7 +1706,7 @@
    "heure": "13:03",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MAVERICK'AMSYL",
@@ -1708,7 +1718,13 @@
     "7": "LA GAZELLE",
     "8": "MA BELLE D'OR"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    3,
+    2,
+    7
+   ],
    "ordre": [
     6,
     3,
@@ -1783,7 +1799,7 @@
    "heure": "13:40",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "GALLIPOLI",
@@ -2837,7 +2853,7 @@
    "heure": "13:05",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NATTY PERRINE",
@@ -2854,7 +2870,13 @@
     "12": "NIKITA BOUM",
     "13": "NYMPHE PHIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    11,
+    7,
+    4
+   ],
    "ordre": [
     1,
     2,
@@ -2929,7 +2951,7 @@
    "heure": "13:35",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NIRVANA STAR",
@@ -3677,7 +3699,7 @@
    "heure": "13:30",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NOUMEA DEUGE",
@@ -3696,7 +3718,13 @@
     "15": "NACHOS JOSSELYN",
     "16": "NIKITA DES ECUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    11,
+    7,
+    1
+   ],
    "ordre": [
     15,
     5,
@@ -4431,7 +4459,7 @@
    "heure": "13:10",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LIBERION D'ARJEANC",
@@ -4449,7 +4477,13 @@
     "13": "L'IRLANDAIS",
     "14": "LINDT DU LAYON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    9,
+    10,
+    2,
+    14
+   ],
    "ordre": [
     10,
     4,
@@ -4524,7 +4558,7 @@
    "heure": "13:40",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "MISS DANGUEVILLE",
@@ -5174,7 +5208,7 @@
    "heure": "13:20",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NOURSINN D'OR NOIR",
@@ -5194,7 +5228,13 @@
     "15": "NABRUSCO DIESCHOOT",
     "16": "NECTAR DE FAEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    16,
+    6,
+    5,
+    1
+   ],
    "ordre": [
     1,
     12,
@@ -6021,7 +6061,7 @@
    "heure": "13:30",
    "distance": 2900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NEBULEUSE DE MEE",
@@ -6036,7 +6076,13 @@
     "10": "NASKIRA",
     "11": "NINI CHERIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    9,
+    1,
+    3
+   ],
    "ordre": [
     2,
     5,
