@@ -1037,7 +1037,7 @@
    "heure": "11:45",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "JARDINO",
@@ -1054,7 +1054,13 @@
     "12": "NUCATI",
     "13": "WITH ANNIE LUCK"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    2,
+    5,
+    4
+   ],
    "ordre": [
     12,
     5,
@@ -1129,7 +1135,7 @@
    "heure": "12:15",
    "distance": 1950,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "FLOW OF EARTH",
@@ -1399,7 +1405,7 @@
    "heure": "11:30",
    "distance": 3400,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SPANISH BOY",
@@ -1411,7 +1417,13 @@
     "7": "MAYZA",
     "8": "LA GENETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    8,
+    2,
+    4
+   ],
    "ordre": [
     8,
     5,
@@ -1486,7 +1498,7 @@
    "heure": "12:00",
    "distance": 3900,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "ZAOCHEN ENKI",
