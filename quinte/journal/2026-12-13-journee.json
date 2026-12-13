@@ -596,7 +596,7 @@
    "heure": "17:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NOVECENTO",
@@ -2304,7 +2304,7 @@
    "heure": "16:42",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "PEARL SPIRIT",
@@ -2322,7 +2322,13 @@
     "13": "SICILIA",
     "14": "BLEKOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    8,
+    13,
+    3
+   ],
    "ordre": [
     2,
     1,
@@ -3604,7 +3610,7 @@
    "heure": "16:35",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LADY DE GUEHAM",
@@ -3621,7 +3627,13 @@
     "12": "LORENZACCIO",
     "13": "LUCKY DU MINON"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    5,
+    11,
+    13
+   ],
    "ordre": [
     11,
     3,
@@ -4399,7 +4411,7 @@
    "heure": "16:30",
    "distance": 2900,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JUSSIEU PIYA",
@@ -4413,7 +4425,13 @@
     "9": "KISS ME BEJI",
     "10": "JAZZ DES MANIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    9,
+    2,
+    7,
+    4
+   ],
    "ordre": [
     2,
     5,
@@ -5276,7 +5294,7 @@
    "heure": "16:40",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JIDI DE LOU",
@@ -5295,7 +5313,13 @@
     "14": "IRON MAN",
     "15": "INCOGNITO"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    14,
+    6,
+    7,
+    12
+   ],
    "ordre": [
     15,
     14,
@@ -6070,7 +6094,7 @@
    "heure": "16:50",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KATHLEEN DU NORD",
@@ -6090,7 +6114,13 @@
     "15": "KAPORAL DE VIETTE",
     "16": "KANELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    14,
+    6,
+    11
+   ],
    "ordre": [
     11,
     9,
