@@ -794,7 +794,7 @@
    "heure": "18:10",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NEMO DE BEYLEV",
@@ -812,7 +812,13 @@
     "13": "NARCO AS",
     "14": "NEED YOU MESLOIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    12,
+    13,
+    11
+   ],
    "ordre": [
     12,
     5,
@@ -2607,7 +2613,7 @@
    "heure": "18:27",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LAETIBEY",
@@ -2618,7 +2624,13 @@
     "6": "OTONA BLUE",
     "7": "SOL INDIGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    4,
+    3,
+    1
+   ],
    "ordre": [
     3,
     2,
