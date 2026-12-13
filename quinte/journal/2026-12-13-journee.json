@@ -297,7 +297,7 @@
    "heure": "15:15",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 18,
    "noms": {
     "1": "READY STAR",
@@ -1998,7 +1998,7 @@
    "heure": "14:50",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MOISE JUNIOR",
@@ -2012,7 +2012,13 @@
     "9": "MARIE ROSALIE",
     "10": "NAVAJO'S GIRL"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    3,
+    5,
+    9
+   ],
    "ordre": [
     1,
     8,
@@ -3172,7 +3178,7 @@
    "heure": "14:35",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MIA SAINT BAR",
@@ -3190,7 +3196,13 @@
     "13": "MYRTILLE DU LUPIN",
     "14": "MAMAMIA EL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    13,
+    9,
+    12,
+    10
+   ],
    "ordre": [
     12,
     6,
@@ -3265,7 +3277,7 @@
    "heure": "15:05",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "IKAKOU",
@@ -3936,7 +3948,7 @@
    "heure": "14:30",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MAGIC MIKE",
@@ -3958,7 +3970,13 @@
     "17": "MILLESIME D'ARZAL",
     "18": "MARKUS DES AGETS"
    },
-   "arrivee": [],
+   "arrivee": [
+    18,
+    17,
+    7,
+    14,
+    13
+   ],
    "ordre": [
     16,
     15,
@@ -4033,7 +4051,7 @@
    "heure": "15:00",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "KYOKA BOCNEUF",
@@ -4798,7 +4816,7 @@
    "heure": "14:40",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MOWGLI DE CYM",
@@ -4816,7 +4834,13 @@
     "13": "MISTRAL D'ESTRELLA",
     "14": "MISTRAL DES LANDES"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    9,
+    7,
+    14,
+    10
+   ],
    "ordre": [
     1,
     13,
@@ -4891,7 +4915,7 @@
    "heure": "15:10",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "MAROILLES DE KIDOR",
@@ -5561,7 +5585,7 @@
    "heure": "14:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MALICIOSO",
@@ -5577,7 +5601,13 @@
     "11": "MALOU DE DIGEON",
     "12": "MACKER DU SCION"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    10,
+    5,
+    1,
+    11
+   ],
    "ordre": [
     10,
     5,
@@ -6322,7 +6352,7 @@
    "heure": "14:30",
    "distance": 2900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "NANA CASTEL",
@@ -6333,7 +6363,13 @@
     "6": "NEFERKARA",
     "7": "NIKA LOVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    1,
+    7,
+    6
+   ],
    "ordre": [
     2,
     1,
@@ -6401,7 +6437,7 @@
    "heure": "15:00",
    "distance": 4250,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "LE DIVIN",
