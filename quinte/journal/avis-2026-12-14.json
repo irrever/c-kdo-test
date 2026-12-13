@@ -1,0 +1,200 @@
+{
+  "box": [
+    6,
+    1,
+    4,
+    9,
+    10,
+    16
+  ],
+  "top5": [
+    6,
+    1,
+    4,
+    5,
+    3
+  ],
+  "a_jouer": [
+    9,
+    10
+  ],
+  "a_eviter": [
+    5,
+    3,
+    13
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 6,
+      "nom": "LIBECCIO WIND",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5603,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "FERRARI FEVER",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.5039,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "TEN HORNS",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4973,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "DUBALAA",
+      "rang": 4,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4841,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "OLYMPIC MESSAGE",
+      "rang": 5,
+      "pos": 4,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.4809,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "AZIMUTS",
+      "rang": 6,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.4083,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "TASHANKA",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3613,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "AVENTINO",
+      "rang": 8,
+      "pos": 1,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.3519,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "ROSAPENNA",
+      "rang": 9,
+      "pos": 3,
+      "excusee": false,
+      "forte": true,
+      "top5": 0.2483,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "ABIAT",
+      "rang": 10,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2349,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "KRASKHOV",
+      "rang": 11,
+      "pos": 5,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.2262,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "VICTORY FOLIE",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1825,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "WOOD MING",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1648,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "APOGEO",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1508,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "REVE DE VALLARSA",
+      "rang": 15,
+      "pos": 8,
+      "excusee": false,
+      "forte": false,
+      "top5": 0.1445,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-14",
+  "r": 1,
+  "c": 5,
+  "hippodrome": "CHANTILLY",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-13T22:03:06+00:00"
+}

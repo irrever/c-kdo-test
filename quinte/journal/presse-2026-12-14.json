@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-14",
+  "r": 1,
+  "c": 5,
+  "url": "https://www.equidia.fr/courses/2026-12-14/R1/C5",
+  "hippodrome": "CHANTILLY",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-13T22:03:01+00:00",
+  "presse": {
+    "parier": [
+      4,
+      1,
+      3,
+      5,
+      6,
+      16,
+      14,
+      13
+    ],
+    "cinq": null,
+    "bases": [
+      4,
+      1,
+      3,
+      5
+    ],
+    "outsiders": [
+      7,
+      11,
+      9,
+      8,
+      10,
+      12,
+      15
+    ],
+    "belles": [
+      6,
+      16,
+      14,
+      13
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 6,
+      "nom": "LIBECCIO WIND",
+      "score": 0.8204,
+      "rang": 1,
+      "p_victoire": 0.1254,
+      "p_top5": 0.5603
+    },
+    {
+      "numero": 1,
+      "nom": "FERRARI FEVER",
+      "score": 0.7832,
+      "rang": 2,
+      "p_victoire": 0.1071,
+      "p_top5": 0.5039
+    },
+    {
+      "numero": 4,
+      "nom": "TEN HORNS",
+      "score": 0.778,
+      "rang": 3,
+      "p_victoire": 0.1062,
+      "p_top5": 0.4973
+    },
+    {
+      "numero": 5,
+      "nom": "DUBALAA",
+      "score": 0.7681,
+      "rang": 4,
+      "p_victoire": 0.1022,
+      "p_top5": 0.4841
+    },
+    {
+      "numero": 3,
+      "nom": "OLYMPIC MESSAGE",
+      "score": 0.7657,
+      "rang": 5,
+      "p_victoire": 0.0997,
+      "p_top5": 0.4809
+    },
+    {
+      "numero": 9,
+      "nom": "AZIMUTS",
+      "score": 0.7129,
+      "rang": 6,
+      "p_victoire": 0.0813,
+      "p_top5": 0.4083
+    },
+    {
+      "numero": 10,
+      "nom": "TASHANKA",
+      "score": 0.675,
+      "rang": 7,
+      "p_victoire": 0.0705,
+      "p_top5": 0.3613
+    },
+    {
+      "numero": 16,
+      "nom": "AVENTINO",
+      "score": 0.6654,
+      "rang": 8,
+      "p_victoire": 0.0676,
+      "p_top5": 0.3519
+    },
+    {
+      "numero": 14,
+      "nom": "ROSAPENNA",
+      "score": 0.5638,
+      "rang": 9,
+      "p_victoire": 0.0453,
+      "p_top5": 0.2483
+    },
+    {
+      "numero": 12,
+      "nom": "ABIAT",
+      "score": 0.5472,
+      "rang": 10,
+      "p_victoire": 0.0423,
+      "p_top5": 0.2349
+    },
+    {
+      "numero": 7,
+      "nom": "KRASKHOV",
+      "score": 0.5376,
+      "rang": 11,
+      "p_victoire": 0.0409,
+      "p_top5": 0.2262
+    },
+    {
+      "numero": 13,
+      "nom": "VICTORY FOLIE",
+      "score": 0.4794,
+      "rang": 12,
+      "p_victoire": 0.0324,
+      "p_top5": 0.1825
+    },
+    {
+      "numero": 8,
+      "nom": "WOOD MING",
+      "score": 0.4531,
+      "rang": 13,
+      "p_victoire": 0.0283,
+      "p_top5": 0.1648
+    },
+    {
+      "numero": 15,
+      "nom": "APOGEO",
+      "score": 0.4275,
+      "rang": 14,
+      "p_victoire": 0.0257,
+      "p_top5": 0.1508
+    },
+    {
+      "numero": 11,
+      "nom": "REVE DE VALLARSA",
+      "score": 0.4181,
+      "rang": 15,
+      "p_victoire": 0.025,
+      "p_top5": 0.1445
+    }
+  ]
+}

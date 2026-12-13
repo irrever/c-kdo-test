@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-14",
+ "retroactif": false,
+ "fige_le": "2026-12-13T22:03:18",
+ "hippodrome": "CHANTILLY",
+ "course": "R1C5",
+ "modele": {
+  "sensibilite_K": 4.0,
+  "poids": {
+   "musique": 0.25,
+   "aptitudes": 0.1875,
+   "forme_cheval": 0.1875,
+   "chronos": 0.15,
+   "tandem": 0.075,
+   "conditions": 0.075,
+   "bruits_ecuries": 0.075
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 6,
+   "nom": "LIBECCIO WIND",
+   "score": 0.820356644911406,
+   "p_victoire": 0.12543,
+   "p_top3": 0.357565,
+   "p_top5": 0.56029
+  },
+  {
+   "numero": 1,
+   "nom": "FERRARI FEVER",
+   "score": 0.7832208357527232,
+   "p_victoire": 0.10705,
+   "p_top3": 0.312625,
+   "p_top5": 0.50391
+  },
+  {
+   "numero": 4,
+   "nom": "TEN HORNS",
+   "score": 0.7779913450812893,
+   "p_victoire": 0.106225,
+   "p_top3": 0.308025,
+   "p_top5": 0.497305
+  },
+  {
+   "numero": 5,
+   "nom": "DUBALAA",
+   "score": 0.7681381785162037,
+   "p_victoire": 0.10222,
+   "p_top3": 0.299075,
+   "p_top5": 0.484105
+  },
+  {
+   "numero": 3,
+   "nom": "OLYMPIC MESSAGE",
+   "score": 0.7656570344164856,
+   "p_victoire": 0.099705,
+   "p_top3": 0.29626,
+   "p_top5": 0.4809
+  },
+  {
+   "numero": 9,
+   "nom": "AZIMUTS",
+   "score": 0.7129453225090171,
+   "p_victoire": 0.08134,
+   "p_top3": 0.24457,
+   "p_top5": 0.40833
+  },
+  {
+   "numero": 10,
+   "nom": "TASHANKA",
+   "score": 0.6750075119937372,
+   "p_victoire": 0.07051,
+   "p_top3": 0.21404,
+   "p_top5": 0.361265
+  },
+  {
+   "numero": 16,
+   "nom": "AVENTINO",
+   "score": 0.6654352988597135,
+   "p_victoire": 0.067595,
+   "p_top3": 0.20728,
+   "p_top5": 0.35188
+  },
+  {
+   "numero": 14,
+   "nom": "ROSAPENNA",
+   "score": 0.5637866901844022,
+   "p_victoire": 0.045345,
+   "p_top3": 0.141655,
+   "p_top5": 0.248265
+  },
+  {
+   "numero": 12,
+   "nom": "ABIAT",
+   "score": 0.5471630215719457,
+   "p_victoire": 0.042255,
+   "p_top3": 0.13381,
+   "p_top5": 0.234945
+  },
+  {
+   "numero": 7,
+   "nom": "KRASKHOV",
+   "score": 0.5375782775032388,
+   "p_victoire": 0.04088,
+   "p_top3": 0.128485,
+   "p_top5": 0.226225
+  },
+  {
+   "numero": 13,
+   "nom": "VICTORY FOLIE",
+   "score": 0.4794023935821908,
+   "p_victoire": 0.03241,
+   "p_top3": 0.102495,
+   "p_top5": 0.18247
+  },
+  {
+   "numero": 8,
+   "nom": "WOOD MING",
+   "score": 0.4530963475870829,
+   "p_victoire": 0.028345,
+   "p_top3": 0.09124,
+   "p_top5": 0.164795
+  },
+  {
+   "numero": 15,
+   "nom": "APOGEO",
+   "score": 0.42748120103114123,
+   "p_victoire": 0.02566,
+   "p_top3": 0.08291,
+   "p_top5": 0.150795
+  },
+  {
+   "numero": 11,
+   "nom": "REVE DE VALLARSA",
+   "score": 0.4181320428818516,
+   "p_victoire": 0.02503,
+   "p_top3": 0.079965,
+   "p_top5": 0.14452
+  }
+ ],
+ "ordre_predit": [
+  6,
+  1,
+  4,
+  5,
+  3
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     6,
+     1,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01245,
+    "par_combinaison": 0.01245
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.04614,
+    "par_combinaison": 0.011535
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.10939,
+    "par_combinaison": 0.010939
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.188385,
+    "par_combinaison": 0.00941925
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.007775,
+    "par_combinaison": 0.007775
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.034865,
+    "par_combinaison": 0.006973
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.08488,
+    "par_combinaison": 0.005658666666666667
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9,
+     10
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.15686,
+    "par_combinaison": 0.004481714285714286
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00664,
+    "par_combinaison": 0.00664
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.02949,
+    "par_combinaison": 0.004915
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9,
+     10
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.075385,
+    "par_combinaison": 0.0035897619047619046
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9,
+     10,
+     16
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.15677,
+    "par_combinaison": 0.0027994642857142858
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     6,
+     1,
+     4,
+     5,
+     3,
+     9,
+     10,
+     16,
+     14
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.23985,
+    "par_combinaison": 0.0019035714285714287
+   }
+  ]
+ }
+}
