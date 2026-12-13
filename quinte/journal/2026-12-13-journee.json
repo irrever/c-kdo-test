@@ -596,7 +596,7 @@
    "heure": "17:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NOVECENTO",
@@ -614,7 +614,13 @@
     "13": "NOT THIS TIME",
     "14": "ICE GIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    13,
+    7,
+    9,
+    4
+   ],
    "ordre": [
     4,
     9,
@@ -689,7 +695,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MALINE DU PLESSIS",
@@ -2403,7 +2409,7 @@
    "heure": "17:17",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LOVELY TESS",
@@ -2420,7 +2426,13 @@
     "12": "CASH RULER",
     "13": "MIEUX QUE PAPA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    10,
+    6,
+    1
+   ],
    "ordre": [
     11,
     8,
