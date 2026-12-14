@@ -1895,7 +1895,7 @@
    "heure": "17:44",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LOOPING BEN MAX",
@@ -1915,7 +1915,13 @@
     "15": "LINGOT LA ROYAUTE",
     "16": "KESACO DU CHAILLOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    3,
+    9,
+    11
+   ],
    "ordre": [
     3,
     10,
@@ -2651,7 +2657,7 @@
    "heure": "18:02",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "JERICHO",
@@ -2667,7 +2673,13 @@
     "11": "JOIE DE LA COTE",
     "12": "JITANE VALLEE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    10,
+    6,
+    4
+   ],
    "ordre": [
     10,
     6,
