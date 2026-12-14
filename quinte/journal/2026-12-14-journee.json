@@ -796,7 +796,7 @@
    "heure": "16:15",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "COKTAIL",
@@ -815,7 +815,13 @@
     "15": "MASTER PAT",
     "16": "VOLCANO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    4,
+    7,
+    5,
+    2
+   ],
    "ordre": [
     3,
     9,
@@ -1690,7 +1696,7 @@
    "heure": "16:34",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "MALICE DU CHATAULT",
