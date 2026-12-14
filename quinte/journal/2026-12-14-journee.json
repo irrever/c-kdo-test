@@ -2295,7 +2295,7 @@
    "heure": "19:59",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NENIN DU VIVIER",
@@ -2313,7 +2313,13 @@
     "13": "NADJA TER BLEKTE",
     "14": "NEZIRO JOSSELYN"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    7,
+    3,
+    6,
+    9
+   ],
    "ordre": [
     7,
     9,
@@ -2968,7 +2974,7 @@
    "heure": "19:43",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MIDWAY D'OYSE",
@@ -2990,7 +2996,13 @@
     "17": "MISTER DES LOYAUX",
     "18": "MONEYTIME DUCAMPUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    16,
+    6,
+    17,
+    18
+   ],
    "ordre": [
     17,
     15,
