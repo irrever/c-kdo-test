@@ -2394,7 +2394,7 @@
    "heure": "20:31",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "GYPSIE MAGIQUE",
@@ -3077,7 +3077,7 @@
    "heure": "20:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JULIA DOCTOR",
@@ -3091,7 +3091,13 @@
     "9": "JABELLINA",
     "10": "JEZABEL DE LORGERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    5,
+    9,
+    7
+   ],
    "ordre": [
     9,
     1,
