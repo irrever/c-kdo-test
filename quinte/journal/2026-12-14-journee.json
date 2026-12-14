@@ -696,7 +696,7 @@
    "heure": "15:40",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "2": "LE ROCKEUR",
@@ -715,7 +715,13 @@
     "15": "PLACEHOLDER",
     "16": "KNOSSINGTON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    12,
+    15,
+    16,
+    6
+   ],
    "ordre": [
     3,
     9,
@@ -790,7 +796,7 @@
    "heure": "16:15",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "COKTAIL",
@@ -1582,7 +1588,7 @@
    "heure": "15:57",
    "distance": 2950,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "JALISCA FLIGNY",
@@ -1603,7 +1609,13 @@
     "16": "JAFLOSA GIRL",
     "17": "JERICHO DU RIB"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    4,
+    16,
+    11
+   ],
    "ordre": [
     14,
     8,
@@ -3853,7 +3865,7 @@
    "heure": "15:30",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KEVISE BECO",
@@ -3873,7 +3885,13 @@
     "15": "KHALEESI LA VIE",
     "16": "KELLE STAR DI PAO"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    12,
+    9,
+    11,
+    2
+   ],
    "ordre": [
     12,
     11,
