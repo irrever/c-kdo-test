@@ -104,7 +104,7 @@
    "heure": "12:00",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "THE WHEEL",
@@ -848,7 +848,7 @@
    "heure": "11:42",
    "distance": 2950,
    "discipline": "Monté",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MIA CARA BOND",
@@ -865,7 +865,13 @@
     "12": "MAJOR DES ROSEAUX",
     "13": "MA PIECE D'OR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    12,
+    2,
+    10,
+    6
+   ],
    "ordre": [
     7,
     4,
@@ -3081,7 +3087,7 @@
    "heure": "12:00",
    "distance": 2275,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "OBIWAN DRY",
