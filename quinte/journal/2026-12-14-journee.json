@@ -204,7 +204,7 @@
    "heure": "12:35",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MONTMORENCY",
@@ -218,7 +218,13 @@
     "9": "MR DIOP",
     "10": "VERTIGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    5,
+    6,
+    1
+   ],
    "ordre": [
     1,
     9,
@@ -293,7 +299,7 @@
    "heure": "13:10",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "SHANIYN",
@@ -1053,7 +1059,7 @@
    "heure": "12:52",
    "distance": 2200,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NERIA JOLIE",
@@ -1073,7 +1079,13 @@
     "15": "NOVELINA",
     "16": "NABAYA MAGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    7,
+    11,
+    14
+   ],
    "ordre": [
     2,
     4,
@@ -3296,7 +3308,7 @@
    "heure": "13:00",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MERVEILLE DU FRENE",
@@ -3314,7 +3326,13 @@
     "13": "MAHANA GES",
     "14": "MA LILI GEMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    3,
+    8,
+    10,
+    13
+   ],
    "ordre": [
     13,
     12,
