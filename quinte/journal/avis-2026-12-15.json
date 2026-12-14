@@ -1,0 +1,186 @@
+{
+  "box": [
+    9,
+    8,
+    3,
+    6,
+    1,
+    14
+  ],
+  "top5": [
+    9,
+    8,
+    3,
+    6,
+    1
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 9,
+      "nom": "BELARIA",
+      "rang": 1,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.6187,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "KUARTZ",
+      "rang": 2,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.4265,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "KOKOCHAGA",
+      "rang": 3,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.3891,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "JUVAL",
+      "rang": 4,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3812,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "ALWAYS LOVE YOU",
+      "rang": 5,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.347,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "HEDENN BIHOUE",
+      "rang": 6,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3487,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "KING S BOUM",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.345,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "LESTRU",
+      "rang": 8,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.3424,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "FUNWAY",
+      "rang": 9,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.3407,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "I AM A DOCTOR",
+      "rang": 10,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.3367,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "FAN D'APPLE'S",
+      "rang": 11,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.2855,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "ELIAN",
+      "rang": 12,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2525,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "KIDNAPPEUR",
+      "rang": 13,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1885,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "LEWIS DU SEUIL",
+      "rang": 14,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.1631,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "HAPPY PEOPLE",
+      "rang": 15,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1244,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "CHARDASSO",
+      "rang": 16,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1101,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-15",
+  "r": 1,
+  "c": 3,
+  "hippodrome": "PAU",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-14T22:03:15+00:00"
+}

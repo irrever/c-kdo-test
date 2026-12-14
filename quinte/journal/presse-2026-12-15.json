@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-15",
+  "r": 1,
+  "c": 3,
+  "url": "https://www.equidia.fr/courses/2026-12-15/R1/C3",
+  "hippodrome": "PAU",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-14T22:03:13+00:00",
+  "presse": {
+    "parier": [
+      9,
+      1,
+      8,
+      4,
+      3,
+      13,
+      6,
+      11
+    ],
+    "cinq": null,
+    "bases": [
+      9,
+      1,
+      8
+    ],
+    "outsiders": [
+      14,
+      15,
+      10,
+      16,
+      2,
+      5,
+      12,
+      7
+    ],
+    "belles": [
+      4,
+      3,
+      13,
+      6,
+      11
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 9,
+      "nom": "BELARIA",
+      "score": 0.771,
+      "rang": 1,
+      "p_victoire": 0.1503,
+      "p_top5": 0.6187
+    },
+    {
+      "numero": 8,
+      "nom": "KUARTZ",
+      "score": 0.6554,
+      "rang": 2,
+      "p_victoire": 0.0877,
+      "p_top5": 0.4265
+    },
+    {
+      "numero": 3,
+      "nom": "KOKOCHAGA",
+      "score": 0.6292,
+      "rang": 3,
+      "p_victoire": 0.0786,
+      "p_top5": 0.3891
+    },
+    {
+      "numero": 6,
+      "nom": "JUVAL",
+      "score": 0.6238,
+      "rang": 4,
+      "p_victoire": 0.0762,
+      "p_top5": 0.3812
+    },
+    {
+      "numero": 1,
+      "nom": "ALWAYS LOVE YOU",
+      "score": 0.5998,
+      "rang": 5,
+      "p_victoire": 0.0683,
+      "p_top5": 0.347
+    },
+    {
+      "numero": 14,
+      "nom": "HEDENN BIHOUE",
+      "score": 0.5994,
+      "rang": 6,
+      "p_victoire": 0.0673,
+      "p_top5": 0.3487
+    },
+    {
+      "numero": 15,
+      "nom": "KING S BOUM",
+      "score": 0.5982,
+      "rang": 7,
+      "p_victoire": 0.0672,
+      "p_top5": 0.345
+    },
+    {
+      "numero": 12,
+      "nom": "LESTRU",
+      "score": 0.5968,
+      "rang": 8,
+      "p_victoire": 0.0675,
+      "p_top5": 0.3424
+    },
+    {
+      "numero": 4,
+      "nom": "FUNWAY",
+      "score": 0.5946,
+      "rang": 9,
+      "p_victoire": 0.0669,
+      "p_top5": 0.3407
+    },
+    {
+      "numero": 11,
+      "nom": "I AM A DOCTOR",
+      "score": 0.5907,
+      "rang": 10,
+      "p_victoire": 0.0655,
+      "p_top5": 0.3367
+    },
+    {
+      "numero": 5,
+      "nom": "FAN D'APPLE'S",
+      "score": 0.5484,
+      "rang": 11,
+      "p_victoire": 0.0541,
+      "p_top5": 0.2855
+    },
+    {
+      "numero": 10,
+      "nom": "ELIAN",
+      "score": 0.5175,
+      "rang": 12,
+      "p_victoire": 0.0474,
+      "p_top5": 0.2525
+    },
+    {
+      "numero": 2,
+      "nom": "KIDNAPPEUR",
+      "score": 0.4505,
+      "rang": 13,
+      "p_victoire": 0.0337,
+      "p_top5": 0.1885
+    },
+    {
+      "numero": 13,
+      "nom": "LEWIS DU SEUIL",
+      "score": 0.4152,
+      "rang": 14,
+      "p_victoire": 0.0289,
+      "p_top5": 0.1631
+    },
+    {
+      "numero": 16,
+      "nom": "HAPPY PEOPLE",
+      "score": 0.3558,
+      "rang": 15,
+      "p_victoire": 0.0213,
+      "p_top5": 0.1244
+    },
+    {
+      "numero": 7,
+      "nom": "CHARDASSO",
+      "score": 0.3242,
+      "rang": 16,
+      "p_victoire": 0.0192,
+      "p_top5": 0.1101
+    }
+  ]
+}
