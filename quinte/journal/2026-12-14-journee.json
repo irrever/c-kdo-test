@@ -4459,7 +4459,7 @@
    "heure": "23:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "GRIEZMANN",
@@ -4477,7 +4477,13 @@
     "13": "SOLANO DEL ALBA",
     "14": "PILLADITA"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    4,
+    9,
+    12,
+    13
+   ],
    "ordre": [
     13,
     4,
@@ -4552,7 +4558,7 @@
    "heure": "23:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "QUEEN ANY",
@@ -5025,7 +5031,7 @@
    "heure": "23:15",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "EL RINCON FAMOSO",
@@ -5036,7 +5042,13 @@
     "6": "TITAN TIME",
     "7": "TRIBUTO A MARC"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    6,
+    1,
+    4
+   ],
    "ordre": [
     6,
     3,
