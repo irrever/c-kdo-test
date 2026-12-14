@@ -1795,7 +1795,7 @@
    "heure": "17:09",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LIO RENKA",
@@ -1814,7 +1814,13 @@
     "14": "KALIE DU BLEQUIN",
     "15": "LINAYA DU CHATELET"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    2,
+    3,
+    1
+   ],
    "ordre": [
     7,
     6,
@@ -1889,7 +1895,7 @@
    "heure": "17:44",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "LOOPING BEN MAX",
@@ -2545,7 +2551,7 @@
    "heure": "17:27",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JO DE CAZOULENE",
@@ -2564,7 +2570,13 @@
     "14": "ISLA",
     "15": "JOY FOR EVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    3,
+    8,
+    12
+   ],
    "ordre": [
     12,
     5,
