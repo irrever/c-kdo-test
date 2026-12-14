@@ -495,7 +495,7 @@
    "heure": "14:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LE CHAT BOTTE",
@@ -514,7 +514,13 @@
     "14": "JIJI MY LOVE",
     "16": "NUGHAYA FAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    6,
+    12,
+    5,
+    4
+   ],
    "ordre": [
     8,
     11,
@@ -1273,7 +1279,7 @@
    "heure": "14:12",
    "distance": 2950,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MAZZARINO",
@@ -1290,7 +1296,13 @@
     "12": "MIROS",
     "13": "MAGIC MORNING"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    13,
+    9,
+    2,
+    5
+   ],
    "ordre": [
     11,
     9,
@@ -3523,7 +3535,7 @@
    "heure": "14:00",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MATIN DE LA NOEMIE",
@@ -3541,7 +3553,13 @@
     "13": "MON BELLO ROMAIN",
     "14": "MENDES DE JED"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    5,
+    10,
+    14
+   ],
    "ordre": [
     13,
     10,
@@ -3616,7 +3634,7 @@
    "heure": "14:30",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "JAROD DE TRIOU",
