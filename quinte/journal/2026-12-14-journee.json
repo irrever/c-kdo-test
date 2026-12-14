@@ -4358,7 +4358,7 @@
    "heure": "22:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LA TINCADITA",
@@ -4378,7 +4378,13 @@
     "15": "CALLAWAY",
     "16": "DI TARANTINO"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    11,
+    14,
+    15,
+    9
+   ],
    "ordre": [
     8,
     10,
@@ -4453,7 +4459,7 @@
    "heure": "23:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 14,
    "noms": {
     "1": "GRIEZMANN",
@@ -4923,7 +4929,7 @@
    "heure": "22:45",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MARIOS AND GLORY",
@@ -4938,7 +4944,13 @@
     "10": "EMPRESA",
     "11": "TEMPLO SAGRADO"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    1,
+    7,
+    2,
+    5
+   ],
    "ordre": [
     10,
     4,
