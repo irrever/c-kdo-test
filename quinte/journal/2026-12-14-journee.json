@@ -4068,7 +4068,7 @@
    "heure": "21:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SOMOS DE BETYALA",
@@ -4087,7 +4087,13 @@
     "14": "MY OWN BUSINESS",
     "15": "CHINITO DORMILON"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    10,
+    8,
+    11,
+    4
+   ],
    "ordre": [
     7,
     14,
@@ -4162,7 +4168,7 @@
    "heure": "21:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "PUISSANT ROI",
@@ -4618,7 +4624,7 @@
    "heure": "21:15",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "EL ENCUENTRO SONADO",
@@ -4633,7 +4639,13 @@
     "10": "ARAMAKI",
     "11": "QADAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    5,
+    10,
+    8,
+    3
+   ],
    "ordre": [
     11,
     2,
