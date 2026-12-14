@@ -13,7 +13,7 @@ Usage :
     python3 quinte/journee.py AAAA-MM-JJ             # calcule la journée, et verse les courses au registre
     python3 quinte/journee.py AAAA-MM-JJ --registre  # verse seulement les courses pas encore parties au registre
     python3 quinte/journee.py AAAA-MM-JJ --completer # ajoute à la journée les réunions publiées depuis son calcul
-    python3 quinte/journee.py AAAA-MM-JJ --rattraper # relit les courses terminées : statuts et rapports officiels
+    python3 quinte/journee.py AAAA-MM-JJ --rattraper # relit les courses terminées : statuts officiels
     python3 quinte/journee.py AAAA-MM-JJ --statuts   # relit le statut officiel de chaque partant des courses terminées
 """
 import datetime as dt
@@ -117,18 +117,11 @@ def _pronostic_journal(date, r, c):
     }
 
 
-def _liste_cotes(course, cotes):
-    """Cotes relevées, dans l'ordre des numéros : [{numero, nom, cote}]."""
-    noms = {p["num_partant"]: (p.get("cheval") or {}).get("nom_cheval", "") for p in _partants(course)}
-    return [{"numero": n, "nom": noms.get(n, ""), "cote": cotes[n]} for n in sorted(cotes) if cotes[n]]
-
-
-def _sans_pronostic(course, cotes, releve):
+def _sans_pronostic(course):
     """Course où le modèle ne peut rien départager : pas d'ordre ni de pourcentages. La page affiche à la place
-    les conditions de la course et les cotes du marché, à titre d'information."""
+    les conditions de la course."""
     return {"sans_donnees": True, "ordre": [], "top": [],
-            "conditions": course.get("conditions_txt_course") or "",
-            "cotes": _liste_cotes(course, cotes or {}), "cotes_releve": releve}
+            "conditions": course.get("conditions_txt_course") or ""}
 
 
 def analyser_journee(date, ignorer=frozenset()):
@@ -159,12 +152,11 @@ def analyser_journee(date, ignorer=frozenset()):
                 entree = _entree(course, r, c)
                 if entree["statut"] == "before":
                     lignes, probs = _calcul(course)
-                    cotes = None  # les cotes ne servent plus au pronostic : elles ne sont plus relevées
                     sans = ae.sans_donnees(lignes)
                     lignes_registre += registre.lignes_de_course(
-                        date, r, c, course, lignes, probs, cotes, calcule_le, sans_donnees=sans)
-                    if sans:  # le modèle ne départage rien : pas de pronostic, les cotes à titre d'information
-                        entree.update(_sans_pronostic(course, cotes, calcule_le))
+                        date, r, c, course, lignes, probs, calcule_le, sans_donnees=sans)
+                    if sans:  # le modèle ne départage rien : pas de pronostic
+                        entree.update(_sans_pronostic(course))
                         pronostic = None
                     else:
                         pronostic = _pronostic_journal(date, r, c) or _pronostic_de(lignes, probs)
@@ -217,112 +209,6 @@ def rafraichir_arrivees(date, maintenant):
         with open(chemin, "w", encoding="utf-8") as f:
             json.dump(donnees, f, ensure_ascii=False, indent=1)
     return change
-
-
-def capturer_cotes_proches(date, maintenant, fenetre_minutes=60):
-    """Relève les cotes des courses qui partent dans l'heure, et les inscrit au registre. Ce sont les dernières
-    cotes avant le départ : chaque passage remplace les précédentes. Renvoie le nombre de courses relevées."""
-    chemin = fichier(date)
-    if not os.path.exists(chemin):
-        return 0
-    with open(chemin, encoding="utf-8") as f:
-        donnees = json.load(f)
-    releves = 0
-    for x in donnees["courses"]:
-        if x["statut"] != "before" or not x["heure"]:
-            continue
-        minutes = (_depart(date, x["heure"]) - maintenant).total_seconds() / 60
-        if not 0 < minutes <= fenetre_minutes:
-            continue
-        try:
-            course = eq.course(date, x["r"], x["c"], fresh=True)
-        except Exception as e:
-            print("cotes non relevées R%dC%d : %s" % (x["r"], x["c"], e))
-            continue
-        cotes = ae.cotes_de(course) if course else None
-        if cotes and registre.capturer_cotes(date, x["r"], x["c"], cotes, maintenant.strftime("%Y-%m-%dT%H:%M")):
-            releves += 1
-    return releves
-
-
-def rafraichir_cotes_sans_donnees(date, maintenant, fenetre_minutes=60):
-    """Relève de nouveau les cotes des courses sans pronostic qui partent dans l'heure : la page affiche le dernier
-    relevé avant le départ. Renvoie le nombre de courses mises à jour."""
-    chemin = fichier(date)
-    if not os.path.exists(chemin):
-        return 0
-    with open(chemin, encoding="utf-8") as f:
-        donnees = json.load(f)
-    heure = maintenant.strftime("%Y-%m-%dT%H:%M")
-    maj = 0
-    for x in donnees["courses"]:
-        if not x.get("sans_donnees") or x["statut"] != "before" or not x["heure"]:
-            continue
-        minutes = (_depart(date, x["heure"]) - maintenant).total_seconds() / 60
-        if not 0 < minutes <= fenetre_minutes:
-            continue
-        try:
-            course = eq.course(date, x["r"], x["c"], fresh=True)
-        except Exception as e:
-            print("cotes non relevées R%dC%d : %s" % (x["r"], x["c"], e))
-            continue
-        cotes = ae.cotes_de(course) if course else None
-        if cotes:
-            x["cotes"] = _liste_cotes(course, cotes)
-            x["cotes_releve"] = heure
-            maj += 1
-    if maj:
-        with open(chemin, "w", encoding="utf-8") as f:
-            json.dump(donnees, f, ensure_ascii=False, indent=1)
-    return maj
-
-
-def _pronostic_avec_cotes(course, cotes):
-    """Pronostic d'une course avec les cotes du moment : le modèle mélangé au marché, la part des cotes dépendant de
-    la discipline (au trot, les cotes seules). Renvoie (pronostic, part des cotes)."""
-    poids = ae.poids_cotes_pour(course.get("discipline"))
-    lignes = ae.melanger_cotes(ae.analyser(course), cotes, poids)
-    probs = ae.probabilites(ae.simuler(lignes, n=SIMULATIONS), lignes)
-    return _pronostic_de(lignes, probs), poids
-
-
-def figer_finaux(date, maintenant, fenetre_minutes=60, ignorer=frozenset()):
-    """Pronostic final des courses de la journée, avec les cotes. Non appelé : le pronostic n'utilise plus les cotes
-    (voir analyse_equidia.COTES_POIDS). Une heure avant le départ, dès que les cotes de tous les partants
-    sont connues, le pronostic est recalculé avec elles, puis il est figé. Le quinté (ignorer) garde son propre
-    pronostic final. Renvoie le nombre de courses figées."""
-    chemin = fichier(date)
-    if not os.path.exists(chemin):
-        return 0
-    with open(chemin, encoding="utf-8") as f:
-        donnees = json.load(f)
-    figees = 0
-    for x in donnees["courses"]:
-        if x.get("final") or x.get("sans_donnees") or not x.get("ordre") or x["statut"] != "before" or not x["heure"]:
-            continue
-        if (x["r"], x["c"]) in ignorer:
-            continue
-        minutes = (_depart(date, x["heure"]) - maintenant).total_seconds() / 60
-        if not 0 < minutes <= fenetre_minutes:
-            continue
-        try:
-            course = eq.course(date, x["r"], x["c"], fresh=True)
-        except Exception as e:
-            print("pronostic final non figé R%dC%d : %s" % (x["r"], x["c"], e))
-            continue
-        if not course or course.get("type_statut_course_id") != "before":
-            continue
-        cotes = ae.cotes_de(course)
-        if not cotes:  # une cote manque : le pronostic reste celui du modèle
-            continue
-        pronostic, poids = _pronostic_avec_cotes(course, cotes)
-        x.update(pronostic)
-        x["final"] = {"fige_le": maintenant.strftime("%Y-%m-%dT%H:%M"), "part_cotes": poids}
-        figees += 1
-    if figees:
-        with open(chemin, "w", encoding="utf-8") as f:
-            json.dump(donnees, f, ensure_ascii=False, indent=1)
-    return figees
 
 
 def _avec_pronostic_du_quinte(date, courses):
@@ -408,21 +294,18 @@ def relever_statuts(date):
 
 
 def rattraper(date):
-    """Courses terminées de la journée : statut officiel de chaque partant, et rapports officiels du simple
-    gagnant et du simple placé. Renvoie le nombre de courses relues."""
+    """Courses terminées de la journée : statut officiel de chaque partant. Renvoie le nombre de courses relues."""
     courses = sorted({(int(x["r"]), int(x["c"])) for x in registre.lire() if x["date"] == date and x["arrivee"]})
     relues = 0
     for r, c in courses:
         try:
-            course = eq.course(date, r, c, fresh=True)  # relit la page, qui contient aussi les rapports
+            course = eq.course(date, r, c, fresh=True)
         except Exception as e:
             print("R%dC%d non relue : %s" % (r, c, e))
             continue
         if not course or course.get("type_statut_course_id") != "finished":
             continue
         registre.inscrire_statuts(date, {(r, c): statuts_de(course)})
-        page = eq.get_html("%s/courses/%s/R%d/C%d" % (eq.BASE, date, r, c))  # la page vient d'être relue : cache
-        registre.inscrire_rapports(date, r, c, eq.rapports_simples(page))
         relues += 1
     return relues
 

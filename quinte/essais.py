@@ -22,6 +22,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import analyse_equidia as ae  # noqa: E402
+import methodes  # noqa: E402
 import registre  # noqa: E402
 
 CHEMIN = os.path.join(HERE, "journal", "essais-chronos.csv")
@@ -58,8 +59,8 @@ def score(ligne, variante):
             x = float(v)
             if n == "chronos" and x == 0.0 and variante in ("chrono_0_neutre", "les_deux"):
                 x = 0.5
-        total += ae.POIDS[n] * x
-        poids_total += ae.POIDS[n]
+        total += methodes.POIDS_V1[n] * x
+        poids_total += methodes.POIDS_V1[n]
     if renormaliser:
         return total / poids_total if poids_total else 0.5  # aucune composante : note neutre, comme en production
     return total

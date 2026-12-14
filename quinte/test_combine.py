@@ -1,4 +1,4 @@
-"""Tests de l'avis combiné : règles de la dernière course, à jouer, à éviter, boîte de 6, et bloc de la page."""
+"""Tests de la boîte du quinté : le top 6 du modèle, la presse pour information, et le bloc de la page."""
 import os
 import sys
 import unittest
@@ -27,15 +27,15 @@ class TestAvis(unittest.TestCase):
         self.presse = {"parier": [2, 4], "cinq": None, "bases": [2], "belles": [4], "outsiders": [],
                        "delaisses": []}
 
-    def test_a_jouer_et_a_eviter(self):
+    def test_plus_de_regles_a_jouer_ni_a_eviter(self):
         a = combine.avis(self.lignes, self.presse)
-        self.assertEqual(a["a_jouer"], [1, 3, 5])   # dernière course forte et écartés par la presse
-        self.assertEqual(a["a_eviter"], [2, 4])     # retenus par la presse, dernière course hors des 4 premières
+        self.assertNotIn("a_jouer", a)
+        self.assertNotIn("a_eviter", a)
         self.assertEqual(a["top5"], [1, 2, 3, 4, 5])
 
     def test_boite(self):
         a = combine.avis(self.lignes, self.presse)
-        self.assertEqual(a["box"], [1, 3, 5, 6, 7])  # notre top 5 sans les « à éviter », puis le reste
+        self.assertEqual(a["box"], [1, 2, 3, 4, 5, 6])  # le top 6 du modèle : la presse ne change pas la boîte
 
     def test_sans_presse_boite_top_6(self):
         a = combine.avis(self.lignes, None)
@@ -50,9 +50,7 @@ class TestAvis(unittest.TestCase):
         presse = {"parier": [16, 14, 7, 9, 2, 1, 8, 5], "cinq": None, "bases": [16, 14],
                   "belles": [7, 9, 2, 1, 8, 5], "outsiders": [15, 3, 10, 13, 11, 4, 12, 6], "delaisses": []}
         a = combine.avis(lignes, presse)
-        self.assertEqual(a["box"], [5, 8, 6, 10, 12, 13])
-        self.assertEqual(a["a_jouer"], [6, 10, 12, 13])
-        self.assertEqual(a["a_eviter"], [16, 1])
+        self.assertEqual(a["box"], [5, 8, 6, 10, 12, 13])  # le top 6 du modèle, la presse ne change pas la boîte
 
 
 class TestBlocPage(unittest.TestCase):
@@ -61,7 +59,7 @@ class TestBlocPage(unittest.TestCase):
         lignes = [ligne(1, "1p", 0.9), ligne(2, "0p", 0.5)]
         a = combine.avis(lignes, None)
         bloc = rapport._avis_html(a)
-        self.assertIn("Notre avis combiné", bloc)
+        self.assertIn("Notre boîte", bloc)
         self.assertIn("boîte de 2", bloc)
         self.assertEqual(rapport._avis_html(None), "")
 

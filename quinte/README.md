@@ -4,6 +4,8 @@ Application statique (HTML + JavaScript, sans dépendance) qui note la **perform
 
 Les cotes ne sont jamais utilisées pour le calcul.
 
+Cette application est séparée du pipeline Python de `quinte/` (analyse, pronostics publiés) : la méthode des pronostics est décrite dans [docs/methode.md](docs/methode.md).
+
 ## Lancer l'application
 
 Ouvrir `index.html` via un petit serveur web (le bouton « Charger l'exemple » en a besoin) :
@@ -56,7 +58,9 @@ Un champ `cote` présent dans les données est ignoré.
 
 Exemple complet : `exemple-course.json` (données **fictives**).
 
-## Méthode de notation
+## Méthode de notation de l'application statique
+
+Ce qui suit décrit `engine.js` seulement, pas les pronostics publiés (voir [docs/methode.md](docs/methode.md)).
 
 Chaque cheval reçoit une note de 0 à 100, moyenne pondérée de sept critères :
 

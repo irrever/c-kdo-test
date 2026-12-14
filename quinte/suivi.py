@@ -22,7 +22,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import equidia as eq  # noqa: E402
-import analyse_equidia as ae  # noqa: E402
+import analyse_equidia as ae
+import methodes  # noqa: E402
 
 JOURNAL = os.path.join(HERE, "journal")
 BILAN = os.path.join(JOURNAL, "bilan.csv")
@@ -61,7 +62,8 @@ def enregistrer_pronostic(date, retroactif=False):
         "fige_le": dt.datetime.now().isoformat(timespec="seconds"),
         "hippodrome": course["reunion"]["hippodrome"]["name"],
         "course": "R%dC%d" % (r, c),
-        "modele": {"sensibilite_K": ae.SENSIBILITE, "poids": ae.POIDS, "simulations": ae.SIMULATIONS},
+        "modele": {"version": methodes.VERSION, "sensibilite_K": ae.SENSIBILITE, "poids": ae.POIDS,
+                   "simulations": ae.SIMULATIONS},
         "chevaux": [{"numero": l["numero"], "nom": l["nom"], "score": l["score"],
                      "p_victoire": prob["victoire"][l["numero"]], "p_top3": prob["top3"][l["numero"]],
                      "p_top5": prob["top5"][l["numero"]]} for l in lignes],

@@ -1,34 +1,38 @@
 # Constat réel : modèle et notre analyse
 
-Courses terminées exploitables : 527. Écartées : sans rapport gagnant 189, rapport placé incomplet 47, statut non relevé 31.
-Contrôle : la probabilité du modèle reconstruite s'écarte de celle du registre de 0,0012 en moyenne (0,0051 au plus), à cause des simulations.
+Courses terminées exploitables : 2014. Écartées : statut non relevé 34.
+Contrôle : la probabilité du modèle reconstruite s'écarte de celle du registre de 0,0013 en moyenne (0,0055 au plus), à cause des simulations.
 
-## 1. Sur les 527 courses terminées
+## 1. Sur les 2014 courses terminées
 
-| Variante | Perte du vainqueur | Top 1 | Top 3 | Gagnant : bénéfice pour 1 € | Placé : bénéfice pour 1 € |
-|---|---:|---:|---:|---:|---:|
-| Hasard | 2,49 | 8,5 % | 25,4 % | -21,8 % | -22,6 % |
-| Modèle (sensibilité 8) | 2,42 | 21,1 % | 43,6 % | -20,2 % | -16,5 % |
-| Notre analyse (sensibilité 4) | 2,37 | 21,1 % | 43,6 % | -20,2 % | -16,5 % |
-| Modèle (sensibilité 8), sur toutes les 527 courses | 2,42 | 21,1 % | 43,6 % | -20,2 % | -16,5 % |
+| Variante | Perte du vainqueur | Top 1 | Top 3 |
+|---|---:|---:|---:|
+| Hasard | 2,39 | 9,7 % | 29,0 % |
+| Notre analyse | 2,29 | 20,0 % | 47,7 % |
 
 ## 2. Différences entre variantes, avec intervalle à 95 %
 
-- Perte du vainqueur : notre analyse − hasard : -0,12 [intervalle -0,15 ; -0,09]
-- Perte du vainqueur : modèle − notre analyse : +0,05 [intervalle +0,01 ; +0,08]
-- Top 1 : notre analyse − hasard : +12,6 pts [intervalle +9,2 pts ; +16,0 pts]
-- Gagnant pour 1 € : notre analyse − hasard : +1,6 pts [intervalle -18,1 pts ; +22,2 pts]
-- Placé pour 1 € : notre analyse − hasard : +6,1 pts [intervalle -3,4 pts ; +15,9 pts]
+- Perte du vainqueur : notre analyse − hasard : -0,10 [intervalle -0,12 ; -0,08]
+- Top 1 : notre analyse − hasard : +10,3 pts [intervalle +8,6 pts ; +12,0 pts]
 
-## 3. Perte du vainqueur par famille, sur les 527 courses terminées
+## 3. Perte du vainqueur par famille, sur les 2014 courses terminées
 
-| Famille | Courses | Hasard | Modèle | Notre analyse |
-|---|---:|---:|---:|---:|
-| Plat | 167 | 2,44 | 2,44 | 2,38 |
-| Obstacle | 50 | 2,36 | 2,21 | 2,21 |
-| Trot | 310 | 2,54 | 2,45 | 2,40 |
+| Famille | Courses | Hasard | Notre analyse |
+|---|---:|---:|---:|
+| Plat | 816 | 2,31 | 2,25 |
+| Obstacle | 243 | 2,20 | 2,11 |
+| Trot | 955 | 2,51 | 2,36 |
+
+## 4. Par version de la méthode
+
+| Version | Courses | Hasard : perte | Notre analyse : perte | Top 1 | Top 3 |
+|---|---:|---:|---:|---:|---:|
+| v1 | 2014 | 2,39 | 2,29 | 20,0 % | 47,7 % |
+
+## 5. Version 2 contre version 1, sur les mêmes courses
+
+Pas encore de course terminée calculée en version 2.
 
 ## Réserves
 
-- Les gains sont ceux de la page Equidia une fois la course terminée : simple gagnant et simple placé, pour 1 € misé.
-- Notre analyse est le pronostic en production depuis le 9 novembre au soir : ses résultats sur les courses suivantes sont dans les bilans quotidiens.
+- « Notre analyse » est recalculée à partir des seules notes du registre, avec la méthode de chaque course (v1 avant le 14 décembre 2026 à 16 h, heure de Paris ; v2 ensuite). Avant le 21 novembre, le score enregistré intégrait encore les cotes : il n'est pas repris.

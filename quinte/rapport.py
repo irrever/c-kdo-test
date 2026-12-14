@@ -1007,7 +1007,7 @@ def ajouter_fond(page):
 
 
 def _avis_html(a):
-    """Bloc « Notre avis combiné » : notre modèle en production et la logique de la presse, boîte de 6."""
+    """Bloc « Notre boîte » : le top 6 de notre modèle, avec la presse pour information."""
     if not a:
         return ""
     from math import comb
@@ -1018,14 +1018,7 @@ def _avis_html(a):
     lignes = []
     for x in a["lignes"]:
         n = x["numero"]
-        if n in a["box"]:
-            verdict = "Dans la boîte"
-        elif n in a["a_jouer"]:
-            verdict = "À jouer"
-        elif n in a["a_eviter"]:
-            verdict = "À éviter en base"
-        else:
-            verdict = "—"
+        verdict = "Dans la boîte" if n in a["box"] else "Hors boîte"
         if x["pos"] is None:
             derniere = "incident" if x["excusee"] else "—"
         else:
@@ -1035,17 +1028,15 @@ def _avis_html(a):
                       "<td>%s</td><td class='num'>%s</td><td>%s</td></tr>" % (
                           x["rang"], n, html.escape(x["nom"]), top5, html.escape(x["categorie"]), derniere, verdict))
     presse_txt = "" if a["presse_disponible"] else "<p class='note'>Pas de sélection de la presse : notre top 6 seul.</p>"
-    return ("<div class='bloc-pari'><h3>Notre avis combiné</h3>"
-            "<p class='note'>Notre modèle en production, confronté à la logique de la presse. Règles fixées à l'avance.</p>"
+    return ("<div class='bloc-pari'><h3>Notre boîte</h3>"
+            "<p class='note'>Le top 6 de notre modèle. La presse est affichée pour information : elle ne change pas la boîte.</p>"
             + presse_txt +
-            "<ul><li><b>Notre top 5 :</b> %s.</li>"
-            "<li><b>Écartés par la presse, dernière course forte :</b> %s.</li>"
-            "<li><b>Retenus par la presse, dernière course hors des 4 premières :</b> %s.</li></ul>"
+            "<ul><li><b>Notre top 5 :</b> %s.</li></ul>"
             "<p><b>Notre choix :</b> boîte de %d : %s, soit %d combinaisons.</p>"
             "<div class='wrap'><table><thead><tr><th class='num'>Rang</th><th class='num'>N°</th><th>Cheval</th>"
             "<th class='num'>Top 5</th><th>Presse</th><th class='num'>Dernière</th><th>Verdict</th></tr></thead>"
             "<tbody>%s</tbody></table></div></div>"
-            ) % (liste(a["top5"]), liste(a["a_jouer"]), liste(a["a_eviter"]), len(a["box"]), liste(a["box"]),
+            ) % (liste(a["top5"]), len(a["box"]), liste(a["box"]),
                  comb(len(a["box"]), 5), "".join(lignes))
 
 

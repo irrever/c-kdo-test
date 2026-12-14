@@ -15,23 +15,13 @@ import random
 import re
 import sys
 
-# Poids des critères (somme = 1). Musique : 25 %, les six notes Equidia : 75 %, dans leurs proportions d'avant.
-# La musique était à 40 % : choisie sur 48 courses, elle était trop grossière (voir score_musique).
-POIDS = {
-    "musique": 0.25,
-    "aptitudes": 0.1875,
-    "forme_cheval": 0.1875,
-    "chronos": 0.15,
-    "tandem": 0.075,
-    "conditions": 0.075,
-    "bruits_ecuries": 0.075,
-}
-# Netteté des probabilités (Plackett-Luce). 4 depuis le 9 novembre (8 avant) : probabilités moins tranchées.
-SENSIBILITE = 4.0
-# Part des cotes dans le pronostic : 0 depuis le 21 novembre. Notre analyse seule, sans les cotes.
-# Avant : 90 % de cotes dans le pronostic final, du 9 au 21 novembre (au trot, les cotes seules).
-COTES_POIDS = 0.0
-COTES_POIDS_TROT = 0.0
+import methodes
+
+# Méthode en vigueur : voir methodes.py (version v2 : poids appris, sans cotes, bruits_ecuries exclu).
+# POIDS = poids affichés (somme 1) ; SENSIBILITE = netteté des probabilités, softmax(SENSIBILITE × note).
+# La version 1 (poids à la main, musique à 25 %) reste dans methodes.POIDS_V1, pour l'historique.
+POIDS = methodes.POIDS_V2
+SENSIBILITE = methodes.S_V2
 SIMULATIONS = 200_000
 SEED = 20261105
 
@@ -126,15 +116,6 @@ def analyser(course):
         composantes = {"musique": m_score}
         for cle in ["aptitudes", "forme_cheval", "chronos", "tandem", "conditions", "bruits_ecuries"]:
             composantes[cle] = valeur_note(p, cle)
-        total, poids = 0.0, 0.0
-        manquants = []
-        for cle, w in POIDS.items():
-            v = composantes.get(cle)
-            if v is None:
-                manquants.append(cle)
-                v = 0.5  # donnée absente : neutre
-            total += w * v
-            poids += w
         lignes.append({
             "numero": p["num_partant"],
             "nom": p["cheval"]["nom_cheval"],
@@ -142,10 +123,14 @@ def analyser(course):
             "entraineur": (p.get("entraineur") or {}).get("nom_entraineur"),
             "musique": musique,
             "nb_courses_musique": nb,
-            "score": total / poids,
+            "score": None,
             "composantes": composantes,
-            "manquants": manquants,
+            "manquants": [cle for cle in methodes.NOTES if composantes.get(cle) is None],
         })
+    # La note dépend de toute la course (une note absente prend la moyenne des partants) : calcul après la boucle.
+    notes = methodes.score_v2([[l["composantes"].get(cle) for cle in methodes.NOTES] for l in lignes])
+    for l, note in zip(lignes, notes):
+        l["score"] = note
     # Tri déterministe : d'abord par note, puis par numéro. Ainsi le résultat ne dépend pas de l'ordre de la page.
     lignes.sort(key=lambda x: (-x["score"], x["numero"]))
     return lignes
@@ -157,70 +142,11 @@ def sans_donnees(lignes):
     return bool(lignes) and all(all(v is None for v in l["composantes"].values()) for l in lignes)
 
 
-def _score_sim(l):
-    """Score utilisé pour simuler les arrivées : la note, ou la probabilité mélangée aux cotes (échelle log)."""
-    return l.get("score_sim", l["score"])
-
-
-def cotes_de(course):
-    """Rapport du jour de chaque partant (cote de la dernière mise avant le départ), ou None si incomplet."""
-    cotes = {}
-    for p in course["partants"]:
-        if p.get("statut_part") == "NP":
-            continue
-        try:
-            v = float(((p.get("get_last_cote_off") or {}).get("rapp_evol")))
-        except (TypeError, ValueError):
-            return None
-        if v <= 0:
-            return None
-        cotes[p["num_partant"]] = v
-    return cotes
-
-
-def est_trot(discipline):
-    """Vrai pour le trot (attelé ou monté), d'après le nom de la discipline Equidia."""
-    d = (discipline or "").lower()
-    return any(m in d for m in ("attel", "mont", "trot"))
-
-
-def poids_cotes_pour(discipline):
-    """Part des cotes dans le mélange : COTES_POIDS, et les cotes seules au trot."""
-    return COTES_POIDS_TROT if est_trot(discipline) else COTES_POIDS
-
-
-def melanger_cotes(lignes, cotes, poids_cotes=COTES_POIDS):
-    """Mélange la probabilité du modèle et la probabilité implicite des cotes.
-
-    Les cotes ne servent qu'à ce mélange ; la note de chaque cheval reste celle du modèle.
-    Renvoie les lignes triées par probabilité mélangée, avec score_sim pour la simulation.
-    """
-    m = max(l["score"] for l in lignes)
-    w = {l["numero"]: math.exp(SENSIBILITE * (l["score"] - m)) for l in lignes}
-    W = sum(w.values())
-    pm = {k: w[k] / W for k in w}
-    inv = {k: 1.0 / cotes[k] for k in pm}
-    I = sum(inv.values())
-    pk = {k: inv[k] / I for k in pm}
-    pb = {k: poids_cotes * pk[k] + (1 - poids_cotes) * pm[k] for k in pm}
-    nouvelles = []
-    for l in lignes:
-        x = dict(l)
-        n = l["numero"]
-        x["proba_modele"] = pm[n]
-        x["proba_cotes"] = pk[n]
-        x["proba_melange"] = pb[n]
-        x["score_sim"] = math.log(pb[n]) / SENSIBILITE
-        nouvelles.append(x)
-    nouvelles.sort(key=lambda x: (-x["proba_melange"], x["numero"]))
-    return nouvelles
-
-
 def simuler(lignes, n=SIMULATIONS):
     """Simule des ordres d'arrivée (Plackett-Luce) et renvoie les comptages utiles."""
     rng = random.Random(SEED)
-    s0 = _score_sim(lignes[0])
-    poids = [math.exp(SENSIBILITE * (_score_sim(l) - s0)) for l in lignes]
+    s0 = lignes[0]["score"]
+    poids = [math.exp(SENSIBILITE * (l["score"] - s0)) for l in lignes]
     nums = [l["numero"] for l in lignes]
     ordres = []
     for _ in range(n):

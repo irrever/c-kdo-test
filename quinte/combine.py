@@ -1,18 +1,12 @@
 #!/usr/bin/env python3
-"""Notre avis combiné : notre modèle en production, confronté à la logique de la presse, pour un quinté.
+"""Notre boîte du quinté : notre modèle en production, avec ce que dit la presse pour information.
 
-Règles fixées à l'avance (aucune n'est ajustée sur les résultats) :
+Règles fixées à l'avance :
 - Notre classement : le modèle en production (analyse_equidia.analyser).
-- Dernière course : la première place de la musique. « Forte » si 1re, 2e ou 3e ; « excusée » si c'est un incident
-  (D, T, A, R).
-- « Retenu » : dans la boîte « Parier avec » de la presse, ou dans son pronostic à 5.
-- « À jouer » : dernière course forte, et écarté par la presse.
-- « À éviter en base » : retenu par la presse, dernière course hors des 4 premières (ou non placé), non excusée.
-- Boîte de 6 : notre top 5 (sauf « à éviter »), puis les « à jouer » par notre rang, puis le reste de notre rang.
-Sans sélection de la presse, la boîte est notre top 6.
+- Boîte de 6 : le top 6 du modèle. La presse ne la change pas : la règle « à éviter » est retirée (quinte/docs/protocole-methode.md).
+- La presse est jointe pour information : « retenu » (dans sa boîte « Parier avec » ou son pronostic à 5) et la catégorie
+  de chaque cheval. Dernière course : la première place de la musique, « excusée » si c'est un incident (D, T, A, R).
 
-Écrit quinte/journal/avis-AAAA-MM-JJ.json.
-Usage : python3 quinte/combine.py AAAA-MM-JJ   (après presse.py capturer, pour que la presse soit prise en compte)
 """
 import datetime
 import json
@@ -47,7 +41,7 @@ def categories(presse):
 
 
 def avis(lignes, presse=None, probas_top5=None):
-    """Notre avis combiné. lignes : sortie de analyse_equidia.analyser ; presse : le dictionnaire « presse » du journal."""
+    """Notre boîte. lignes : sortie de analyse_equidia.analyser ; presse : le dictionnaire « presse » du journal."""
     ordre = [int(l["numero"]) for l in lignes]
     rang = {n: i + 1 for i, n in enumerate(ordre)}
     info = {}
@@ -55,28 +49,13 @@ def avis(lignes, presse=None, probas_top5=None):
         n = int(l["numero"])
         pos, excusee = derniere_course(l.get("musique"))
         info[n] = {"numero": n, "nom": l["nom"], "rang": rang[n], "pos": pos, "excusee": excusee,
-                   "forte": pos in (1, 2, 3),
                    "top5": round(probas_top5[n], 4) if probas_top5 else None}
-    if presse is None:
-        box = ordre[:TAILLE_BOITE]
-        retenus, cat, a_jouer, a_eviter = None, {}, [], []
-    else:
-        retenus = set(presse.get("parier") or presse.get("cinq") or [])
-        cat = categories(presse)
-        a_jouer = [n for n in ordre if info[n]["forte"] and n not in retenus]
-        a_eviter = [n for n in ordre if n in retenus and info[n]["pos"] is not None
-                    and (info[n]["pos"] == 0 or info[n]["pos"] >= 4) and not info[n]["excusee"]]
-        box = [n for n in ordre[:5] if n not in a_eviter]
-        for n in a_jouer + ordre:
-            if len(box) >= TAILLE_BOITE:
-                break
-            if n not in box and n not in a_eviter:
-                box.append(n)
-        box = box[:TAILLE_BOITE]
+    box = ordre[:TAILLE_BOITE]  # le top 6 du modèle ; la presse, jointe pour information, ne la change pas
+    retenus = None if presse is None else set(presse.get("parier") or presse.get("cinq") or [])
+    cat = {} if presse is None else categories(presse)
     lignes_out = [dict(info[n], categorie=cat.get(n, "—"), retenu=(retenus is not None and n in retenus))
                   for n in ordre]
-    return {"box": box, "top5": ordre[:5], "a_jouer": a_jouer, "a_eviter": a_eviter,
-            "presse_disponible": presse is not None, "lignes": lignes_out}
+    return {"box": box, "top5": ordre[:5], "presse_disponible": presse is not None, "lignes": lignes_out}
 
 
 def enregistrer(date, r, c, lignes, presse, probas_top5, hippodrome, heure):

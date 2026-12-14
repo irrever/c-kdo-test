@@ -3,7 +3,7 @@
 
 Chaque course qui n'est pas encore partie au moment du calcul de la journée reçoit une ligne par partant :
 les données de la course (poids, corde, distance, discipline, nombre de partants), les sept notes du modèle,
-la note finale, les probabilités, et la cote si elle existe déjà. Quand la course est terminée, la place et le
+la note finale, les probabilités. Quand la course est terminée, la place et le
 statut officiel de chaque cheval sont ajoutés (NP : non-partant). Le registre sert aux analyses
 (quinte/analyse_registre.py) : le modèle et ses réglages peuvent être vérifiés sur des centaines de courses, et non
 plus sur un seul quinté par jour.
@@ -44,7 +44,7 @@ def _vide(v):
     return "" if v is None else v
 
 
-def lignes_de_course(date, r, c, course, lignes, probs, cotes, calcule_le, sans_donnees=False):
+def lignes_de_course(date, r, c, course, lignes, probs, calcule_le, sans_donnees=False):
     """Lignes du registre pour une course pas encore partie : une par partant, dans l'ordre du modèle."""
     reunion = course.get("reunion") or {}
     par_numero = {p["num_partant"]: p for p in course.get("partants", [])}
@@ -71,7 +71,6 @@ def lignes_de_course(date, r, c, course, lignes, probs, cotes, calcule_le, sans_
             "rang": rang,
             "p_victoire": round(probs["victoire"][l["numero"]], 4),
             "p_top3": round(probs["top3"][l["numero"]], 4),
-            "cote": _vide((cotes or {}).get(l["numero"])),
             "arrivee": "",
             "sans_donnees": "1" if sans_donnees else "",
         }
@@ -118,65 +117,6 @@ def marquer_sans_donnees(date, r, c, chemin=CHEMIN):
         if (x["date"], x["r"], x["c"]) == (str(date), str(r), str(c)) and x.get("sans_donnees") != "1":
             x["sans_donnees"] = "1"
             modifiees += 1
-    if modifiees:
-        _ecrire(lignes, chemin)
-    return modifiees
-
-
-def capturer_cotes(date, r, c, cotes, heure, chemin=CHEMIN):
-    """Inscrit les cotes relevées juste avant le départ d'une course (numéro -> rapport) et l'heure du relevé.
-    Chaque relevé remplace le précédent : seul compte le dernier, celui d'avant le départ."""
-    lignes = _lire(chemin)
-    modifiees = 0
-    for x in lignes:
-        if (x["date"], x["r"], x["c"]) == (str(date), str(r), str(c)):
-            numero = int(x["numero"])
-            if numero in cotes:
-                x["cote_depart"] = str(cotes[numero])
-                x["heure_cote"] = heure
-                modifiees += 1
-    if modifiees:
-        _ecrire(lignes, chemin)
-    return modifiees
-
-
-def completer_cotes(date, r, c, cotes, chemin=CHEMIN):
-    """Complète une course terminée dont aucune cote n'a été relevée avant le départ : la dernière cote de départ,
-    relue après la course, est inscrite avec heure_cote « reprise ». Une course déjà relevée n'est pas touchée.
-    Renvoie le nombre de lignes complétées."""
-    lignes = _lire(chemin)
-    de_la_course = [x for x in lignes if (x["date"], x["r"], x["c"]) == (str(date), str(r), str(c))]
-    if not de_la_course or any(x.get("cote_depart") for x in de_la_course):
-        return 0
-    completees = 0
-    for x in de_la_course:
-        numero = int(x["numero"])
-        if numero in cotes:
-            x["cote_depart"] = str(cotes[numero])
-            x["heure_cote"] = "reprise"
-            completees += 1
-    if completees:
-        _ecrire(lignes, chemin)
-    return completees
-
-
-def inscrire_rapports(date, r, c, rapports, chemin=CHEMIN):
-    """Inscrit les rapports officiels d'une course terminée, pour 1 € misé : le simple gagnant (au vainqueur) et le
-    simple placé (aux trois premiers). rapports : {"gagnant": {numero: rapport}, "place": {numero: rapport}}.
-    Renvoie le nombre de lignes modifiées."""
-    lignes = _lire(chemin)
-    modifiees = 0
-    for x in lignes:
-        if (x["date"], x["r"], x["c"]) != (str(date), str(r), str(c)):
-            continue
-        numero = int(x["numero"])
-        valeurs = {"rapport_gagnant": rapports.get("gagnant", {}).get(numero),
-                   "rapport_place": rapports.get("place", {}).get(numero)}
-        for champ, v in valeurs.items():
-            texte = "" if v is None else str(v)
-            if x.get(champ, "") != texte:
-                x[champ] = texte
-                modifiees += 1
     if modifiees:
         _ecrire(lignes, chemin)
     return modifiees
