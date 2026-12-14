@@ -1996,7 +1996,7 @@
    "heure": "18:19",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JUST BUILT",
@@ -2016,7 +2016,13 @@
     "15": "JUPITER MADRIK",
     "16": "JUMBO DES PRES"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    13,
+    4,
+    7
+   ],
    "ordre": [
     6,
     9,
@@ -2754,7 +2760,7 @@
    "heure": "18:37",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "L'ECU DALAMEDA",
