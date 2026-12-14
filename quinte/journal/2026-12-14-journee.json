@@ -4264,7 +4264,7 @@
    "heure": "22:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SCHILACHI",
@@ -4277,7 +4277,13 @@
     "8": "PEGADA SE QUEDA",
     "9": "SASSICASIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    1,
+    7,
+    5
+   ],
    "ordre": [
     3,
     6,
@@ -4820,7 +4826,7 @@
    "heure": "22:15",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HI KOLL",
@@ -4836,7 +4842,13 @@
     "11": "TIERRA DEL OLVIDO",
     "12": "FELIZ GIRL"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    12,
+    11,
+    3
+   ],
    "ordre": [
     9,
     2,
