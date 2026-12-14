@@ -2197,7 +2197,7 @@
    "heure": "19:27",
    "distance": 2825,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "JOKE DU HOUSSEL",
@@ -2214,7 +2214,13 @@
     "12": "IAGO DE SENOVILLE",
     "13": "JAZZISSIME"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    6,
+    4,
+    8,
+    13
+   ],
    "ordre": [
     9,
     6,
@@ -2867,7 +2873,7 @@
    "heure": "19:11",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LOVELY GIRL ELGE",
@@ -2881,7 +2887,13 @@
     "9": "LAST BIRTH JERSOP",
     "10": "LIBERTY BOND"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    5,
+    6,
+    8
+   ],
    "ordre": [
     2,
     5,
@@ -2956,7 +2968,7 @@
    "heure": "19:43",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 18,
    "noms": {
     "1": "MIDWAY D'OYSE",
