@@ -59,3 +59,40 @@ class TestOutils(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestVersionsDuPronostic(unittest.TestCase):
+    """Une page déjà publiée se rend avec la version qui a calculé son pronostic."""
+
+    def _course(self):
+        import analyse_equidia as ae  # noqa: F401  (le module est chargé par les autres tests)
+        notes = [{"aptitudes": 0.8, "chronos": 0.4}, {"aptitudes": 0.3, "forme_cheval": 0.9}, {}]
+        return {"discipline": "Attelé", "partants": [
+            {"num_partant": i + 1, "statut_part": "P", "cheval": {"nom_cheval": "C%d" % (i + 1)},
+             "interne_note_partant": n} for i, n in enumerate(notes)]}
+
+    def test_v1_suit_la_formule_de_production(self):
+        import analyse_equidia as ae
+        lignes = ae.analyser(self._course(), "v1")
+        attendu = methodes.score_v1([[l["composantes"].get(c) for c in methodes.NOTES] for l in lignes])
+        for l, s in zip(lignes, attendu):
+            self.assertAlmostEqual(l["score"], s)
+
+    def test_v2_par_defaut(self):
+        import analyse_equidia as ae
+        lignes = ae.analyser(self._course())
+        attendu = methodes.score_v2([[l["composantes"].get(c) for c in methodes.NOTES] for l in lignes])
+        for l, s in zip(lignes, attendu):
+            self.assertAlmostEqual(l["score"], s)
+
+    def test_version_du_pronostic_fige(self):
+        import rapport
+        self.assertEqual(rapport._version_du_pronostic(None), methodes.VERSION)
+        figé_v1 = {"chevaux": [{"numero": 1}], "modele": {"sensibilite_K": 4.0}}
+        self.assertEqual(rapport._version_du_pronostic(figé_v1), "v1")
+        figé_v2 = {"chevaux": [{"numero": 1}], "modele": {"version": "v2"}}
+        self.assertEqual(rapport._version_du_pronostic(figé_v2), "v2")
+
+    def test_poids_de_chaque_version(self):
+        self.assertEqual(methodes.poids_de("v1"), methodes.POIDS_V1)
+        self.assertEqual(methodes.poids_de("v2"), methodes.POIDS_V2)

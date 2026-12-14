@@ -17,6 +17,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analyse_equidia as ae  # noqa: E402
+import methodes  # noqa: E402
 
 GABARIT = r"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
@@ -1006,10 +1007,57 @@ def ajouter_fond(page):
                         "<div class='onglets' role='tablist'>", 1)
 
 
-def _avis_html(a):
-    """Bloc « Notre boîte » : le top 6 de notre modèle, avec la presse pour information."""
+def _avis_html_historique(a):
+    """Bloc d'avant la version 2, pour les avis déjà publiés : « à jouer » et « à éviter » sont affichés tels qu'ils étaient."""
     if not a:
         return ""
+    from math import comb
+
+    def liste(ns):
+        return " · ".join(str(n) for n in ns) if ns else "aucun"
+
+    lignes = []
+    for x in a["lignes"]:
+        n = x["numero"]
+        if n in a["box"]:
+            verdict = "Dans la boîte"
+        elif n in a["a_jouer"]:
+            verdict = "À jouer"
+        elif n in a["a_eviter"]:
+            verdict = "À éviter en base"
+        else:
+            verdict = "—"
+        if x["pos"] is None:
+            derniere = "incident" if x["excusee"] else "—"
+        else:
+            derniere = "np" if x["pos"] == 0 else str(x["pos"])
+        top5 = "%d %%" % round(100 * x["top5"]) if x["top5"] is not None else "—"
+        lignes.append("<tr><td class='num'>%d</td><td class='num'>%d</td><td>%s</td><td class='num'>%s</td>"
+                      "<td>%s</td><td class='num'>%s</td><td>%s</td></tr>" % (
+                          x["rang"], n, html.escape(x["nom"]), top5, html.escape(x["categorie"]), derniere, verdict))
+    presse_txt = "" if a["presse_disponible"] else "<p class='note'>Pas de sélection de la presse : notre top 6 seul.</p>"
+    return ("<div class='bloc-pari'><h3>Notre avis combiné</h3>"
+            "<p class='note'>Notre modèle en production, confronté à la logique de la presse. Règles fixées à l'avance.</p>"
+            + presse_txt +
+            "<ul><li><b>Notre top 5 :</b> %s.</li>"
+            "<li><b>Écartés par la presse, dernière course forte :</b> %s.</li>"
+            "<li><b>Retenus par la presse, dernière course hors des 4 premières :</b> %s.</li></ul>"
+            "<p><b>Notre choix :</b> boîte de %d : %s, soit %d combinaisons.</p>"
+            "<div class='wrap'><table><thead><tr><th class='num'>Rang</th><th class='num'>N°</th><th>Cheval</th>"
+            "<th class='num'>Top 5</th><th>Presse</th><th class='num'>Dernière</th><th>Verdict</th></tr></thead>"
+            "<tbody>%s</tbody></table></div></div>"
+            ) % (liste(a["top5"]), liste(a["a_jouer"]), liste(a["a_eviter"]), len(a["box"]), liste(a["box"]),
+                 comb(len(a["box"]), 5), "".join(lignes))
+
+
+
+def _avis_html(a):
+    """Bloc « Notre boîte » : le top 6 de notre modèle, avec la presse pour information.
+    Les avis publiés avant la version 2 gardent leur ancien affichage : leur page ne doit pas changer."""
+    if not a:
+        return ""
+    if "a_eviter" in a:
+        return _avis_html_historique(a)
     from math import comb
 
     def liste(ns):
@@ -1090,14 +1138,17 @@ def _jeux_simples_html(jeux):
     return "<ul class='jeux'>%s</ul>" % lignes
 
 
-def _methode_html():
-    """Explication du modèle, avec ses poids et sa sensibilité, telle qu'elle est en production."""
+def _methode_html(version=None):
+    """Explication du modèle, avec ses poids et sa sensibilité, telle qu'elle a été appliquée au pronostic affiché."""
+    version = version or methodes.VERSION
     poids = "".join("<li><b>%s</b> : %s %%</li>" % (
-        html.escape(LIBELLES.get(k, k)), ("%g" % (100 * v)).replace(".", ",")) for k, v in ae.POIDS.items())
+        html.escape(LIBELLES.get(k, k)), ("%g" % (100 * v)).replace(".", ",")) for k, v in methodes.poids_de(version).items())
+    absente = ("Une donnée absente compte pour la moyenne neutre (0,5)." if version == "v1"
+               else "Une donnée absente prend la moyenne des partants de la course.")
     return ("<p>Le modèle note chaque cheval de 0 à 100, à partir de sept critères. Voici leur poids :</p>"
             "<ul>%s</ul>"
             "<ol class='etapes'>"
-            "<li>La note est une moyenne pondérée. Une donnée absente compte pour la moyenne neutre (0,5).</li>"
+            "<li>La note est une moyenne pondérée. %s</li>"
             "<li>Simulation de 200 000 arrivées : à chaque tirage, le cheval le mieux noté a le plus de chances de "
             "passer en premier, les autres suivent selon leur note (sensibilité %s).</li>"
             "<li>Chances : part des simulations où chaque cheval gagne, finit dans les trois premiers ou dans les "
@@ -1111,7 +1162,7 @@ def _methode_html():
             "<p class='note'><b>Ce qui n'est pas pris en compte</b> : la taille du peloton, le déferrage, le changement "
             "de driver, l'avis de l'entraîneur et le classement ELO de Turfin, faute de les avoir validés.</p>"
             "<p class='note'>%s</p>") % (
-                "".join(poids), ("%g" % ae.SENSIBILITE), _suivi_reel_html())
+                "".join(poids), absente, ("%g" % methodes.sensibilite(version)), _suivi_reel_html())
 
 
 def _resume_final_html(final):
@@ -1156,14 +1207,24 @@ def _libelle_pronostic(course, avec_cotes=False, fige_le=None):
     return "Pronostic figé le jour même à %s" % paris.strftime("%H h %M")
 
 
+def _version_du_pronostic(soir):
+    """Version de la méthode qui a calculé le pronostic affiché. Une page déjà publiée se rend avec cette version,
+    pour rester identique : la version 1 n'écrivait pas sa marque dans le journal. Sans pronostic figé, c'est la
+    méthode courante."""
+    if not (soir and soir.get("chevaux")):
+        return methodes.VERSION
+    return (soir.get("modele") or {}).get("version", "v1")
+
+
 def generer(chemin_page, avec_cotes=False, journee=None, fige_le=None, vigilance=None, modele=None, avis=None,
             soir=None, final=None):
     """Page du quinté. Le pronostic affiché est celui du soir, figé : sans journal, il est calculé à partir de la page
     de la course. Les cotes n'entrent plus dans la page : avec_cotes, vigilance et modele sont acceptés pour
     compatibilité et ignorés. final : pronostic final historique (ancienne méthode), s'il existe."""
     course = ae.charger_etat(chemin_page)
-    lignes_live = ae.analyser(course)
-    ordres = ae.simuler(lignes_live)
+    version = _version_du_pronostic(soir)
+    lignes_live = ae.analyser(course, version)
+    ordres = ae.simuler(lignes_live, sensibilite=methodes.sensibilite(version))
     prob_live = ae.probabilites(ordres, lignes_live)
     combis_live = ae.combinaisons_en_box(ordres, lignes_live)
     par_numero = {p["num_partant"]: p for p in course["partants"]}
@@ -1257,7 +1318,7 @@ def generer(chemin_page, avec_cotes=False, journee=None, fige_le=None, vigilance
          _distinction(lignes, prob), _profil_course(course, lignes, par_numero),
          ("<details class='card'><summary>Avis combiné : presse et notre modèle</summary>%s</details>" % _avis_html(avis))
          if avis else "",
-         _methode_html(), _statistiques_chevaux(course, lignes))
+         _methode_html(version), _statistiques_chevaux(course, lignes))
 
     onglets = ("<button type='button' role='tab' data-cible='pronostic' aria-selected='true'>Pronostic</button>"
                "<button type='button' role='tab' data-cible='resultat' aria-selected='false'>Résultat</button>")

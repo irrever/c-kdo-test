@@ -205,6 +205,11 @@ S_V2 = sum(BETA_V2.values())                     # sensibilité des probabilité
 POIDS_V2 = {k: v / S_V2 for k, v in BETA_V2.items()}   # poids affichés, somme 1
 
 
+def poids_de(version):
+    """Poids affichés de la version donnée (v1 ou v2)."""
+    return POIDS_V2 if version == "v2" else POIDS_V1
+
+
 def score_v2(rows):
     """Note de chaque partant, entre 0 et 1 : moyenne des notes pondérée par POIDS_V2.
 

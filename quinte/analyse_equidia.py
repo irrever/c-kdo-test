@@ -106,7 +106,10 @@ def valeur_note(partant, cle):
     return None if v is None else float(v)
 
 
-def analyser(course):
+def analyser(course, version=None):
+    """Lignes du modèle, de la meilleure note à la moins bonne. version : « v1 » ou « v2 » (par défaut, la méthode
+    courante). Une page déjà publiée se rend avec la version qui a calculé son pronostic, pour rester identique."""
+    version = version or methodes.VERSION
     lignes = []
     for p in course["partants"]:
         if p.get("statut_part") == "NP":
@@ -127,8 +130,9 @@ def analyser(course):
             "composantes": composantes,
             "manquants": [cle for cle in methodes.NOTES if composantes.get(cle) is None],
         })
-    # La note dépend de toute la course (une note absente prend la moyenne des partants) : calcul après la boucle.
-    notes = methodes.score_v2([[l["composantes"].get(cle) for cle in methodes.NOTES] for l in lignes])
+    # Calcul après la boucle. Version 2 : une note absente prend la moyenne des partants. Version 1 : elle compte 0,5.
+    rows = [[l["composantes"].get(cle) for cle in methodes.NOTES] for l in lignes]
+    notes = methodes.score_v1(rows) if version == "v1" else methodes.score_v2(rows)
     for l, note in zip(lignes, notes):
         l["score"] = note
     # Tri déterministe : d'abord par note, puis par numéro. Ainsi le résultat ne dépend pas de l'ordre de la page.
@@ -142,11 +146,13 @@ def sans_donnees(lignes):
     return bool(lignes) and all(all(v is None for v in l["composantes"].values()) for l in lignes)
 
 
-def simuler(lignes, n=SIMULATIONS):
-    """Simule des ordres d'arrivée (Plackett-Luce) et renvoie les comptages utiles."""
+def simuler(lignes, n=SIMULATIONS, sensibilite=None):
+    """Simule des ordres d'arrivée (Plackett-Luce) et renvoie les comptages utiles. sensibilite : netteté des
+    probabilités de la version du pronostic (par défaut, la version courante)."""
+    k = SENSIBILITE if sensibilite is None else sensibilite
     rng = random.Random(SEED)
     s0 = lignes[0]["score"]
-    poids = [math.exp(SENSIBILITE * (l["score"] - s0)) for l in lignes]
+    poids = [math.exp(k * (l["score"] - s0)) for l in lignes]
     nums = [l["numero"] for l in lignes]
     ordres = []
     for _ in range(n):
