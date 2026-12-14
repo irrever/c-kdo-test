@@ -2097,7 +2097,7 @@
    "heure": "18:54",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "ISCO DE WATOU",
@@ -2116,7 +2116,13 @@
     "14": "KRAKEN CASTELETS",
     "15": "JEUNE AMI"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    6,
+    12,
+    4,
+    5
+   ],
    "ordre": [
     13,
     12,
@@ -2760,7 +2766,7 @@
    "heure": "18:37",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "L'ECU DALAMEDA",
@@ -2780,7 +2786,13 @@
     "15": "LEXO JELOCA",
     "16": "LANDEVY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    8,
+    4,
+    3
+   ],
    "ordre": [
     8,
     7,
@@ -2855,7 +2867,7 @@
    "heure": "19:11",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "LOVELY GIRL ELGE",
