@@ -1696,7 +1696,7 @@
    "heure": "16:34",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MALICE DU CHATAULT",
@@ -1714,7 +1714,13 @@
     "13": "MERVEILLE BOKO",
     "14": "MAIN ABSOLUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    10,
+    3,
+    9,
+    5
+   ],
    "ordre": [
     10,
     5,
@@ -1789,7 +1795,7 @@
    "heure": "17:09",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "LIO RENKA",
@@ -2444,7 +2450,7 @@
    "heure": "16:52",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "KIROMAN",
@@ -2458,7 +2464,13 @@
     "9": "KRISTAL DREAM",
     "10": "KING DRY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    10,
+    7,
+    9,
+    1
+   ],
    "ordre": [
     9,
     3,
