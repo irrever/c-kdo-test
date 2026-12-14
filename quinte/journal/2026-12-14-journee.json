@@ -595,7 +595,7 @@
    "heure": "15:05",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MA MOME",
@@ -615,7 +615,13 @@
     "15": "MISTER GAN",
     "16": "LORD ASRIEL D ALME"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    16,
+    8,
+    15,
+    3
+   ],
    "ordre": [
     13,
     16,
@@ -690,7 +696,7 @@
    "heure": "15:40",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "2": "LE ROCKEUR",
@@ -1475,7 +1481,7 @@
    "heure": "15:22",
    "distance": 2950,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KRISTO DE JUPILLES",
@@ -1495,7 +1501,13 @@
     "15": "LEONCE DU CLOS",
     "16": "LOVE'S SECRET"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    16,
+    7,
+    9,
+    8
+   ],
    "ordre": [
     14,
     13,
@@ -3741,7 +3753,7 @@
    "heure": "15:00",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LANTANA DE HOUELLE",
@@ -3760,7 +3772,13 @@
     "14": "LUPIN LA GARETTE",
     "15": "LARINA DE LA MOIRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    15,
+    14,
+    7,
+    5
+   ],
    "ordre": [
     14,
     7,
@@ -3835,7 +3853,7 @@
    "heure": "15:30",
    "distance": 3000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "KEVISE BECO",
