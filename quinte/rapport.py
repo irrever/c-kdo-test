@@ -247,6 +247,55 @@ HIPPODROMES = {
 }
 
 
+# Météo relevée une fois par jour et par hippodrome (journal/meteo.json). Si l'API ne répond pas (panne, quota
+# dépassé), la page reprend ce dernier relevé au lieu de perdre sa météo.
+METEO_FICHIER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "journal", "meteo.json")
+AUCUNE_METEO = "Météo non disponible pour cet hippodrome."
+
+
+class MeteoIndisponible(Exception):
+    """L'API météo n'a pas répondu (panne, quota dépassé)."""
+
+
+def _meteo_releve(cle):
+    """Dernier texte météo relevé pour cette clé (jour|hippodrome), ou None."""
+    try:
+        with open(METEO_FICHIER, encoding="utf-8") as f:
+            return json.load(f).get(cle)
+    except (OSError, ValueError):
+        return None
+
+
+def _meteo_enregistrer(cle, texte):
+    """Garde le texte météo relevé pour cette clé ; un relevé plus récent le remplace."""
+    try:
+        with open(METEO_FICHIER, encoding="utf-8") as f:
+            donnees = json.load(f)
+    except (OSError, ValueError):
+        donnees = {}
+    donnees[cle] = texte
+    with open(METEO_FICHIER, "w", encoding="utf-8") as f:
+        json.dump(donnees, f, ensure_ascii=False, indent=1, sort_keys=True)
+
+
+def _texte_meteo(hippodrome, date):
+    """Texte de la ligne « Météo et terrain » : le relevé du jour, ou le dernier relevé si l'API ne répond pas."""
+    cle = "%s|%s" % (date, (hippodrome or "").upper())
+    try:
+        meteo = _meteo_course(hippodrome, date)
+    except MeteoIndisponible:
+        return _meteo_releve(cle) or AUCUNE_METEO
+    if not meteo:
+        return AUCUNE_METEO
+    texte = ("Pluie : %.1f mm sur 7 jours, %.1f mm sur 48 h, %.1f mm prévus le jour de la course. "
+             "Vent max : %s km/h. Température moyenne : %s °C. Terrain estimé : %s (estimation à partir de la pluie, "
+             "non validée ; l'état officiel de la piste n'est pas accessible)." % (
+                 meteo["pluie_7j"], meteo["pluie_48h"], meteo["pluie_jour"],
+                 meteo["vent_max"], meteo["temp"], meteo["terrain"]))
+    _meteo_enregistrer(cle, texte)
+    return texte
+
+
 def _meteo_course(hippodrome, date):
     """Pluie, vent, température et terrain probable, à partir de la prévision Open-Meteo."""
     import json
@@ -261,8 +310,8 @@ def _meteo_course(hippodrome, date):
     try:
         with urllib.request.urlopen(url, timeout=30) as r:
             d = json.loads(r.read().decode("utf-8"))
-    except Exception:
-        return None
+    except Exception as e:
+        raise MeteoIndisponible(str(e))
     h = d["hourly"]
     temps = list(zip(h["time"], h["precipitation"], h["temperature_2m"], h["wind_speed_10m"]))
     jour = [x for x in temps if x[0].startswith(date)]
@@ -324,15 +373,8 @@ def _profil_course(course, lignes, par_numero):
         faits.append(("Corde", "Départs extérieurs (à partir de la place %d) : %s. Affiché, non pris en compte." % (
             max(1, int(0.7 * n)), ", ".join("n°%d" % x for x in exterieures) or "aucun"), "mesuré"))
 
-    meteo = _meteo_course(course["reunion"]["hippodrome"]["name"], course["reunion"]["date_reunion"])
-    if meteo:
-        faits.append(("Météo et terrain", "Pluie : %.1f mm sur 7 jours, %.1f mm sur 48 h, %.1f mm prévus le jour de la course. "
-                      "Vent max : %s km/h. Température moyenne : %s °C. Terrain estimé : %s (estimation à partir de la pluie, "
-                      "non validée ; l'état officiel de la piste n'est pas accessible)." % (
-                          meteo["pluie_7j"], meteo["pluie_48h"], meteo["pluie_jour"],
-                          meteo["vent_max"], meteo["temp"], meteo["terrain"]), "contexte"))
-    else:
-        faits.append(("Météo et terrain", "Météo non disponible pour cet hippodrome.", "contexte"))
+    faits.append(("Météo et terrain", _texte_meteo(course["reunion"]["hippodrome"]["name"],
+                                                    course["reunion"]["date_reunion"]), "contexte"))
 
     elo = _charger_elo_trot_attele()
     monte = []
