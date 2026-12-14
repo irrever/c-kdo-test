@@ -2394,7 +2394,7 @@
    "heure": "20:31",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "GYPSIE MAGIQUE",
@@ -2411,7 +2411,13 @@
     "12": "HASHTAG DU LION",
     "13": "ICARE DU DOUET"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    7,
+    1,
+    8
+   ],
    "ordre": [
     6,
     2,
@@ -3172,7 +3178,7 @@
    "heure": "20:47",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NAVIGO GARENNES",
@@ -3186,7 +3192,13 @@
     "9": "NOTHING GEKA",
     "10": "NARUTO WILLIAMS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    8,
+    7,
+    9
+   ],
    "ordre": [
     1,
     5,
@@ -4056,7 +4068,7 @@
    "heure": "21:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "SOMOS DE BETYALA",
