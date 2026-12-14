@@ -4168,7 +4168,7 @@
    "heure": "21:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "PUISSANT ROI",
@@ -4183,7 +4183,13 @@
     "10": "WUALALA",
     "11": "HEART FRIENDS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    6,
+    9,
+    4
+   ],
    "ordre": [
     6,
     5,
@@ -4258,7 +4264,7 @@
    "heure": "22:00",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "SCHILACHI",
@@ -4720,7 +4726,7 @@
    "heure": "21:45",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ORGULLO",
@@ -4733,7 +4739,13 @@
     "8": "CHUCARO HAPPY",
     "9": "TIEMPO REAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    5,
+    7,
+    3
+   ],
    "ordre": [
     1,
     3,
