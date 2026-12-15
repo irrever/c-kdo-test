@@ -2786,7 +2786,7 @@
    "heure": "18:38",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DEFI",
@@ -2799,7 +2799,13 @@
     "8": "FOX DANCE",
     "9": "URSULITE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    1,
+    9,
+    4
+   ],
    "ordre": [
     2,
     6,
@@ -2874,7 +2880,7 @@
    "heure": "19:11",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "ROCK'N LOVE",
@@ -3318,7 +3324,7 @@
    "heure": "18:55",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "KALOU DE LODEON",
@@ -3336,7 +3342,13 @@
     "13": "HERVOR JENILOU",
     "14": "JOVIAL DE ROCK"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    9,
+    10,
+    11
+   ],
    "ordre": [
     8,
     11,
