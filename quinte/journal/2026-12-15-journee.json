@@ -2395,7 +2395,7 @@
    "heure": "17:45",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MILLESIME PIYA",
@@ -2413,7 +2413,13 @@
     "13": "MIKADO",
     "14": "MONOGAME"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    10,
+    7,
+    11,
+    6
+   ],
    "ordre": [
     11,
     8,
@@ -2677,7 +2683,7 @@
    "heure": "18:02",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "COTE D'OR",
