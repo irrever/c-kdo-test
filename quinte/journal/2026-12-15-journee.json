@@ -4029,7 +4029,7 @@
    "heure": "22:39",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MOHAWK RIVER",
@@ -4043,7 +4043,13 @@
     "9": "PITBULL SONATA",
     "10": "SISTER PAVILLON"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    9,
+    6,
+    5,
+    8
+   ],
    "ordre": [
     7,
     4,
