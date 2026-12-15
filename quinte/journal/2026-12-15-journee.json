@@ -773,7 +773,7 @@
    "heure": "10:56",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MIRACLE SS",
@@ -790,7 +790,13 @@
     "12": "MAGGIE DURAN",
     "13": "LIO D'ESCANDOL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    9,
+    7,
+    10,
+    5
+   ],
    "ordre": [
     9,
     10,
@@ -1045,7 +1051,7 @@
    "heure": "11:12",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 18,
    "noms": {
     "1": "MIRA D'HAVAROCHE",
