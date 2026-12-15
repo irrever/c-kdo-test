@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-16",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-16/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-15T22:02:52+00:00",
+  "presse": {
+    "parier": [
+      9,
+      3,
+      4,
+      5,
+      12,
+      14,
+      13,
+      6
+    ],
+    "cinq": null,
+    "bases": [
+      9,
+      3,
+      4,
+      5
+    ],
+    "outsiders": [
+      8,
+      7,
+      10,
+      2,
+      1
+    ],
+    "belles": [
+      12,
+      14,
+      13,
+      6
+    ],
+    "delaisses": [
+      11
+    ]
+  },
+  "notre": [
+    {
+      "numero": 9,
+      "nom": "JIZOU D'ETANG",
+      "score": 0.8513,
+      "rang": 1,
+      "p_victoire": 0.204,
+      "p_top5": 0.7656
+    },
+    {
+      "numero": 12,
+      "nom": "HOMARD LAND",
+      "score": 0.77,
+      "rang": 2,
+      "p_victoire": 0.1407,
+      "p_top5": 0.6356
+    },
+    {
+      "numero": 5,
+      "nom": "INTREPIDE DES BOIS",
+      "score": 0.7591,
+      "rang": 3,
+      "p_victoire": 0.134,
+      "p_top5": 0.6155
+    },
+    {
+      "numero": 4,
+      "nom": "JUST DU CHATELET",
+      "score": 0.6755,
+      "rang": 4,
+      "p_victoire": 0.0898,
+      "p_top5": 0.4746
+    },
+    {
+      "numero": 14,
+      "nom": "IDYLLE EXPRESS",
+      "score": 0.6381,
+      "rang": 5,
+      "p_victoire": 0.0756,
+      "p_top5": 0.4157
+    },
+    {
+      "numero": 7,
+      "nom": "IRISH NICE ELGE",
+      "score": 0.6262,
+      "rang": 6,
+      "p_victoire": 0.0726,
+      "p_top5": 0.3965
+    },
+    {
+      "numero": 13,
+      "nom": "IBIZA BELLA",
+      "score": 0.5811,
+      "rang": 7,
+      "p_victoire": 0.0589,
+      "p_top5": 0.3349
+    },
+    {
+      "numero": 3,
+      "nom": "JANKO HAUFOR",
+      "score": 0.5641,
+      "rang": 8,
+      "p_victoire": 0.0545,
+      "p_top5": 0.3137
+    },
+    {
+      "numero": 10,
+      "nom": "JE REVE DU BOIS",
+      "score": 0.5201,
+      "rang": 9,
+      "p_victoire": 0.0447,
+      "p_top5": 0.2654
+    },
+    {
+      "numero": 8,
+      "nom": "JONGLEUSE DE LUNE",
+      "score": 0.4522,
+      "rang": 10,
+      "p_victoire": 0.0326,
+      "p_top5": 0.1986
+    },
+    {
+      "numero": 1,
+      "nom": "HELIOS D'ELA",
+      "score": 0.4275,
+      "rang": 11,
+      "p_victoire": 0.0279,
+      "p_top5": 0.1764
+    },
+    {
+      "numero": 11,
+      "nom": "IRON DU GERS",
+      "score": 0.4173,
+      "rang": 12,
+      "p_victoire": 0.0273,
+      "p_top5": 0.1708
+    },
+    {
+      "numero": 6,
+      "nom": "IVRIG VIKING",
+      "score": 0.4162,
+      "rang": 13,
+      "p_victoire": 0.0268,
+      "p_top5": 0.1691
+    },
+    {
+      "numero": 2,
+      "nom": "HALL BLACK MESS",
+      "score": 0.208,
+      "rang": 14,
+      "p_victoire": 0.0105,
+      "p_top5": 0.0675
+    }
+  ]
+}

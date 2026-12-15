@@ -1,0 +1,166 @@
+{
+  "box": [
+    9,
+    12,
+    5,
+    4,
+    14,
+    7
+  ],
+  "top5": [
+    9,
+    12,
+    5,
+    4,
+    14
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 9,
+      "nom": "JIZOU D'ETANG",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.7656,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "HOMARD LAND",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.6356,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "INTREPIDE DES BOIS",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.6155,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "JUST DU CHATELET",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4746,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "IDYLLE EXPRESS",
+      "rang": 5,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.4157,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "IRISH NICE ELGE",
+      "rang": 6,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.3965,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "IBIZA BELLA",
+      "rang": 7,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.3349,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "JANKO HAUFOR",
+      "rang": 8,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3137,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "JE REVE DU BOIS",
+      "rang": 9,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2654,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "JONGLEUSE DE LUNE",
+      "rang": 10,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1986,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "HELIOS D'ELA",
+      "rang": 11,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.1764,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "IRON DU GERS",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1708,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "IVRIG VIKING",
+      "rang": 13,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.1691,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "HALL BLACK MESS",
+      "rang": 14,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.0675,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-16",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-15T22:02:55+00:00"
+}

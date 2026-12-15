@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-16",
+ "retroactif": false,
+ "fige_le": "2026-12-15T22:02:59",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 9,
+   "nom": "JIZOU D'ETANG",
+   "score": 0.8512737876502567,
+   "p_victoire": 0.204045,
+   "p_top3": 0.53539,
+   "p_top5": 0.765615
+  },
+  {
+   "numero": 12,
+   "nom": "HOMARD LAND",
+   "score": 0.7699605179584401,
+   "p_victoire": 0.140745,
+   "p_top3": 0.40519,
+   "p_top5": 0.635625
+  },
+  {
+   "numero": 5,
+   "nom": "INTREPIDE DES BOIS",
+   "score": 0.7591159098307221,
+   "p_victoire": 0.133955,
+   "p_top3": 0.38897,
+   "p_top5": 0.615505
+  },
+  {
+   "numero": 4,
+   "nom": "JUST DU CHATELET",
+   "score": 0.6754951890892226,
+   "p_victoire": 0.08978,
+   "p_top3": 0.278985,
+   "p_top5": 0.4746
+  },
+  {
+   "numero": 14,
+   "nom": "IDYLLE EXPRESS",
+   "score": 0.6381180960038548,
+   "p_victoire": 0.075645,
+   "p_top3": 0.23814,
+   "p_top5": 0.415715
+  },
+  {
+   "numero": 7,
+   "nom": "IRISH NICE ELGE",
+   "score": 0.6261926800158429,
+   "p_victoire": 0.072595,
+   "p_top3": 0.22868,
+   "p_top5": 0.396505
+  },
+  {
+   "numero": 13,
+   "nom": "IBIZA BELLA",
+   "score": 0.5811039160495165,
+   "p_victoire": 0.05888,
+   "p_top3": 0.187415,
+   "p_top5": 0.33492
+  },
+  {
+   "numero": 3,
+   "nom": "JANKO HAUFOR",
+   "score": 0.5640566873259563,
+   "p_victoire": 0.054525,
+   "p_top3": 0.175035,
+   "p_top5": 0.313725
+  },
+  {
+   "numero": 10,
+   "nom": "JE REVE DU BOIS",
+   "score": 0.5201010453134823,
+   "p_victoire": 0.044745,
+   "p_top3": 0.14567,
+   "p_top5": 0.265425
+  },
+  {
+   "numero": 8,
+   "nom": "JONGLEUSE DE LUNE",
+   "score": 0.4522167940313534,
+   "p_victoire": 0.032575,
+   "p_top3": 0.10699,
+   "p_top5": 0.19855
+  },
+  {
+   "numero": 1,
+   "nom": "HELIOS D'ELA",
+   "score": 0.4274595583038605,
+   "p_victoire": 0.02789,
+   "p_top3": 0.094355,
+   "p_top5": 0.17643
+  },
+  {
+   "numero": 11,
+   "nom": "IRON DU GERS",
+   "score": 0.4173142077484276,
+   "p_victoire": 0.027305,
+   "p_top3": 0.090385,
+   "p_top5": 0.17079
+  },
+  {
+   "numero": 6,
+   "nom": "IVRIG VIKING",
+   "score": 0.4162028219102836,
+   "p_victoire": 0.026785,
+   "p_top3": 0.089625,
+   "p_top5": 0.16908
+  },
+  {
+   "numero": 2,
+   "nom": "HALL BLACK MESS",
+   "score": 0.20804373928229508,
+   "p_victoire": 0.01053,
+   "p_top3": 0.03517,
+   "p_top5": 0.067515
+  }
+ ],
+ "ordre_predit": [
+  9,
+  12,
+  5,
+  4,
+  14
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     9,
+     12,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.04056,
+    "par_combinaison": 0.04056
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.10658,
+    "par_combinaison": 0.026645
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.18898,
+    "par_combinaison": 0.018898
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.294975,
+    "par_combinaison": 0.01474875
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.02422,
+    "par_combinaison": 0.02422
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.07427,
+    "par_combinaison": 0.014854000000000001
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.15649,
+    "par_combinaison": 0.010432666666666666
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7,
+     13
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.255145,
+    "par_combinaison": 0.007289857142857143
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01748,
+    "par_combinaison": 0.01748
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.06489,
+    "par_combinaison": 0.010815
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7,
+     13
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.141865,
+    "par_combinaison": 0.00675547619047619
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7,
+     13,
+     3
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.25353,
+    "par_combinaison": 0.004527321428571428
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     9,
+     12,
+     5,
+     4,
+     14,
+     7,
+     13,
+     3,
+     10
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.38406,
+    "par_combinaison": 0.003048095238095238
+   }
+  ]
+ }
+}
