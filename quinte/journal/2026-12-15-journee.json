@@ -293,7 +293,7 @@
    "heure": "14:30",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "KORKISS",
@@ -307,7 +307,13 @@
     "9": "DAREIOS",
     "10": "MOMENT OPPORTUN"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    5,
+    9,
+    2
+   ],
    "ordre": [
     1,
     2,
@@ -1684,7 +1690,7 @@
    "heure": "14:31",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "KASTEL LOVE",
@@ -1773,7 +1779,7 @@
    "heure": "14:12",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "OSCAR DE VILLODON",
@@ -1787,7 +1793,13 @@
     "9": "OREGON TRAIL",
     "10": "OTHAN DE GODREL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    7,
+    4,
+    5
+   ],
    "ordre": [
     8,
     3,
