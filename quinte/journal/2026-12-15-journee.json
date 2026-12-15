@@ -2298,7 +2298,7 @@
    "heure": "17:08",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOXUS JIEL",
@@ -2314,7 +2314,13 @@
     "11": "NEW BOOST",
     "12": "NEW SPIRIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    7,
+    3,
+    11
+   ],
    "ordre": [
     8,
     9,
@@ -2574,7 +2580,7 @@
    "heure": "17:25",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "IRBIS",
@@ -2590,7 +2596,13 @@
     "11": "BELVEDERE PALACE",
     "12": "STUNNING ANGEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    11,
+    12,
+    9,
+    2
+   ],
    "ordre": [
     3,
     7,
