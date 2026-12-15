@@ -3165,7 +3165,7 @@
    "heure": "20:47",
    "distance": 2600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "CAPMAN FAL",
@@ -3178,7 +3178,13 @@
     "8": "MAX VERST",
     "9": "SUPER QUARTZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    8,
+    1,
+    6
+   ],
    "ordre": [
     1,
     5,
@@ -3641,7 +3647,7 @@
    "heure": "20:31",
    "distance": 2840,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LEADER DE VAUVILLE",
@@ -3656,7 +3662,13 @@
     "10": "LA SAGA DARLING",
     "11": "KISMIE JOKE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    3,
+    7,
+    1
+   ],
    "ordre": [
     10,
     8,
@@ -3731,7 +3743,7 @@
    "heure": "21:03",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "HILLSBOROUGH",
