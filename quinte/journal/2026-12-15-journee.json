@@ -425,7 +425,7 @@
    "heure": "15:40",
    "distance": 4000,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "IRADIUS",
@@ -446,7 +446,13 @@
     "16": "TAFEDNEY",
     "17": "DEMON VERT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    7,
+    6,
+    15
+   ],
    "ordre": [
     7,
     3,
@@ -2083,7 +2089,7 @@
    "heure": "15:57",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "KRONOS CAMP",
