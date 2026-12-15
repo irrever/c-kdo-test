@@ -10,7 +10,7 @@
    "heure": "12:34",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOAH TAHOE",
@@ -26,7 +26,13 @@
     "11": "NEZ A NEZ",
     "12": "NOBLESSE DE COEUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    6,
+    9,
+    4
+   ],
    "ordre": [
     1,
     5,
@@ -101,7 +107,7 @@
    "heure": "13:09",
    "distance": 5600,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "live",
    "partants": 7,
    "noms": {
     "1": "KOUROUKOUKOU",
@@ -1366,7 +1372,7 @@
    "heure": "12:51",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "JOSS D'ATTAQUE",
@@ -1388,7 +1394,13 @@
     "17": "JEUNE ORANGE COTON",
     "18": "I AM PHYT'S"
    },
-   "arrivee": [],
+   "arrivee": [
+    17,
+    12,
+    10,
+    15,
+    14
+   ],
    "ordre": [
     16,
     11,
