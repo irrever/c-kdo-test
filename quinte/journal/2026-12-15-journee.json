@@ -3843,7 +3843,7 @@
    "heure": "21:35",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MAGIC CABIRAT",
@@ -3863,7 +3863,13 @@
     "15": "TRES BELLE JP",
     "16": "UCARDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    16,
+    2,
+    1,
+    11
+   ],
    "ordre": [
     10,
     16,
@@ -3938,7 +3944,7 @@
    "heure": "22:07",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 7,
    "noms": {
     "1": "IDLE SEABROOK",
