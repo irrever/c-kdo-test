@@ -2880,7 +2880,7 @@
    "heure": "19:11",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "ROCK'N LOVE",
@@ -2895,7 +2895,13 @@
     "10": "MAGENTA MELODY",
     "11": "BRONZE LUCY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    6,
+    5,
+    10
+   ],
    "ordre": [
     10,
     5,
@@ -2970,7 +2976,7 @@
    "heure": "19:43",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "GOLDEN CITY",
@@ -3423,7 +3429,7 @@
    "heure": "19:27",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "KOLINE DES PLAINES",
