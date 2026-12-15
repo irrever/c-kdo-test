@@ -107,7 +107,7 @@
    "heure": "13:09",
    "distance": 5600,
    "discipline": "Cross",
-   "statut": "live",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "KOUROUKOUKOU",
@@ -118,7 +118,13 @@
     "6": "ICI AVRILLY",
     "7": "JALOGNY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    1,
+    4,
+    2
+   ],
    "ordre": [
     3,
     5,
@@ -1475,7 +1481,7 @@
    "heure": "13:27",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "JOCELYNE",
@@ -1491,7 +1497,13 @@
     "11": "HODE DE LA VRONDE",
     "12": "JUDY MATIDY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    2,
+    4,
+    6
+   ],
    "ordre": [
     6,
     5,
