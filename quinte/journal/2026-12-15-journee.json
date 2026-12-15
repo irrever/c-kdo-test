@@ -677,7 +677,7 @@
    "heure": "10:31",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MISTIC CR",
@@ -692,7 +692,13 @@
     "10": "MAREA DE LADIL",
     "11": "LIORNA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    4,
+    10,
+    2
+   ],
    "ordre": [
     6,
     10,
