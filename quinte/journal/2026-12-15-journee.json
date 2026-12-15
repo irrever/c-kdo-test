@@ -4124,7 +4124,7 @@
    "heure": "23:05",
    "distance": 2275,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NEW YEAR'S DAY",
@@ -4137,7 +4137,13 @@
     "8": "SIMCO",
     "9": "LOUVAIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    9,
+    3,
+    8
+   ],
    "ordre": [
     5,
     1,
