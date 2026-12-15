@@ -2976,7 +2976,7 @@
    "heure": "19:43",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "GOLDEN CITY",
@@ -2990,7 +2990,13 @@
     "9": "MARINER BOY",
     "10": "BURWASH"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    4,
+    5,
+    3
+   ],
    "ordre": [
     4,
     8,
@@ -3429,7 +3435,7 @@
    "heure": "19:27",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KOLINE DES PLAINES",
@@ -3449,7 +3455,13 @@
     "15": "KEEN ON SMART",
     "16": "MAYOTTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    4,
+    10,
+    3
+   ],
    "ordre": [
     2,
     3,
@@ -3524,7 +3536,7 @@
    "heure": "19:59",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "LOVER DREAM",
