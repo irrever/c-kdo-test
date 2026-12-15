@@ -3259,7 +3259,7 @@
    "heure": "21:17",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LE DOC",
@@ -3273,7 +3273,13 @@
     "9": "SPACE GOOD",
     "10": "NYMPHEAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    8,
+    7,
+    9
+   ],
    "ordre": [
     1,
     7,
@@ -3743,7 +3749,7 @@
    "heure": "21:03",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "HILLSBOROUGH",
@@ -3756,7 +3762,13 @@
     "8": "HELLO CHARLY",
     "9": "POULIN D'OR SH"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    6,
+    5,
+    9
+   ],
    "ordre": [
     9,
     2,
@@ -3831,7 +3843,7 @@
    "heure": "21:35",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "MAGIC CABIRAT",
