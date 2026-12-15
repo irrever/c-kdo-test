@@ -3944,7 +3944,7 @@
    "heure": "22:07",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "IDLE SEABROOK",
@@ -3955,7 +3955,13 @@
     "6": "LET'S GO LANDEMER",
     "7": "OVIEDO BASE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    2,
+    6,
+    4
+   ],
    "ordre": [
     6,
     5,
