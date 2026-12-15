@@ -2494,7 +2494,7 @@
    "heure": "18:20",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MARVA KILY",
@@ -2511,7 +2511,13 @@
     "12": "MY QUEEN DELO",
     "13": "MICHKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    10,
+    12,
+    1,
+    2
+   ],
    "ordre": [
     6,
     3,
@@ -2683,7 +2689,7 @@
    "heure": "18:02",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "COTE D'OR",
@@ -2699,7 +2705,13 @@
     "11": "KHABESA",
     "12": "MARQUISE VERA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    4,
+    7,
+    10,
+    3
+   ],
    "ordre": [
     4,
     7,
@@ -2774,7 +2786,7 @@
    "heure": "18:38",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 9,
    "noms": {
     "1": "DEFI",
