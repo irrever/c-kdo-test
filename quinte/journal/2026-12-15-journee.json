@@ -388,7 +388,7 @@
    "heure": "15:05",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "DUDAS",
@@ -405,7 +405,13 @@
     "12": "TAGUERA",
     "13": "GITANILLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    8,
+    13,
+    6
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -1979,7 +1985,7 @@
    "heure": "15:22",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NICE PARIS",
@@ -1996,7 +2002,13 @@
     "12": "NICE DREAM MESLOIS",
     "13": "NAMARETTI DEVOL"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    5,
+    13,
+    2
+   ],
    "ordre": [
     8,
     11,
