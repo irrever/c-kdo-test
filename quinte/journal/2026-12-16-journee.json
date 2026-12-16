@@ -2983,7 +2983,7 @@
    "heure": "20:00",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "IAKOVOS",
@@ -2998,7 +2998,13 @@
     "10": "L'ESPELETTE",
     "11": "VISIONNAIRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    2,
+    3,
+    5
+   ],
    "ordre": [
     2,
     5,
@@ -3496,7 +3502,7 @@
    "heure": "19:45",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "TREMOLO",
@@ -3511,7 +3517,13 @@
     "10": "MILITARY AIR",
     "11": "RHYTHM N ROCK"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    9,
+    6,
+    1
+   ],
    "ordre": [
     2,
     1,
@@ -3586,7 +3598,7 @@
    "heure": "20:15",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 9,
    "noms": {
     "1": "FANTASTIC FOX",
@@ -4235,7 +4247,7 @@
    "heure": "19:51",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "THE POPE",
@@ -4247,7 +4259,13 @@
     "7": "ZERMATT",
     "8": "OUR OWN STYLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    4,
+    1,
+    2
+   ],
    "ordre": [
     6,
     5,
@@ -4322,7 +4340,7 @@
    "heure": "20:11",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "TANGELO",
