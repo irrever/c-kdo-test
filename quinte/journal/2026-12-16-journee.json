@@ -3785,7 +3785,7 @@
    "heure": "21:15",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CHIFA",
@@ -3801,7 +3801,13 @@
     "11": "MISS RAINCLOUD",
     "12": "ROKUNI"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    1,
+    4,
+    5,
+    2
+   ],
    "ordre": [
     6,
     7,
@@ -4639,7 +4645,7 @@
    "heure": "21:26",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MEYDAN SILVER",
@@ -4653,7 +4659,13 @@
     "9": "QULOR",
     "10": "DO IT DOROTHY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    3,
+    6,
+    4
+   ],
    "ordre": [
     7,
     6,
