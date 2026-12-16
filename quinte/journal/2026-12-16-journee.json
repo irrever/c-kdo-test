@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "HELIOS D'ELA",
@@ -1117,7 +1117,7 @@
    "heure": "14:13",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "WOLVERINE",
@@ -1774,7 +1774,7 @@
    "heure": "13:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GIANT LEAP",
@@ -1790,7 +1790,13 @@
     "11": "PRIVATE WEALTH",
     "12": "BLASTED TALENT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    1,
+    8,
+    9
+   ],
    "ordre": [
     1,
     7,
@@ -1865,7 +1871,7 @@
    "heure": "14:10",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "EXCEED THE LIMIT",
