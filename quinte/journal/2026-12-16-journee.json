@@ -2906,7 +2906,7 @@
    "heure": "19:30",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "LOVING QUEEN",
@@ -2916,7 +2916,13 @@
     "5": "TAYLOR",
     "6": "NATORSPEED ESSEF"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    2,
+    1,
+    4
+   ],
    "ordre": [
     2,
     4,
@@ -3413,7 +3419,7 @@
    "heure": "19:15",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "BY THE BOOK",
@@ -3423,7 +3429,13 @@
     "5": "YASHIN",
     "6": "STEAMROLLER"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    4,
+    2,
+    5
+   ],
    "ordre": [
     6,
     4,
@@ -3484,7 +3496,7 @@
    "heure": "19:45",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "TREMOLO",
@@ -4129,7 +4141,7 @@
    "heure": "19:27",
    "distance": 1640,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "TIME TO RUN",
@@ -4142,7 +4154,13 @@
     "8": "YOUCAN'TAFFORDME",
     "9": "STEADY ROC"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    1,
+    7,
+    3
+   ],
    "ordre": [
     7,
     5,
