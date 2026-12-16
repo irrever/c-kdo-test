@@ -3598,7 +3598,7 @@
    "heure": "20:15",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "FANTASTIC FOX",
@@ -3611,7 +3611,13 @@
     "9": "METAL MERCHANT",
     "10": "ROCK IGUANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    8,
+    9,
+    4
+   ],
    "ordre": [
     6,
     4,
@@ -3686,7 +3692,7 @@
    "heure": "20:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "MITBAAHY",
@@ -4340,7 +4346,7 @@
    "heure": "20:11",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "TANGELO",
@@ -4355,7 +4361,13 @@
     "10": "RIVER TOOMA",
     "11": "GLOBAL DEPENDABLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    5,
+    6,
+    2
+   ],
    "ordre": [
     5,
     4,
@@ -4430,7 +4442,7 @@
    "heure": "20:41",
    "distance": 1640,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "PEARL DI QUATTRO",
