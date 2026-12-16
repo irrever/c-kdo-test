@@ -511,7 +511,7 @@
    "heure": "17:01",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LISA MI FOR CLARA",
@@ -527,7 +527,13 @@
     "11": "L'AMOUR",
     "12": "LOVELY JENILOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    1,
+    5,
+    6
+   ],
    "ordre": [
     5,
     4,
@@ -2406,7 +2412,7 @@
    "heure": "16:42",
    "distance": 3100,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KATE TO WIN",
@@ -2423,7 +2429,13 @@
     "12": "ZEPHYR SONG",
     "13": "NORQUI DES ROSES"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    11,
+    9,
+    4
+   ],
    "ordre": [
     5,
     1,
@@ -3019,7 +3031,7 @@
    "heure": "17:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "TWO AND TWO",
