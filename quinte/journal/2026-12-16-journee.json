@@ -706,7 +706,7 @@
    "heure": "18:13",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KAYA DREAM",
@@ -726,7 +726,13 @@
     "15": "JEROBOAM D'ERABLE",
     "16": "HORCHESTRO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    13,
+    1,
+    10
+   ],
    "ordre": [
     8,
     4,
@@ -2712,7 +2718,7 @@
    "heure": "18:30",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ANDRESY",
@@ -2726,7 +2732,13 @@
     "9": "MOON BE STILL",
     "10": "ROMAN SONG"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    2,
+    8,
+    3
+   ],
    "ordre": [
     2,
     5,
@@ -3241,7 +3253,7 @@
    "heure": "18:15",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "SISTER CECILIA",
@@ -3250,7 +3262,13 @@
     "4": "WOSTA",
     "5": "ZUPA TRUPA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    2,
+    3,
+    5
+   ],
    "ordre": [
     4,
     2,
@@ -3304,7 +3322,7 @@
    "heure": "18:45",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 7,
    "noms": {
     "1": "GOD OF FIRE",
@@ -3810,7 +3828,7 @@
    "heure": "18:15",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "AIR TIME TROT",
@@ -3824,7 +3842,13 @@
     "9": "ADESSO IO",
     "10": "CHAMPION"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    7,
+    3,
+    5
+   ],
    "ordre": [
     5,
     1,
@@ -3899,7 +3923,7 @@
    "heure": "18:39",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "UPPER TILE",
