@@ -408,7 +408,7 @@
    "heure": "16:23",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MAMMA MIA DE LOU",
@@ -430,7 +430,13 @@
     "17": "MY SAVE QUICK",
     "18": "MAMACITA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    14,
+    16,
+    5,
+    15
+   ],
    "ordre": [
     16,
     10,
@@ -2301,7 +2307,7 @@
    "heure": "16:04",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "VIVRE LIBRE",
@@ -2319,7 +2325,13 @@
     "13": "JUST TWIST",
     "14": "LUCIOLE ROQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    7,
+    2,
+    12
+   ],
    "ordre": [
     13,
     3,
@@ -2394,7 +2406,7 @@
    "heure": "16:42",
    "distance": 3100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 13,
    "noms": {
     "1": "KATE TO WIN",
