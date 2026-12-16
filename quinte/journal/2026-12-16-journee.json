@@ -1022,7 +1022,7 @@
    "heure": "13:27",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MONTSERRAT",
@@ -1036,7 +1036,13 @@
     "9": "CHAMPAGNE BLUE",
     "10": "GOLDEN BEACH"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    5,
+    8,
+    2
+   ],
    "ordre": [
     8,
     1,
@@ -1671,7 +1677,7 @@
    "heure": "13:10",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HAPPY SMILE",
@@ -1687,7 +1693,13 @@
     "11": "TAKE ACTION",
     "12": "PRESTIGE RICKY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    10,
+    1,
+    8
+   ],
    "ordre": [
     3,
     4,
@@ -1762,7 +1774,7 @@
    "heure": "13:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "GIANT LEAP",
