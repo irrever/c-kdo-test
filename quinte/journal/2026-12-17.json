@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-17",
+ "retroactif": false,
+ "fige_le": "2026-12-16T22:08:07",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 7,
+   "nom": "LINDIR",
+   "score": 0.680416589104776,
+   "p_victoire": 0.12909,
+   "p_top3": 0.3691,
+   "p_top5": 0.57815
+  },
+  {
+   "numero": 9,
+   "nom": "LANNISTER",
+   "score": 0.6701166330904657,
+   "p_victoire": 0.12203,
+   "p_top3": 0.35174,
+   "p_top5": 0.55927
+  },
+  {
+   "numero": 5,
+   "nom": "LE PORTO",
+   "score": 0.6649527307348265,
+   "p_victoire": 0.12103,
+   "p_top3": 0.34705,
+   "p_top5": 0.5509
+  },
+  {
+   "numero": 8,
+   "nom": "LEO PERRINE",
+   "score": 0.6489457416592779,
+   "p_victoire": 0.11142,
+   "p_top3": 0.32473,
+   "p_top5": 0.522975
+  },
+  {
+   "numero": 3,
+   "nom": "LITTLE CASH",
+   "score": 0.6098625435527096,
+   "p_victoire": 0.091965,
+   "p_top3": 0.27688,
+   "p_top5": 0.459145
+  },
+  {
+   "numero": 1,
+   "nom": "LUCIDE CASTELETS",
+   "score": 0.5372351662345236,
+   "p_victoire": 0.06605,
+   "p_top3": 0.20507,
+   "p_top5": 0.350475
+  },
+  {
+   "numero": 2,
+   "nom": "LINGUIST D'HERIPRE",
+   "score": 0.5290500084395255,
+   "p_victoire": 0.064725,
+   "p_top3": 0.19904,
+   "p_top5": 0.34159
+  },
+  {
+   "numero": 4,
+   "nom": "LARABIEN",
+   "score": 0.5237523837377726,
+   "p_victoire": 0.06256,
+   "p_top3": 0.19337,
+   "p_top5": 0.33498
+  },
+  {
+   "numero": 12,
+   "nom": "LUTIN DE LA FYE",
+   "score": 0.49172620375716963,
+   "p_victoire": 0.054115,
+   "p_top3": 0.169615,
+   "p_top5": 0.29603
+  },
+  {
+   "numero": 10,
+   "nom": "L'ESPOIR BELRI",
+   "score": 0.4634135263211689,
+   "p_victoire": 0.047845,
+   "p_top3": 0.150025,
+   "p_top5": 0.263765
+  },
+  {
+   "numero": 6,
+   "nom": "LOVER DE CHENU",
+   "score": 0.4553938384179644,
+   "p_victoire": 0.045895,
+   "p_top3": 0.144685,
+   "p_top5": 0.255125
+  },
+  {
+   "numero": 11,
+   "nom": "LE BOSS DANOVER",
+   "score": 0.44524867561755216,
+   "p_victoire": 0.04259,
+   "p_top3": 0.136025,
+   "p_top5": 0.24327
+  },
+  {
+   "numero": 14,
+   "nom": "LAZZARO THE BEST",
+   "score": 0.2867590592138053,
+   "p_victoire": 0.020145,
+   "p_top3": 0.066675,
+   "p_top5": 0.12337
+  },
+  {
+   "numero": 13,
+   "nom": "LEOLIO",
+   "score": 0.28148830760279026,
+   "p_victoire": 0.02054,
+   "p_top3": 0.065995,
+   "p_top5": 0.120955
+  }
+ ],
+ "ordre_predit": [
+  7,
+  9,
+  5,
+  8,
+  3
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     7,
+     9,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01726,
+    "par_combinaison": 0.01726
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.06375,
+    "par_combinaison": 0.0159375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.134165,
+    "par_combinaison": 0.013416500000000001
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.20744,
+    "par_combinaison": 0.010372000000000001
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01217,
+    "par_combinaison": 0.01217
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.046935,
+    "par_combinaison": 0.009387
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.096745,
+    "par_combinaison": 0.006449666666666667
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1,
+     2
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.16962,
+    "par_combinaison": 0.004846285714285714
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00997,
+    "par_combinaison": 0.00997
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.03483,
+    "par_combinaison": 0.005805
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1,
+     2
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.08278,
+    "par_combinaison": 0.003941904761904762
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1,
+     2,
+     4
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.16458,
+    "par_combinaison": 0.0029389285714285715
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     7,
+     9,
+     5,
+     8,
+     3,
+     1,
+     2,
+     4,
+     12
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.272335,
+    "par_combinaison": 0.002161388888888889
+   }
+  ]
+ }
+}

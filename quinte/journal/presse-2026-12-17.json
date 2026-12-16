@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-17",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-17/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-16T22:08:03+00:00",
+  "presse": {
+    "parier": [
+      7,
+      1,
+      3,
+      5,
+      4,
+      8,
+      9,
+      10
+    ],
+    "cinq": null,
+    "bases": [
+      7
+    ],
+    "outsiders": [
+      6,
+      12,
+      2,
+      11
+    ],
+    "belles": [
+      1,
+      3,
+      5,
+      4,
+      8,
+      9,
+      10
+    ],
+    "delaisses": [
+      14,
+      13
+    ]
+  },
+  "notre": [
+    {
+      "numero": 7,
+      "nom": "LINDIR",
+      "score": 0.6804,
+      "rang": 1,
+      "p_victoire": 0.1291,
+      "p_top5": 0.5782
+    },
+    {
+      "numero": 9,
+      "nom": "LANNISTER",
+      "score": 0.6701,
+      "rang": 2,
+      "p_victoire": 0.122,
+      "p_top5": 0.5593
+    },
+    {
+      "numero": 5,
+      "nom": "LE PORTO",
+      "score": 0.665,
+      "rang": 3,
+      "p_victoire": 0.121,
+      "p_top5": 0.5509
+    },
+    {
+      "numero": 8,
+      "nom": "LEO PERRINE",
+      "score": 0.6489,
+      "rang": 4,
+      "p_victoire": 0.1114,
+      "p_top5": 0.523
+    },
+    {
+      "numero": 3,
+      "nom": "LITTLE CASH",
+      "score": 0.6099,
+      "rang": 5,
+      "p_victoire": 0.092,
+      "p_top5": 0.4591
+    },
+    {
+      "numero": 1,
+      "nom": "LUCIDE CASTELETS",
+      "score": 0.5372,
+      "rang": 6,
+      "p_victoire": 0.066,
+      "p_top5": 0.3505
+    },
+    {
+      "numero": 2,
+      "nom": "LINGUIST D'HERIPRE",
+      "score": 0.5291,
+      "rang": 7,
+      "p_victoire": 0.0647,
+      "p_top5": 0.3416
+    },
+    {
+      "numero": 4,
+      "nom": "LARABIEN",
+      "score": 0.5238,
+      "rang": 8,
+      "p_victoire": 0.0626,
+      "p_top5": 0.335
+    },
+    {
+      "numero": 12,
+      "nom": "LUTIN DE LA FYE",
+      "score": 0.4917,
+      "rang": 9,
+      "p_victoire": 0.0541,
+      "p_top5": 0.296
+    },
+    {
+      "numero": 10,
+      "nom": "L'ESPOIR BELRI",
+      "score": 0.4634,
+      "rang": 10,
+      "p_victoire": 0.0478,
+      "p_top5": 0.2638
+    },
+    {
+      "numero": 6,
+      "nom": "LOVER DE CHENU",
+      "score": 0.4554,
+      "rang": 11,
+      "p_victoire": 0.0459,
+      "p_top5": 0.2551
+    },
+    {
+      "numero": 11,
+      "nom": "LE BOSS DANOVER",
+      "score": 0.4452,
+      "rang": 12,
+      "p_victoire": 0.0426,
+      "p_top5": 0.2433
+    },
+    {
+      "numero": 14,
+      "nom": "LAZZARO THE BEST",
+      "score": 0.2868,
+      "rang": 13,
+      "p_victoire": 0.0201,
+      "p_top5": 0.1234
+    },
+    {
+      "numero": 13,
+      "nom": "LEOLIO",
+      "score": 0.2815,
+      "rang": 14,
+      "p_victoire": 0.0205,
+      "p_top5": 0.121
+    }
+  ]
+}

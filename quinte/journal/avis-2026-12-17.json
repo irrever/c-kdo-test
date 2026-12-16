@@ -1,0 +1,166 @@
+{
+  "box": [
+    7,
+    9,
+    5,
+    8,
+    3,
+    1
+  ],
+  "top5": [
+    7,
+    9,
+    5,
+    8,
+    3
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 7,
+      "nom": "LINDIR",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.5782,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "LANNISTER",
+      "rang": 2,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.5593,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "LE PORTO",
+      "rang": 3,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.5509,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "LEO PERRINE",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.523,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "LITTLE CASH",
+      "rang": 5,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.4591,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "LUCIDE CASTELETS",
+      "rang": 6,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.3505,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "LINGUIST D'HERIPRE",
+      "rang": 7,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.3416,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "LARABIEN",
+      "rang": 8,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.335,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "LUTIN DE LA FYE",
+      "rang": 9,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.296,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "L'ESPOIR BELRI",
+      "rang": 10,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.2638,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "LOVER DE CHENU",
+      "rang": 11,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.2551,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "LE BOSS DANOVER",
+      "rang": 12,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.2433,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "LAZZARO THE BEST",
+      "rang": 13,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.1234,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "LEOLIO",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.121,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-17",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-16T22:08:05+00:00"
+}
