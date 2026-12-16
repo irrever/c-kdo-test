@@ -759,7 +759,7 @@
    "heure": "11:55",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "BEL ECLAT",
@@ -771,7 +771,13 @@
     "7": "DECISIF",
     "8": "GUAPA DE CERES"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    1,
+    7,
+    4
+   ],
    "ordre": [
     1,
     7,
@@ -1362,7 +1368,7 @@
    "heure": "11:40",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KYOTO SPRING",
@@ -1378,7 +1384,13 @@
     "11": "KASA PAPA",
     "12": "PERFECT PAIRING"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    1,
+    5,
+    7,
+    4
+   ],
    "ordre": [
     5,
     2,
@@ -1453,7 +1465,7 @@
    "heure": "12:10",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "GET FRIENDLY",
