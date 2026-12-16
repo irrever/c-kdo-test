@@ -309,7 +309,7 @@
    "heure": "15:46",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NUIT CLASSIC",
@@ -327,7 +327,13 @@
     "13": "NEW HOLIDAY",
     "14": "NOA BY STEED"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    13,
+    4,
+    11,
+    9
+   ],
    "ordre": [
     10,
     1,
@@ -2198,7 +2204,7 @@
    "heure": "15:50",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "RED ELEGANCE",
@@ -2214,7 +2220,13 @@
     "11": "RED SEA",
     "12": "SMART OINK"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    1,
+    9,
+    5
+   ],
    "ordre": [
     8,
     2,
@@ -2289,7 +2301,7 @@
    "heure": "16:04",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "VIVRE LIBRE",
