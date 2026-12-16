@@ -207,7 +207,7 @@
    "heure": "15:09",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "LADY DU VALLON",
@@ -228,7 +228,13 @@
     "16": "LIBERTE HAUFOR",
     "17": "LADY AURELIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    15,
+    11,
+    13,
+    3
+   ],
    "ordre": [
     5,
     15,
@@ -1321,7 +1327,7 @@
    "heure": "15:27",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ROOSTER CROWING",
@@ -1335,7 +1341,13 @@
     "10": "LEANDRO NONANTAIS",
     "11": "WALKS LIKE THE MAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    2,
+    6,
+    8
+   ],
    "ordre": [
     6,
     8,
@@ -2089,7 +2101,7 @@
    "heure": "15:15",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ARMOR GOLDEN EAGLE",
@@ -2105,7 +2117,13 @@
     "11": "YOUNG ACHIEVER",
     "12": "SAINT OF THE SEA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    10,
+    3,
+    5
+   ],
    "ordre": [
     2,
     11,
