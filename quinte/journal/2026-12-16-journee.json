@@ -4934,7 +4934,7 @@
    "heure": "22:30",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "2": "GRACIOSA COZETTE",
@@ -4952,7 +4952,13 @@
     "15": "SHIVERS",
     "16": "WATAKIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    12,
+    16,
+    5,
+    2
+   ],
    "ordre": [
     8,
     16,
@@ -5027,7 +5033,7 @@
    "heure": "23:00",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "HOOTEROAD",
