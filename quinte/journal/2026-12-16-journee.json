@@ -4835,7 +4835,7 @@
    "heure": "22:00",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MARGARET COURT",
@@ -4853,7 +4853,13 @@
     "13": "ODELIA",
     "14": "PIENSA EN SILENCIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    1,
+    3,
+    10
+   ],
    "ordre": [
     9,
     3,
@@ -4928,7 +4934,7 @@
    "heure": "22:30",
    "distance": 1100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "2": "GRACIOSA COZETTE",
