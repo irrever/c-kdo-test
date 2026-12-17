@@ -3266,7 +3266,7 @@
    "heure": "21:01",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "INVENTER",
@@ -3282,7 +3282,13 @@
     "11": "VATHANA",
     "12": "TEVERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    8,
+    2,
+    7
+   ],
    "ordre": [
     1,
     5,
@@ -3842,7 +3848,7 @@
    "heure": "21:17",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "2": "MADAME LY",
@@ -4536,7 +4542,7 @@
    "heure": "21:28",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "JUDGE JUDITH",
@@ -4547,7 +4553,13 @@
     "6": "DITCHED",
     "7": "LOIS LEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    2,
+    7,
+    3
+   ],
    "ordre": [
     7,
     2,
