@@ -602,7 +602,7 @@
    "heure": "17:25",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "INTERIM BOY",
@@ -619,7 +619,13 @@
     "12": "JOJO TOONS",
     "13": "INHERIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    12,
+    11,
+    6
+   ],
    "ordre": [
     9,
     2,
@@ -2566,7 +2572,7 @@
    "heure": "17:07",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LOUIS DEUX",
@@ -2585,7 +2591,13 @@
     "14": "ZILCOVER",
     "15": "MAHJOUBA"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    6,
+    7,
+    11,
+    8
+   ],
    "ordre": [
     8,
     10,
