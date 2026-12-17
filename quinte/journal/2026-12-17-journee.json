@@ -3069,7 +3069,7 @@
    "heure": "19:59",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NYMPHENBURG",
@@ -3088,7 +3088,13 @@
     "14": "NINAO",
     "15": "FONTANA DI TREVI"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    3,
+    10,
+    6,
+    2
+   ],
    "ordre": [
     8,
     3,
@@ -3163,7 +3169,7 @@
    "heure": "20:31",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "VIKTOR RAPIDE",
@@ -3640,7 +3646,7 @@
    "heure": "20:15",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "DABASIR",
@@ -3655,7 +3661,13 @@
     "10": "SALIMERO",
     "11": "SILVER CONDOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    1,
+    10,
+    11
+   ],
    "ordre": [
     2,
     4,
@@ -4324,7 +4336,7 @@
    "heure": "20:28",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "COME ON DUDE",
@@ -4338,7 +4350,13 @@
     "9": "MARIGOLD RUN",
     "10": "THE BURNER"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    9,
+    1,
+    5
+   ],
    "ordre": [
     5,
     4,
