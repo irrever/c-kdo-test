@@ -3848,7 +3848,7 @@
    "heure": "21:17",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "2": "MADAME LY",
@@ -3860,7 +3860,13 @@
     "8": "LADY IN RED",
     "9": "LA COMPAGNE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    2,
+    5,
+    4
+   ],
    "ordre": [
     2,
     5,
@@ -3935,7 +3941,7 @@
    "heure": "21:47",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "TEX D.A.",
@@ -3945,7 +3951,13 @@
     "5": "ASHALEEA DU NIL",
     "6": "VALENTINA P"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    1,
+    4,
+    6
+   ],
    "ordre": [
     1,
     5,
@@ -4627,7 +4639,7 @@
    "heure": "21:58",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "OLYMPIC DREAMER",
@@ -4638,7 +4650,13 @@
     "6": "MITTS",
     "7": "TWEED"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    2,
+    6,
+    4
+   ],
    "ordre": [
     2,
     4,
