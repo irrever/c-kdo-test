@@ -753,7 +753,7 @@
    "heure": "11:05",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MUST MAJYC",
@@ -771,7 +771,13 @@
     "13": "MAVERICK DE VIETTE",
     "14": "MAKILA OIHANEKO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    2,
+    1,
+    12
+   ],
    "ordre": [
     2,
     5,
@@ -846,7 +852,7 @@
    "heure": "11:35",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "MISSING DUEM",
@@ -1412,7 +1418,7 @@
    "heure": "11:21",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "AL MUDAFFAR",
@@ -1430,7 +1436,13 @@
     "13": "ALJADARIYA",
     "14": "LUNATIK"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    4,
+    5,
+    1
+   ],
    "ordre": [
     1,
     6,
