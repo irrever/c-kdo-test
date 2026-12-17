@@ -109,7 +109,7 @@
    "heure": "14:30",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "KIRIKOU DU DROPT",
@@ -1360,7 +1360,7 @@
    "heure": "14:15",
    "distance": 2550,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JAMAICAIN D'ORTUGE",
@@ -1379,7 +1379,13 @@
     "14": "LOTI SOLO",
     "15": "KAISER DU CHATELET"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    10,
+    15,
+    7,
+    8
+   ],
    "ordre": [
     13,
     15,
@@ -1951,7 +1957,7 @@
    "heure": "14:12",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "DISILLUSION",
@@ -1971,7 +1977,13 @@
     "15": "DADAS BOY",
     "16": "ARIANE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    2,
+    15,
+    5
+   ],
    "ordre": [
     6,
     4,
