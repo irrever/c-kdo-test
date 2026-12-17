@@ -753,7 +753,7 @@
    "heure": "11:05",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MUST MAJYC",
