@@ -2971,7 +2971,7 @@
    "heure": "19:27",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "AZAMRA",
@@ -2988,7 +2988,13 @@
     "12": "ADHARA",
     "13": "PETIT GENIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    3,
+    12,
+    4
+   ],
    "ordre": [
     2,
     3,
@@ -3438,7 +3444,7 @@
    "heure": "19:11",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "SUPER MARCY",
@@ -3456,7 +3462,13 @@
     "13": "ACCEPTANCE",
     "14": "BAHIA BLANCA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    3,
+    1,
+    11
+   ],
    "ordre": [
     12,
     7,
@@ -4136,7 +4148,7 @@
    "heure": "19:27",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "LAWLER",
@@ -4148,7 +4160,13 @@
     "7": "ADIOS MATE",
     "8": "NOBLE PRINCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    4,
+    3,
+    2
+   ],
    "ordre": [
     7,
     4,
