@@ -1152,7 +1152,7 @@
    "heure": "13:11",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "JANGO BELLO",
@@ -1173,7 +1173,13 @@
     "16": "JEFF DE MONPAZ",
     "17": "JACANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    5,
+    4,
+    8,
+    16
+   ],
    "ordre": [
     16,
     8,
@@ -1248,7 +1254,7 @@
    "heure": "13:43",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "NUAGE DUEM",
@@ -1732,7 +1738,7 @@
    "heure": "12:55",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KUMPEL",
@@ -1751,7 +1757,13 @@
     "14": "LEIA ORGANA",
     "15": "INSTAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    3,
+    14,
+    8
+   ],
    "ordre": [
     3,
     14,
@@ -1826,7 +1838,7 @@
    "heure": "13:27",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "QASHMIR",
