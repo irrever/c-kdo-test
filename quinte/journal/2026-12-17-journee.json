@@ -305,7 +305,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MADELIA",
@@ -323,7 +323,13 @@
     "13": "MAMOUNIA SEVEN",
     "14": "MEA CULPA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    12,
+    6,
+    10
+   ],
    "ordre": [
     7,
     13,
@@ -2271,7 +2277,7 @@
    "heure": "15:57",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "GLOBAL VENTURE",
