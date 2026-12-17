@@ -1051,7 +1051,7 @@
    "heure": "12:39",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KANSAS DE DIGEON",
@@ -1071,7 +1071,13 @@
     "15": "KRISTAL DU PALAIS",
     "16": "KIKI"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    14,
+    2,
+    9,
+    16
+   ],
    "ordre": [
     15,
     6,
@@ -1146,7 +1152,7 @@
    "heure": "13:11",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 17,
    "noms": {
     "1": "JANGO BELLO",
@@ -1726,7 +1732,7 @@
    "heure": "12:55",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "KUMPEL",
