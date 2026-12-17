@@ -953,7 +953,7 @@
    "heure": "12:07",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LOOPING MIL",
@@ -970,7 +970,13 @@
     "12": "LILAS DU MELEUC",
     "13": "L'AS DE CAZOULENE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    4,
+    1,
+    7
+   ],
    "ordre": [
     7,
     6,
@@ -1045,7 +1051,7 @@
    "heure": "12:39",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 16,
    "noms": {
     "1": "KANSAS DE DIGEON",
@@ -1623,7 +1629,7 @@
    "heure": "12:23",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GHAITH MAJAN",
@@ -1639,7 +1645,13 @@
     "11": "RAJEHA",
     "13": "KLAUDIA DE GHAZAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    9,
+    11,
+    5,
+    3
+   ],
    "ordre": [
     1,
     7,
