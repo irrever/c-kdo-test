@@ -700,7 +700,7 @@
    "heure": "18:00",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "MILANO DARLING",
@@ -2672,7 +2672,7 @@
    "heure": "17:42",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "AIMANT",
@@ -2691,7 +2691,13 @@
     "14": "RIVER QUARTZ",
     "15": "ANGE NOIR PELEM"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    10,
+    14,
+    2
+   ],
    "ordre": [
     3,
     12,
