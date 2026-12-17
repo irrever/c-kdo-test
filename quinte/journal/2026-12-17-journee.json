@@ -4724,7 +4724,7 @@
    "heure": "22:28",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MAITRE D",
@@ -4736,7 +4736,13 @@
     "7": "READIER",
     "8": "BOLD N BREEZY"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    7,
+    1,
+    8
+   ],
    "ordre": [
     7,
     3,
