@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-18",
+ "retroactif": false,
+ "fige_le": "2026-12-17T22:07:59",
+ "hippodrome": "DEAUVILLE",
+ "course": "R1C8",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 1,
+   "nom": "WINE PALACE",
+   "score": 0.7819981185664294,
+   "p_victoire": 0.186655,
+   "p_top3": 0.497025,
+   "p_top5": 0.72354
+  },
+  {
+   "numero": 4,
+   "nom": "BOCCA AL LUPO",
+   "score": 0.6929937682984771,
+   "p_victoire": 0.12478,
+   "p_top3": 0.36007,
+   "p_top5": 0.57401
+  },
+  {
+   "numero": 11,
+   "nom": "MISTER BLACK",
+   "score": 0.658355198114364,
+   "p_victoire": 0.1063,
+   "p_top3": 0.31576,
+   "p_top5": 0.51545
+  },
+  {
+   "numero": 8,
+   "nom": "GIUDICELLA",
+   "score": 0.6543955296475973,
+   "p_victoire": 0.10249,
+   "p_top3": 0.309115,
+   "p_top5": 0.508375
+  },
+  {
+   "numero": 3,
+   "nom": "CITY SOLACE",
+   "score": 0.6366153984327358,
+   "p_victoire": 0.09531,
+   "p_top3": 0.287405,
+   "p_top5": 0.478935
+  },
+  {
+   "numero": 6,
+   "nom": "VERNON",
+   "score": 0.5693912788654748,
+   "p_victoire": 0.07037,
+   "p_top3": 0.218085,
+   "p_top5": 0.37428
+  },
+  {
+   "numero": 16,
+   "nom": "SODA ZABEEL",
+   "score": 0.5202901951330255,
+   "p_victoire": 0.05572,
+   "p_top3": 0.177755,
+   "p_top5": 0.31143
+  },
+  {
+   "numero": 2,
+   "nom": "ZARAMIX",
+   "score": 0.4805503886214813,
+   "p_victoire": 0.04661,
+   "p_top3": 0.14839,
+   "p_top5": 0.265865
+  },
+  {
+   "numero": 9,
+   "nom": "CANENA",
+   "score": 0.44643805053093283,
+   "p_victoire": 0.039845,
+   "p_top3": 0.12798,
+   "p_top5": 0.23131
+  },
+  {
+   "numero": 10,
+   "nom": "CHILL Y FLAMA",
+   "score": 0.43999461558616637,
+   "p_victoire": 0.03897,
+   "p_top3": 0.125755,
+   "p_top5": 0.22645
+  },
+  {
+   "numero": 14,
+   "nom": "IL MAGISTERO",
+   "score": 0.43067147342519874,
+   "p_victoire": 0.03717,
+   "p_top3": 0.119655,
+   "p_top5": 0.216025
+  },
+  {
+   "numero": 12,
+   "nom": "MIA LOT",
+   "score": 0.423518729378211,
+   "p_victoire": 0.034775,
+   "p_top3": 0.114205,
+   "p_top5": 0.20809
+  },
+  {
+   "numero": 7,
+   "nom": "BON VIVEUR",
+   "score": 0.39528521462445015,
+   "p_victoire": 0.031205,
+   "p_top3": 0.10156,
+   "p_top5": 0.18756
+  },
+  {
+   "numero": 15,
+   "nom": "MIDNIGHT RODEO",
+   "score": 0.38743830962167586,
+   "p_victoire": 0.0298,
+   "p_top3": 0.09724,
+   "p_top5": 0.17868
+  }
+ ],
+ "ordre_predit": [
+  1,
+  4,
+  11,
+  8,
+  3
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     1,
+     4,
+     11
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.023965,
+    "par_combinaison": 0.023965
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.078955,
+    "par_combinaison": 0.01973875
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.164645,
+    "par_combinaison": 0.0164645
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.25516,
+    "par_combinaison": 0.012758
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.016025,
+    "par_combinaison": 0.016025
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.062025,
+    "par_combinaison": 0.012405
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.128705,
+    "par_combinaison": 0.008580333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6,
+     16
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.208925,
+    "par_combinaison": 0.005969285714285714
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01433,
+    "par_combinaison": 0.01433
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.05082,
+    "par_combinaison": 0.00847
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6,
+     16
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.10819,
+    "par_combinaison": 0.005151904761904762
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6,
+     16,
+     2
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.182055,
+    "par_combinaison": 0.0032509821428571427
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     1,
+     4,
+     11,
+     8,
+     3,
+     6,
+     16,
+     2,
+     9
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.26907,
+    "par_combinaison": 0.0021354761904761902
+   }
+  ]
+ }
+}

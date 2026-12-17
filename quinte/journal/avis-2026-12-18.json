@@ -1,0 +1,166 @@
+{
+  "box": [
+    1,
+    4,
+    11,
+    8,
+    3,
+    6
+  ],
+  "top5": [
+    1,
+    4,
+    11,
+    8,
+    3
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 1,
+      "nom": "WINE PALACE",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.7235,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "BOCCA AL LUPO",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.574,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "MISTER BLACK",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.5154,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "GIUDICELLA",
+      "rang": 4,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.5084,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "CITY SOLACE",
+      "rang": 5,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.4789,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "VERNON",
+      "rang": 6,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3743,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "SODA ZABEEL",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.3114,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "ZARAMIX",
+      "rang": 8,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2659,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "CANENA",
+      "rang": 9,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2313,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "CHILL Y FLAMA",
+      "rang": 10,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.2265,
+      "categorie": "outsider",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "IL MAGISTERO",
+      "rang": 11,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.216,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "MIA LOT",
+      "rang": 12,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.2081,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "BON VIVEUR",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1876,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "MIDNIGHT RODEO",
+      "rang": 14,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1787,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-18",
+  "r": 1,
+  "c": 8,
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "20:15",
+  "fige_le_utc": "2026-12-17T22:07:56+00:00"
+}
