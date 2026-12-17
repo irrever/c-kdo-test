@@ -3069,7 +3069,7 @@
    "heure": "19:59",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "NYMPHENBURG",
@@ -3543,7 +3543,7 @@
    "heure": "19:43",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "TEX AIR",
@@ -3559,7 +3559,13 @@
     "11": "MADDOX",
     "12": "VIOLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    10,
+    2,
+    8
+   ],
    "ordre": [
     2,
     10,
@@ -4241,7 +4247,7 @@
    "heure": "19:58",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "PRESIDENTIAL POWER",
@@ -4251,7 +4257,13 @@
     "5": "NONNO",
     "6": "RISING MOON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    6,
+    5,
+    4
+   ],
    "ordre": [
     5,
     4,
