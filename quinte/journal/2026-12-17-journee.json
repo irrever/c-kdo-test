@@ -404,7 +404,7 @@
    "heure": "16:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NOBLE AVENUE",
@@ -424,7 +424,13 @@
     "15": "NYMPHE",
     "16": "NUANCE DU HOULET"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    7,
+    3,
+    4
+   ],
    "ordre": [
     8,
     10,
@@ -2277,7 +2283,7 @@
    "heure": "15:57",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "GLOBAL VENTURE",
@@ -2297,7 +2303,13 @@
     "15": "GOLFEUR",
     "16": "MUNGASHA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    11,
+    15,
+    9,
+    6
+   ],
    "ordre": [
     9,
     11,
@@ -2451,7 +2463,7 @@
    "heure": "16:32",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "SARASTRO",
