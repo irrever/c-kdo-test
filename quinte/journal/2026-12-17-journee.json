@@ -700,7 +700,7 @@
    "heure": "18:00",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MILANO DARLING",
@@ -720,7 +720,13 @@
     "15": "MISTER D'ECROVILLE",
     "16": "MAESTRO TEJY"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    10,
+    9,
+    11,
+    4
+   ],
    "ordre": [
     12,
     11,
@@ -2772,7 +2778,7 @@
    "heure": "18:20",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SORELINO",
@@ -2786,7 +2792,13 @@
     "9": "CHIPRANA",
     "10": "ZANINA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    4,
+    7,
+    10
+   ],
    "ordre": [
     6,
     1,
@@ -3321,7 +3333,7 @@
    "heure": "18:37",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "DAKOTA GIRL",
@@ -3934,7 +3946,7 @@
    "heure": "18:23",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "CONFIDENCEFROM MOM",
@@ -3946,7 +3958,13 @@
     "7": "POSITANO PRINCESS",
     "8": "MY SWEET BELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    8,
+    1,
+    3
+   ],
    "ordre": [
     1,
     6,
