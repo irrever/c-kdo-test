@@ -209,7 +209,7 @@
    "heure": "15:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "OLBIA SPEED",
@@ -224,7 +224,13 @@
     "10": "OVERDOSE BOND",
     "11": "OHLALA JALMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    1,
+    8,
+    10
+   ],
    "ordre": [
     2,
     8,
@@ -299,7 +305,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "MADELIA",
@@ -2164,7 +2170,7 @@
    "heure": "15:22",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "PIC DU MIDI",
@@ -2184,7 +2190,13 @@
     "15": "KRUNGTHEPMAHANAKON",
     "16": "NEW BALL"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    11,
+    10,
+    5,
+    9
+   ],
    "ordre": [
     4,
     6,
