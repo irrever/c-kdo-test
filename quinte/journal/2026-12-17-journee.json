@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LUCIDE CASTELETS",
@@ -28,7 +28,13 @@
     "13": "LEOLIO",
     "14": "LAZZARO THE BEST"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    1,
+    12,
+    4,
+    7
+   ],
    "ordre": [
     7,
     9,
@@ -1254,7 +1260,7 @@
    "heure": "13:43",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NUAGE DUEM",
@@ -1273,7 +1279,13 @@
     "14": "NOE DE BELLEVUE",
     "16": "NUAGE DU RABUTIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    6,
+    1,
+    9
+   ],
    "ordre": [
     1,
     6,
@@ -1838,7 +1850,7 @@
    "heure": "13:27",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "QASHMIR",
@@ -1858,7 +1870,13 @@
     "15": "MISS JUDE",
     "16": "SHAILAH"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    13,
+    9,
+    1,
+    2
+   ],
    "ordre": [
     1,
     12,
