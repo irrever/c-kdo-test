@@ -2873,7 +2873,7 @@
    "heure": "18:55",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "YES BOY",
@@ -2890,7 +2890,13 @@
     "12": "JOHNNY JANE",
     "14": "CRIN NOIR"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    10,
+    11,
+    12,
+    1
+   ],
    "ordre": [
     5,
     10,
@@ -3333,7 +3339,7 @@
    "heure": "18:37",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "DAKOTA GIRL",
@@ -3351,7 +3357,13 @@
     "13": "TAMATHER",
     "14": "TICKET TO ALASKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    10,
+    5,
+    6,
+    1
+   ],
    "ordre": [
     4,
     10,
@@ -3426,7 +3438,7 @@
    "heure": "19:11",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "SUPER MARCY",
@@ -4039,7 +4051,7 @@
    "heure": "18:55",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "HIGH AMBITION",
@@ -4050,7 +4062,13 @@
     "6": "MR. HETTY",
     "7": "AUTHENTIC QUALITY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    5,
+    7,
+    4
+   ],
    "ordre": [
     2,
     5,
