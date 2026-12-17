@@ -505,7 +505,7 @@
    "heure": "16:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MISS WINNER",
@@ -521,7 +521,13 @@
     "11": "MONZA SEMILLY",
     "12": "MOSTRA DU TRIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    10,
+    9,
+    4
+   ],
    "ordre": [
     8,
     12,
@@ -2463,7 +2469,7 @@
    "heure": "16:32",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SARASTRO",
@@ -2479,7 +2485,13 @@
     "11": "INCREMENTAL",
     "12": "WHAT DO YOU SAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    4,
+    5,
+    3
+   ],
    "ordre": [
     11,
     4,
@@ -2554,7 +2566,7 @@
    "heure": "17:07",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "LOUIS DEUX",
