@@ -833,7 +833,7 @@
    "heure": "12:20",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "CRYSTAL TONE",
@@ -843,7 +843,11 @@
     "5": "ROI DANAOS",
     "6": "ANETO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    3
+   ],
    "ordre": [
     4,
     2,
@@ -1450,7 +1454,7 @@
    "heure": "12:04",
    "distance": 2875,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LITTLE DREAM",
@@ -1467,7 +1471,13 @@
     "12": "LAURO FLIGNY",
     "13": "LEON DU CLOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    2,
+    7,
+    3,
+    9
+   ],
    "ordre": [
     11,
     9,
@@ -1542,7 +1552,7 @@
    "heure": "12:36",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "NARA",
