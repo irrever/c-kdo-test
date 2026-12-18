@@ -5221,7 +5221,7 @@
    "heure": "23:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "OLIVETTO",
@@ -5239,7 +5239,13 @@
     "13": "KATERYA",
     "14": "TORNADO DE BULI"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    12,
+    4,
+    7
+   ],
    "ordre": [
     5,
     13,
