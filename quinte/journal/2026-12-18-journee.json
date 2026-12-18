@@ -10,7 +10,7 @@
    "heure": "16:03",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "IT'S PISTACHIO",
@@ -25,7 +25,13 @@
     "10": "ORYA",
     "11": "STENI"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    10,
+    8,
+    2
+   ],
    "ordre": [
     1,
     5,
@@ -100,7 +106,7 @@
    "heure": "16:38",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "LAMEGO",
@@ -2282,7 +2288,7 @@
    "heure": "16:20",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MAGE DES MONTS",
@@ -2298,7 +2304,13 @@
     "11": "MAESTRO DES NOES",
     "12": "MIRADOR PLANCHETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    9,
+    4,
+    1
+   ],
    "ordre": [
     5,
     3,
@@ -3212,7 +3224,7 @@
    "heure": "16:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "COVER UP",
@@ -3227,7 +3239,13 @@
     "10": "ECHO POINT",
     "11": "DESPERATE HERO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    6,
+    2,
+    7
+   ],
    "ordre": [
     8,
     2,
