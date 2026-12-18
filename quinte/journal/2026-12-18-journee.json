@@ -295,7 +295,7 @@
    "heure": "17:48",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KOHAKOU",
@@ -315,7 +315,13 @@
     "15": "SHIAWASE",
     "16": "FORZA BELLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    5,
+    4,
+    1,
+    14
+   ],
    "ordre": [
     15,
     14,
@@ -2595,7 +2601,7 @@
    "heure": "18:05",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NO LIMIT PEJI",
@@ -3532,7 +3538,7 @@
    "heure": "18:00",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "IMPERIAL EMPEROR",
@@ -3545,7 +3551,13 @@
     "8": "HYPNUS",
     "9": "MASMAK"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    7,
+    9,
+    3
+   ],
    "ordre": [
     2,
     4,
