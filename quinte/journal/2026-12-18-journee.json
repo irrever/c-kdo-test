@@ -748,7 +748,7 @@
    "heure": "11:48",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "IRFAN",
@@ -759,7 +759,13 @@
     "6": "SISKA",
     "7": "HUNTIQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    7,
+    5,
+    1
+   ],
    "ordre": [
     7,
     6,
@@ -1343,7 +1349,7 @@
    "heure": "11:32",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KALINE DU LEVANT",
@@ -1363,7 +1369,13 @@
     "15": "INDY FOUTEAU",
     "16": "JOYCE MIKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    1,
+    15,
+    2,
+    4
+   ],
    "ordre": [
     15,
     1,
@@ -1438,7 +1450,7 @@
    "heure": "12:04",
    "distance": 2875,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "LITTLE DREAM",
