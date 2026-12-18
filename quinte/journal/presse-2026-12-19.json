@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-19",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-19/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-18T22:08:10+00:00",
+  "presse": {
+    "parier": [
+      12,
+      9,
+      16,
+      10,
+      13,
+      15,
+      2,
+      8
+    ],
+    "cinq": null,
+    "bases": [
+      12,
+      9,
+      16
+    ],
+    "outsiders": [
+      4,
+      7,
+      5,
+      3,
+      1,
+      14
+    ],
+    "belles": [
+      10,
+      13,
+      15,
+      2,
+      8
+    ],
+    "delaisses": [
+      11,
+      6
+    ]
+  },
+  "notre": [
+    {
+      "numero": 16,
+      "nom": "METALLICA SMART",
+      "score": 0.663,
+      "rang": 1,
+      "p_victoire": 0.1474,
+      "p_top5": 0.6152
+    },
+    {
+      "numero": 8,
+      "nom": "MAMAMIA DES ARRIS",
+      "score": 0.5815,
+      "rang": 2,
+      "p_victoire": 0.1009,
+      "p_top5": 0.4771
+    },
+    {
+      "numero": 9,
+      "nom": "MARVA CALENDES",
+      "score": 0.5724,
+      "rang": 3,
+      "p_victoire": 0.0974,
+      "p_top5": 0.4632
+    },
+    {
+      "numero": 10,
+      "nom": "MEXICA BELLA",
+      "score": 0.5621,
+      "rang": 4,
+      "p_victoire": 0.0931,
+      "p_top5": 0.4467
+    },
+    {
+      "numero": 15,
+      "nom": "MOONSTAR JYL",
+      "score": 0.5218,
+      "rang": 5,
+      "p_victoire": 0.0758,
+      "p_top5": 0.3854
+    },
+    {
+      "numero": 13,
+      "nom": "MAGIE DE CHAHAINS",
+      "score": 0.5013,
+      "rang": 6,
+      "p_victoire": 0.0697,
+      "p_top5": 0.3585
+    },
+    {
+      "numero": 12,
+      "nom": "MOANA MESLOISE",
+      "score": 0.4947,
+      "rang": 7,
+      "p_victoire": 0.0675,
+      "p_top5": 0.3464
+    },
+    {
+      "numero": 4,
+      "nom": "MERYTATON",
+      "score": 0.4795,
+      "rang": 8,
+      "p_victoire": 0.0636,
+      "p_top5": 0.3282
+    },
+    {
+      "numero": 11,
+      "nom": "MISS MOCCA",
+      "score": 0.4022,
+      "rang": 9,
+      "p_victoire": 0.0443,
+      "p_top5": 0.2424
+    },
+    {
+      "numero": 3,
+      "nom": "MELOPE DU GOUTIER",
+      "score": 0.3951,
+      "rang": 10,
+      "p_victoire": 0.0432,
+      "p_top5": 0.2351
+    },
+    {
+      "numero": 2,
+      "nom": "MISS DE LA FERME",
+      "score": 0.3869,
+      "rang": 11,
+      "p_victoire": 0.0413,
+      "p_top5": 0.2273
+    },
+    {
+      "numero": 1,
+      "nom": "MA BELLE ATTAQUE",
+      "score": 0.3847,
+      "rang": 12,
+      "p_victoire": 0.041,
+      "p_top5": 0.2251
+    },
+    {
+      "numero": 7,
+      "nom": "MALVINA MADRIK",
+      "score": 0.3579,
+      "rang": 13,
+      "p_victoire": 0.0364,
+      "p_top5": 0.2001
+    },
+    {
+      "numero": 14,
+      "nom": "MUSIQUE CLASSIQUE",
+      "score": 0.3411,
+      "rang": 14,
+      "p_victoire": 0.0326,
+      "p_top5": 0.1859
+    },
+    {
+      "numero": 6,
+      "nom": "MONA D'AVRIL",
+      "score": 0.2942,
+      "rang": 15,
+      "p_victoire": 0.0262,
+      "p_top5": 0.1516
+    },
+    {
+      "numero": 5,
+      "nom": "MY HAPPY STORY",
+      "score": 0.2221,
+      "rang": 16,
+      "p_victoire": 0.0194,
+      "p_top5": 0.1118
+    }
+  ]
+}

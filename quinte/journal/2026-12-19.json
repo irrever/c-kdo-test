@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-19",
+ "retroactif": false,
+ "fige_le": "2026-12-18T22:08:14",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 16,
+   "nom": "METALLICA SMART",
+   "score": 0.6629537667321693,
+   "p_victoire": 0.14744,
+   "p_top3": 0.40719,
+   "p_top5": 0.615225
+  },
+  {
+   "numero": 8,
+   "nom": "MAMAMIA DES ARRIS",
+   "score": 0.5814813929122905,
+   "p_victoire": 0.100945,
+   "p_top3": 0.29436,
+   "p_top5": 0.47709
+  },
+  {
+   "numero": 9,
+   "nom": "MARVA CALENDES",
+   "score": 0.5723721322338928,
+   "p_victoire": 0.097445,
+   "p_top3": 0.284805,
+   "p_top5": 0.46325
+  },
+  {
+   "numero": 10,
+   "nom": "MEXICA BELLA",
+   "score": 0.5620960632159516,
+   "p_victoire": 0.09312,
+   "p_top3": 0.274255,
+   "p_top5": 0.44671
+  },
+  {
+   "numero": 15,
+   "nom": "MOONSTAR JYL",
+   "score": 0.5218236648829527,
+   "p_victoire": 0.07581,
+   "p_top3": 0.23133,
+   "p_top5": 0.38539
+  },
+  {
+   "numero": 13,
+   "nom": "MAGIE DE CHAHAINS",
+   "score": 0.5012560233236345,
+   "p_victoire": 0.069725,
+   "p_top3": 0.2122,
+   "p_top5": 0.35851
+  },
+  {
+   "numero": 12,
+   "nom": "MOANA MESLOISE",
+   "score": 0.49465064764790806,
+   "p_victoire": 0.0675,
+   "p_top3": 0.2055,
+   "p_top5": 0.34645
+  },
+  {
+   "numero": 4,
+   "nom": "MERYTATON",
+   "score": 0.47948979821383503,
+   "p_victoire": 0.063645,
+   "p_top3": 0.194175,
+   "p_top5": 0.328165
+  },
+  {
+   "numero": 11,
+   "nom": "MISS MOCCA",
+   "score": 0.40223950340944514,
+   "p_victoire": 0.04432,
+   "p_top3": 0.138255,
+   "p_top5": 0.24237
+  },
+  {
+   "numero": 3,
+   "nom": "MELOPE DU GOUTIER",
+   "score": 0.3951214249916652,
+   "p_victoire": 0.04321,
+   "p_top3": 0.135385,
+   "p_top5": 0.23511
+  },
+  {
+   "numero": 2,
+   "nom": "MISS DE LA FERME",
+   "score": 0.3868692218222863,
+   "p_victoire": 0.041335,
+   "p_top3": 0.12985,
+   "p_top5": 0.22728
+  },
+  {
+   "numero": 1,
+   "nom": "MA BELLE ATTAQUE",
+   "score": 0.3846832278147313,
+   "p_victoire": 0.04095,
+   "p_top3": 0.128615,
+   "p_top5": 0.225055
+  },
+  {
+   "numero": 7,
+   "nom": "MALVINA MADRIK",
+   "score": 0.35786453899128473,
+   "p_victoire": 0.0364,
+   "p_top3": 0.11402,
+   "p_top5": 0.20009
+  },
+  {
+   "numero": 14,
+   "nom": "MUSIQUE CLASSIQUE",
+   "score": 0.34112622727551645,
+   "p_victoire": 0.032555,
+   "p_top3": 0.103965,
+   "p_top5": 0.18591
+  },
+  {
+   "numero": 6,
+   "nom": "MONA D'AVRIL",
+   "score": 0.29423807779815314,
+   "p_victoire": 0.026165,
+   "p_top3": 0.084135,
+   "p_top5": 0.15156
+  },
+  {
+   "numero": 5,
+   "nom": "MY HAPPY STORY",
+   "score": 0.22205202817214775,
+   "p_victoire": 0.019435,
+   "p_top3": 0.06196,
+   "p_top5": 0.111835
+  }
+ ],
+ "ordre_predit": [
+  16,
+  8,
+  9,
+  10,
+  15
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     16,
+     8,
+     9
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01292,
+    "par_combinaison": 0.01292
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.04435,
+    "par_combinaison": 0.0110875
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.09056,
+    "par_combinaison": 0.009056
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.150105,
+    "par_combinaison": 0.00750525
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00716,
+    "par_combinaison": 0.00716
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.026135,
+    "par_combinaison": 0.005227
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.06057,
+    "par_combinaison": 0.004038
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13,
+     12
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.11497,
+    "par_combinaison": 0.0032848571428571427
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004465,
+    "par_combinaison": 0.004465
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.018535,
+    "par_combinaison": 0.0030891666666666667
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13,
+     12
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.049035,
+    "par_combinaison": 0.0023350000000000003
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13,
+     12,
+     4
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.10337,
+    "par_combinaison": 0.0018458928571428571
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     16,
+     8,
+     9,
+     10,
+     15,
+     13,
+     12,
+     4,
+     11
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.1639,
+    "par_combinaison": 0.0013007936507936507
+   }
+  ]
+ }
+}
