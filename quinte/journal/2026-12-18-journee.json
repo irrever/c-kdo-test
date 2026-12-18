@@ -4569,7 +4569,7 @@
    "heure": "22:22",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "BOUQUETRY",
@@ -4581,7 +4581,13 @@
     "7": "SHEZAWILDONE",
     "8": "ANY MOMENT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    7,
+    8,
+    5
+   ],
    "ordre": [
     7,
     4,
@@ -5121,7 +5127,7 @@
    "heure": "22:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ANDI",
@@ -5134,7 +5140,13 @@
     "8": "KNESEET",
     "9": "GOOD FATHER"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    2,
+    4,
+    1,
+    9
+   ],
    "ordre": [
     3,
     7,
