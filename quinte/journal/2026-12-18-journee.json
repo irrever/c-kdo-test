@@ -597,7 +597,7 @@
    "heure": "19:33",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "SFUSATO",
@@ -2807,7 +2807,7 @@
    "heure": "19:15",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NAILA MUSIC",
@@ -2824,7 +2824,13 @@
     "12": "NEMESIA",
     "13": "NATH LOVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    6,
+    4,
+    12,
+    2
+   ],
    "ordre": [
     13,
     9,
@@ -3752,7 +3758,7 @@
    "heure": "19:10",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "AL LEITH GLORY",
@@ -3769,7 +3775,13 @@
     "12": "STORMY WINTER",
     "13": "WASL AZTECA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    5,
+    4,
+    7
+   ],
    "ordre": [
     7,
     4,
@@ -4025,7 +4037,7 @@
    "heure": "19:21",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "SKEEBALL",
@@ -4036,7 +4048,13 @@
     "6": "GATOR",
     "7": "OLYMPIC SPIRITS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    7,
+    4,
+    1
+   ],
    "ordre": [
     3,
     1,
