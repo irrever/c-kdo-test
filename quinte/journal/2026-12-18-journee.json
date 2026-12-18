@@ -4322,7 +4322,7 @@
    "heure": "20:50",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "TWIZZLE",
@@ -4332,7 +4332,13 @@
     "5": "ISLA GRANDE",
     "6": "FLETCH'S ROCKETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    3,
+    6,
+    5
+   ],
    "ordre": [
     4,
     6,
@@ -4826,7 +4832,7 @@
    "heure": "21:00",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "NEVVA",
@@ -4837,7 +4843,13 @@
     "6": "MUIRA",
     "7": "TAMPA SILVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    2,
+    6,
+    4
+   ],
    "ordre": [
     1,
     5,
