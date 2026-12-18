@@ -1187,7 +1187,7 @@
    "heure": "14:35",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "OBSTINATION",
@@ -1204,7 +1204,13 @@
     "12": "RYGIA",
     "13": "MATELINE DE GUYE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    4,
+    12,
+    7
+   ],
    "ordre": [
     1,
     2,
@@ -1279,7 +1285,7 @@
    "heure": "15:10",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "HELL STORM",
@@ -1970,7 +1976,7 @@
    "heure": "14:53",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "KRAC AU VENT",
@@ -1992,7 +1998,13 @@
     "17": "KANKAN",
     "18": "KAVIASE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    13,
+    6,
+    16,
+    10
+   ],
    "ordre": [
     15,
     13,
@@ -2993,7 +3005,7 @@
    "heure": "15:05",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "NOBLE CHAMPION",
