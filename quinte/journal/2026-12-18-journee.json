@@ -4484,7 +4484,7 @@
    "heure": "21:52",
    "distance": 1670,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "OSHALA",
@@ -4495,7 +4495,13 @@
     "6": "WORLD BUILDER",
     "7": "WORLD TRAVELER"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    1,
+    7,
+    6
+   ],
    "ordre": [
     7,
     2,
@@ -5021,7 +5027,7 @@
    "heure": "22:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "VIENTO AUSTRAL",
@@ -5034,7 +5040,13 @@
     "8": "RECHAZADO",
     "9": "NA NI NA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    2,
+    9,
+    7
+   ],
    "ordre": [
     5,
     7,
