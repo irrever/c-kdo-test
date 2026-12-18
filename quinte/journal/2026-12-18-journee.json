@@ -4399,7 +4399,7 @@
    "heure": "21:21",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "AL LATAFAH",
@@ -4410,7 +4410,13 @@
     "6": "MOISSANITE",
     "7": "VISIONHEIRESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    1,
+    6,
+    5
+   ],
    "ordre": [
     4,
     3,
@@ -4917,7 +4923,7 @@
    "heure": "21:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "PEPITA MIA",
@@ -4934,7 +4940,13 @@
     "12": "THITIKUL",
     "13": "NO LA QUIERO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    13,
+    10,
+    1
+   ],
    "ordre": [
     10,
     5,
