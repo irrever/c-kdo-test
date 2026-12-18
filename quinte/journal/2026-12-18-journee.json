@@ -496,7 +496,7 @@
    "heure": "18:58",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ORASHI",
@@ -516,7 +516,13 @@
     "15": "FIRST LADY STAR",
     "16": "LIGHTNING BONNIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    14,
+    4,
+    8
+   ],
    "ordre": [
     12,
     9,
@@ -2705,7 +2711,7 @@
    "heure": "18:40",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MY WINNER RUSH",
@@ -2720,7 +2726,13 @@
     "10": "MOLITOR FLIGNY",
     "11": "MOZART LA LONDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    6,
+    8,
+    7,
+    4
+   ],
    "ordre": [
     8,
     10,
@@ -3740,7 +3752,7 @@
    "heure": "19:10",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "AL LEITH GLORY",
@@ -3928,7 +3940,7 @@
    "heure": "18:52",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MARIO'S SWEET GIRL",
@@ -3939,7 +3951,13 @@
     "6": "SOMERSET MIA",
     "7": "BELLA JAK"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    3,
+    7,
+    4
+   ],
    "ordre": [
     6,
     3,
