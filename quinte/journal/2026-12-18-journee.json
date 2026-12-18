@@ -1087,7 +1087,7 @@
    "heure": "14:00",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NOTRE DECIMA MAS",
@@ -1106,7 +1106,13 @@
     "14": "NO STRESS MACHINE",
     "15": "GWADA CONCEPT"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    8,
+    12,
+    4
+   ],
    "ordre": [
     2,
     1,
@@ -1181,7 +1187,7 @@
    "heure": "14:35",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "OBSTINATION",
@@ -1867,7 +1873,7 @@
    "heure": "14:18",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LIOR DE SASSY",
@@ -1883,7 +1889,13 @@
     "11": "LORD THOMAS",
     "12": "LUCKY DU MINON"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    7,
+    12,
+    11
+   ],
    "ordre": [
     7,
     10,
@@ -2881,7 +2893,7 @@
    "heure": "14:30",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MURAAD",
@@ -2900,7 +2912,13 @@
     "14": "LAHOUB NR",
     "15": "SIHRLAU"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    14,
+    1,
+    10
+   ],
    "ordre": [
     2,
     1,
