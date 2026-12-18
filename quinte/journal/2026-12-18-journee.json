@@ -1087,7 +1087,7 @@
    "heure": "14:00",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "NOTRE DECIMA MAS",
@@ -1766,7 +1766,7 @@
    "heure": "13:43",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LIBELLULE",
@@ -1786,7 +1786,13 @@
     "15": "LADY DES SOURCES",
     "16": "LADY D'HELIOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    16,
+    15,
+    5,
+    3
+   ],
    "ordre": [
     15,
     8,
