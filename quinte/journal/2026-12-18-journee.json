@@ -697,7 +697,7 @@
    "heure": "20:15",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "WINE PALACE",
@@ -715,7 +715,13 @@
     "15": "MIDNIGHT RODEO",
     "16": "SODA ZABEEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    6,
+    7,
+    10
+   ],
    "ordre": [
     1,
     4,
@@ -4219,7 +4225,7 @@
    "heure": "20:20",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CARAMEL BLUE",
@@ -4235,7 +4241,13 @@
     "11": "PROMENADE QUEEN",
     "12": "FIB"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    10,
+    5,
+    3
+   ],
    "ordre": [
     11,
     1,
@@ -4721,7 +4733,7 @@
    "heure": "20:30",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "VOY SALIENDO",
@@ -4733,7 +4745,13 @@
     "7": "MY GREAT",
     "8": "TAP LUCKY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    4,
+    3,
+    7
+   ],
    "ordre": [
     8,
     3,
