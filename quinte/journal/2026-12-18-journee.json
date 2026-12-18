@@ -396,7 +396,7 @@
    "heure": "18:23",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MACKAYA",
@@ -415,7 +415,13 @@
     "14": "PERCEVAL",
     "15": "LACALAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    8,
+    9,
+    2
+   ],
    "ordre": [
     5,
     11,
@@ -2601,7 +2607,7 @@
    "heure": "18:05",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NO LIMIT PEJI",
@@ -2618,7 +2624,13 @@
     "12": "NALIUS",
     "13": "NEWTON FRECA"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    10,
+    11,
+    1,
+    5
+   ],
    "ordre": [
     12,
     13,
@@ -2693,7 +2705,7 @@
    "heure": "18:40",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "MY WINNER RUSH",
@@ -3632,7 +3644,7 @@
    "heure": "18:35",
    "distance": 2410,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MUTAAWID",
@@ -3647,7 +3659,13 @@
     "10": "PRIMO LARA",
     "11": "FIGHTER'S SPIRIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    9,
+    11,
+    10
+   ],
    "ordre": [
     11,
     7,
@@ -3814,7 +3832,7 @@
    "heure": "18:23",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MAHOVLICH",
@@ -3829,7 +3847,13 @@
     "10": "HOLY COW",
     "11": "HEARTWIND"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    8,
+    9,
+    4
+   ],
    "ordre": [
     7,
     10,
