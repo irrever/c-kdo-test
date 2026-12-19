@@ -1225,7 +1225,7 @@
    "heure": "12:47",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "IPALIO",
@@ -1244,7 +1244,13 @@
     "14": "JOUR DE FETE",
     "15": "HELIOS SI"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    15,
+    11,
+    2,
+    10
+   ],
    "ordre": [
     7,
     8,
@@ -1774,7 +1780,7 @@
    "heure": "12:31",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NINA D'ANGE",
@@ -1787,7 +1793,13 @@
     "8": "NANA DES BRIERES",
     "9": "NEW DEFI"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    3,
+    6,
+    4
+   ],
    "ordre": [
     1,
     8,
@@ -1862,7 +1874,7 @@
    "heure": "13:03",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "JACK LUX",
