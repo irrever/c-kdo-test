@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-20",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-20/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-19T22:08:01+00:00",
+  "presse": {
+    "parier": [
+      14,
+      16,
+      3,
+      7,
+      12,
+      8,
+      2,
+      17
+    ],
+    "cinq": null,
+    "bases": [
+      14,
+      16,
+      3
+    ],
+    "outsiders": [
+      10,
+      15,
+      11,
+      5,
+      4,
+      18,
+      9,
+      1,
+      6,
+      13
+    ],
+    "belles": [
+      7,
+      12,
+      8,
+      2,
+      17
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 15,
+      "nom": "KEVIN PRINCE",
+      "score": 0.7196,
+      "rang": 1,
+      "p_victoire": 0.1072,
+      "p_top5": 0.4885
+    },
+    {
+      "numero": 12,
+      "nom": "KISS ME AGAIN",
+      "score": 0.7157,
+      "rang": 2,
+      "p_victoire": 0.1042,
+      "p_top5": 0.481
+    },
+    {
+      "numero": 2,
+      "nom": "DOMENIK JET",
+      "score": 0.713,
+      "rang": 3,
+      "p_victoire": 0.1042,
+      "p_top5": 0.4759
+    },
+    {
+      "numero": 7,
+      "nom": "KHEO VIVANCIERE",
+      "score": 0.6807,
+      "rang": 4,
+      "p_victoire": 0.0894,
+      "p_top5": 0.4259
+    },
+    {
+      "numero": 5,
+      "nom": "KINGEN MEARAS",
+      "score": 0.6478,
+      "rang": 5,
+      "p_victoire": 0.0768,
+      "p_top5": 0.3791
+    },
+    {
+      "numero": 17,
+      "nom": "KAISER",
+      "score": 0.62,
+      "rang": 6,
+      "p_victoire": 0.0663,
+      "p_top5": 0.3399
+    },
+    {
+      "numero": 14,
+      "nom": "KARMA POWER",
+      "score": 0.5882,
+      "rang": 7,
+      "p_victoire": 0.0582,
+      "p_top5": 0.299
+    },
+    {
+      "numero": 1,
+      "nom": "SAVASTANO",
+      "score": 0.5827,
+      "rang": 8,
+      "p_victoire": 0.0566,
+      "p_top5": 0.2929
+    },
+    {
+      "numero": 3,
+      "nom": "MAX OCCAGNES",
+      "score": 0.5482,
+      "rang": 9,
+      "p_victoire": 0.0486,
+      "p_top5": 0.2553
+    },
+    {
+      "numero": 9,
+      "nom": "CAMERON",
+      "score": 0.548,
+      "rang": 10,
+      "p_victoire": 0.0483,
+      "p_top5": 0.2554
+    },
+    {
+      "numero": 10,
+      "nom": "KOALA BLUE",
+      "score": 0.5329,
+      "rang": 11,
+      "p_victoire": 0.0454,
+      "p_top5": 0.2413
+    },
+    {
+      "numero": 18,
+      "nom": "KNOCKONWOOD",
+      "score": 0.5199,
+      "rang": 12,
+      "p_victoire": 0.0426,
+      "p_top5": 0.2281
+    },
+    {
+      "numero": 8,
+      "nom": "KRYSTAL PIYA",
+      "score": 0.5042,
+      "rang": 13,
+      "p_victoire": 0.0399,
+      "p_top5": 0.2147
+    },
+    {
+      "numero": 11,
+      "nom": "ZOOM DIAMANT",
+      "score": 0.4933,
+      "rang": 14,
+      "p_victoire": 0.0375,
+      "p_top5": 0.2027
+    },
+    {
+      "numero": 16,
+      "nom": "CALL ME GLEIPNER",
+      "score": 0.4574,
+      "rang": 15,
+      "p_victoire": 0.0313,
+      "p_top5": 0.1746
+    },
+    {
+      "numero": 4,
+      "nom": "EXPRESS D'ARC",
+      "score": 0.4097,
+      "rang": 16,
+      "p_victoire": 0.0249,
+      "p_top5": 0.1409
+    },
+    {
+      "numero": 6,
+      "nom": "KAXIG IN",
+      "score": 0.3388,
+      "rang": 17,
+      "p_victoire": 0.0185,
+      "p_top5": 0.1047
+    }
+  ]
+}

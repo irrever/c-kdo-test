@@ -1,0 +1,196 @@
+{
+  "box": [
+    15,
+    12,
+    2,
+    7,
+    5,
+    17
+  ],
+  "top5": [
+    15,
+    12,
+    2,
+    7,
+    5
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 15,
+      "nom": "KEVIN PRINCE",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4885,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "KISS ME AGAIN",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.481,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "DOMENIK JET",
+      "rang": 3,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.4759,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "KHEO VIVANCIERE",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4259,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "KINGEN MEARAS",
+      "rang": 5,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3791,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 17,
+      "nom": "KAISER",
+      "rang": 6,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3399,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "KARMA POWER",
+      "rang": 7,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.299,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "SAVASTANO",
+      "rang": 8,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.2929,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "MAX OCCAGNES",
+      "rang": 9,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.2553,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "CAMERON",
+      "rang": 10,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.2554,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "KOALA BLUE",
+      "rang": 11,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2413,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 18,
+      "nom": "KNOCKONWOOD",
+      "rang": 12,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2281,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "KRYSTAL PIYA",
+      "rang": 13,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.2147,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "ZOOM DIAMANT",
+      "rang": 14,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2027,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "CALL ME GLEIPNER",
+      "rang": 15,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1746,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "EXPRESS D'ARC",
+      "rang": 16,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1409,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "KAXIG IN",
+      "rang": 17,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.1047,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-20",
+  "r": 1,
+  "c": 4,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-19T22:08:07+00:00"
+}

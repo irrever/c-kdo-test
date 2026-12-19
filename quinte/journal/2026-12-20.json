@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-20",
+ "retroactif": false,
+ "fige_le": "2026-12-19T22:08:09",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 15,
+   "nom": "KEVIN PRINCE",
+   "score": 0.719585545946507,
+   "p_victoire": 0.1072,
+   "p_top3": 0.30814,
+   "p_top5": 0.48855
+  },
+  {
+   "numero": 12,
+   "nom": "KISS ME AGAIN",
+   "score": 0.7157345801769391,
+   "p_victoire": 0.10416,
+   "p_top3": 0.30105,
+   "p_top5": 0.48103
+  },
+  {
+   "numero": 2,
+   "nom": "DOMENIK JET",
+   "score": 0.7130240373766494,
+   "p_victoire": 0.10416,
+   "p_top3": 0.298815,
+   "p_top5": 0.475945
+  },
+  {
+   "numero": 7,
+   "nom": "KHEO VIVANCIERE",
+   "score": 0.6806881878634226,
+   "p_victoire": 0.089435,
+   "p_top3": 0.262865,
+   "p_top5": 0.425855
+  },
+  {
+   "numero": 5,
+   "nom": "KINGEN MEARAS",
+   "score": 0.6478144680235823,
+   "p_victoire": 0.076755,
+   "p_top3": 0.22899,
+   "p_top5": 0.37909
+  },
+  {
+   "numero": 17,
+   "nom": "KAISER",
+   "score": 0.6199572778138891,
+   "p_victoire": 0.06634,
+   "p_top3": 0.202255,
+   "p_top5": 0.33988
+  },
+  {
+   "numero": 14,
+   "nom": "KARMA POWER",
+   "score": 0.5882446495806845,
+   "p_victoire": 0.058245,
+   "p_top3": 0.176755,
+   "p_top5": 0.299015
+  },
+  {
+   "numero": 1,
+   "nom": "SAVASTANO",
+   "score": 0.5826509901536729,
+   "p_victoire": 0.056635,
+   "p_top3": 0.17305,
+   "p_top5": 0.2929
+  },
+  {
+   "numero": 3,
+   "nom": "MAX OCCAGNES",
+   "score": 0.5482362266072849,
+   "p_victoire": 0.048645,
+   "p_top3": 0.149925,
+   "p_top5": 0.25533
+  },
+  {
+   "numero": 9,
+   "nom": "CAMERON",
+   "score": 0.547983643534703,
+   "p_victoire": 0.04826,
+   "p_top3": 0.14857,
+   "p_top5": 0.255425
+  },
+  {
+   "numero": 10,
+   "nom": "KOALA BLUE",
+   "score": 0.5329184759904948,
+   "p_victoire": 0.045445,
+   "p_top3": 0.140275,
+   "p_top5": 0.24129
+  },
+  {
+   "numero": 18,
+   "nom": "KNOCKONWOOD",
+   "score": 0.519902577544996,
+   "p_victoire": 0.04261,
+   "p_top3": 0.132025,
+   "p_top5": 0.228115
+  },
+  {
+   "numero": 8,
+   "nom": "KRYSTAL PIYA",
+   "score": 0.504220387204559,
+   "p_victoire": 0.039915,
+   "p_top3": 0.124105,
+   "p_top5": 0.21468
+  },
+  {
+   "numero": 11,
+   "nom": "ZOOM DIAMANT",
+   "score": 0.49332531767290533,
+   "p_victoire": 0.03753,
+   "p_top3": 0.116825,
+   "p_top5": 0.20272
+  },
+  {
+   "numero": 16,
+   "nom": "CALL ME GLEIPNER",
+   "score": 0.45739027164414237,
+   "p_victoire": 0.031315,
+   "p_top3": 0.098585,
+   "p_top5": 0.174605
+  },
+  {
+   "numero": 4,
+   "nom": "EXPRESS D'ARC",
+   "score": 0.4096941345012178,
+   "p_victoire": 0.024885,
+   "p_top3": 0.079295,
+   "p_top5": 0.140865
+  },
+  {
+   "numero": 6,
+   "nom": "KAXIG IN",
+   "score": 0.3387532470545562,
+   "p_victoire": 0.018465,
+   "p_top3": 0.058475,
+   "p_top5": 0.104705
+  }
+ ],
+ "ordre_predit": [
+  15,
+  12,
+  2,
+  7,
+  5
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     15,
+     12,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.009875,
+    "par_combinaison": 0.009875
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.034795,
+    "par_combinaison": 0.00869875
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.0733,
+    "par_combinaison": 0.007330000000000001
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.12293,
+    "par_combinaison": 0.0061465
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00515,
+    "par_combinaison": 0.00515
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.019515,
+    "par_combinaison": 0.0039030000000000002
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.04572,
+    "par_combinaison": 0.003048
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17,
+     14
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.082815,
+    "par_combinaison": 0.002366142857142857
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.003075,
+    "par_combinaison": 0.003075
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.013005,
+    "par_combinaison": 0.0021674999999999997
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17,
+     14
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.031865,
+    "par_combinaison": 0.0015173809523809523
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17,
+     14,
+     1
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.06515,
+    "par_combinaison": 0.0011633928571428572
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     15,
+     12,
+     2,
+     7,
+     5,
+     17,
+     14,
+     1,
+     3
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.11037,
+    "par_combinaison": 0.0008759523809523809
+   }
+  ]
+ }
+}
