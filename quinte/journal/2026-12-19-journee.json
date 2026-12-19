@@ -5996,7 +5996,7 @@
    "heure": "23:21",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MANSOUR",
@@ -6009,7 +6009,13 @@
     "8": "TORCELLO",
     "9": "IRON CHARGER"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    7,
+    5,
+    1
+   ],
    "ordre": [
     2,
     8,
@@ -6617,7 +6623,7 @@
    "heure": "23:12",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "HYPER ALPHA",
@@ -6634,7 +6640,13 @@
     "12": "VOLTAJE",
     "13": "ASTROMELIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    11,
+    10,
+    8,
+    2
+   ],
    "ordre": [
     11,
     1,
