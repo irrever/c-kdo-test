@@ -2954,7 +2954,7 @@
    "heure": "19:34",
    "distance": 3200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LILI BALL",
@@ -2970,7 +2970,13 @@
     "11": "LARMES DE JOIE",
     "12": "MY SAGA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    5,
+    3,
+    7
+   ],
    "ordre": [
     4,
     6,
@@ -3045,7 +3051,7 @@
    "heure": "20:06",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 6,
    "noms": {
     "1": "LILY DES ROSES",
@@ -3561,7 +3567,7 @@
    "heure": "19:50",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "HIGHEST QUALITY",
@@ -3576,7 +3582,13 @@
     "10": "BAROLO ROSSO",
     "11": "CANAVARO WIKING"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    9,
+    8,
+    1,
+    3
+   ],
    "ordre": [
     10,
     11,
@@ -5346,7 +5358,7 @@
    "heure": "19:51",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "J J MONET",
@@ -5357,7 +5369,13 @@
     "6": "BOLTOUTTATHEBLUE",
     "7": "VALIANT GIRL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    2,
+    7,
+    6
+   ],
    "ordre": [
     2,
     6,
@@ -6018,7 +6036,7 @@
    "heure": "19:57",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "YAELLA",
@@ -6037,7 +6055,13 @@
     "14": "STUPENDA",
     "15": "LA RUMBERA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    14,
+    8,
+    3
+   ],
    "ordre": [
     5,
     2,
