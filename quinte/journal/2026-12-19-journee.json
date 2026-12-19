@@ -5645,7 +5645,7 @@
    "heure": "21:21",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "PRETTY GEISHA",
@@ -5655,7 +5655,13 @@
     "5": "TONGUE TWISTER",
     "6": "BIRDIE ROSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    5,
+    2,
+    1
+   ],
    "ordre": [
     2,
     3,
@@ -6298,7 +6304,7 @@
    "heure": "21:22",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "PLURAL",
@@ -6316,7 +6322,13 @@
     "13": "RUBIA MORENA",
     "14": "SEEKING THE DOLCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    4,
+    6,
+    1,
+    2
+   ],
    "ordre": [
     3,
     1,
