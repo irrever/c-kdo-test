@@ -506,7 +506,7 @@
    "heure": "16:25",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "IDOLE OF LOVE",
@@ -520,7 +520,13 @@
     "9": "CELIAZ",
     "10": "COMPETIVO"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    10,
+    5,
+    2,
+    8
+   ],
    "ordre": [
     4,
     3,
@@ -2414,7 +2420,7 @@
    "heure": "16:07",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "GREAT PROMISE",
@@ -2433,7 +2439,13 @@
     "15": "LIANE",
     "16": "CHONATA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    3,
+    14,
+    1
+   ],
    "ordre": [
     1,
     12,
@@ -4138,7 +4150,7 @@
    "heure": "16:30",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "MOON SLAP",
@@ -4868,7 +4880,7 @@
    "heure": "16:30",
    "distance": 3200,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "PIONEER PETE",
