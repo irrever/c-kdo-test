@@ -110,7 +110,7 @@
    "heure": "13:58",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "OVER THE HILL",
@@ -1425,7 +1425,7 @@
    "heure": "13:51",
    "distance": 2925,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LASCO DE LOU",
@@ -1440,7 +1440,13 @@
     "10": "KING MAKER",
     "11": "MARC AURELE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    10,
+    6,
+    9
+   ],
    "ordre": [
     2,
     6,
@@ -1981,7 +1987,7 @@
    "heure": "13:40",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "YIDDISH",
@@ -2000,7 +2006,13 @@
     "14": "PAR ICI LA MONNAIE",
     "15": "KA ZAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    10,
+    6,
+    15
+   ],
    "ordre": [
     1,
     12,
@@ -3589,7 +3601,7 @@
    "heure": "14:00",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOBEL DE BUSSET",
@@ -3605,7 +3617,13 @@
     "11": "NEW LOVE",
     "12": "NIOSCO DE CONROS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    9,
+    1,
+    7
+   ],
    "ordre": [
     11,
     6,
@@ -4325,7 +4343,7 @@
    "heure": "13:35",
    "distance": 4900,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "SNAP FISH",
@@ -4338,7 +4356,13 @@
     "8": "SAINT INVICTUS",
     "9": "CORSICAN CAPER"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    4,
+    6,
+    3
+   ],
    "ordre": [
     2,
     1,
@@ -4413,7 +4437,7 @@
    "heure": "14:10",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "MARK OF GOLD",
