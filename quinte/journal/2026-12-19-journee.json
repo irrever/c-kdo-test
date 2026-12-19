@@ -2857,7 +2857,7 @@
    "heure": "19:02",
    "distance": 2150,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ANAHEIM",
@@ -2873,7 +2873,13 @@
     "11": "PERD PAS L'NORD",
     "12": "HONEYBLISS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    3,
+    5,
+    4
+   ],
    "ordre": [
     2,
     7,
@@ -3364,7 +3370,7 @@
    "heure": "18:44",
    "distance": 2125,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "ZODIAK PS",
@@ -3379,7 +3385,13 @@
     "10": "DAFNA",
     "11": "VALESCO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    1,
+    8,
+    10
+   ],
    "ordre": [
     11,
     10,
@@ -5151,7 +5163,7 @@
    "heure": "18:52",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "DIAMOND DEB",
@@ -5162,7 +5174,13 @@
     "6": "MOORINGS",
     "7": "SOUL SILENT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    4,
+    6,
+    1
+   ],
    "ordre": [
     6,
     2,
