@@ -1030,7 +1030,7 @@
    "heure": "11:43",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KIRA BO FACE",
@@ -1045,7 +1045,13 @@
     "10": "KALINKA DU GRENAT",
     "11": "KAZAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    7,
+    9,
+    10
+   ],
    "ordre": [
     4,
     2,
@@ -1120,7 +1126,7 @@
    "heure": "12:15",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "ICARE DES CHAMPS",
@@ -1668,7 +1674,7 @@
    "heure": "11:59",
    "distance": 4000,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ISISDELAGARDE AA",
@@ -1681,7 +1687,13 @@
     "8": "STINGO AA",
     "9": "SHERKARA AA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    8,
+    9,
+    6
+   ],
    "ordre": [
     2,
     3,
