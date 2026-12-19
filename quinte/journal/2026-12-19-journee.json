@@ -206,7 +206,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ICARE DU FAOUET",
@@ -226,7 +226,13 @@
     "15": "HATE YOU BEYLEV",
     "16": "IDEFIX JIHEM"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    12,
+    4,
+    14,
+    2
+   ],
    "ordre": [
     8,
     9,
@@ -2197,7 +2203,7 @@
    "heure": "14:50",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "MARQUIS MARINE",
@@ -3716,7 +3722,7 @@
    "heure": "14:30",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MAXELL MAD",
@@ -3732,7 +3738,13 @@
     "11": "MAMBO DE L'AUMOY",
     "12": "MALIN GERSOIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    11,
+    5,
+    10,
+    7
+   ],
    "ordre": [
     12,
     7,
@@ -3807,7 +3819,7 @@
    "heure": "15:00",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "MABROUCK DE THEZAN",
@@ -4548,7 +4560,7 @@
    "heure": "14:45",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "FIERCELY PROUD",
@@ -4558,7 +4570,11 @@
     "5": "CALLISTO DU NORD",
     "6": "FOLIE GOLITH"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    3
+   ],
    "ordre": [
     5,
     4,
