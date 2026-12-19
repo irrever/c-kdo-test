@@ -408,7 +408,7 @@
    "heure": "15:50",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "JAYA DU QUENNE",
@@ -425,7 +425,13 @@
     "12": "JOSELITO DU VIVIER",
     "13": "HORIZON D'EYMY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    11,
+    9,
+    4
+   ],
    "ordre": [
     12,
     1,
@@ -2310,7 +2316,7 @@
    "heure": "15:32",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MITSUKO",
@@ -2327,7 +2333,13 @@
     "12": "MISTRAL DIVIN",
     "13": "MIGHTY RAFFLES"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    12,
+    6,
+    1
+   ],
    "ordre": [
     2,
     11,
@@ -2402,7 +2414,7 @@
    "heure": "16:07",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "GREAT PROMISE",
@@ -4029,7 +4041,7 @@
    "heure": "16:00",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NICOLETTE MESS",
@@ -4045,7 +4057,13 @@
     "11": "NEW CHANCE",
     "12": "NOMINEE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    9,
+    7,
+    12
+   ],
    "ordre": [
     11,
     3,
@@ -4752,7 +4770,7 @@
    "heure": "15:55",
    "distance": 4800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "RESPLENDENT GREY",
@@ -4769,7 +4787,13 @@
     "12": "BLUEY",
     "13": "LEAVE OF ABSENCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    12,
+    11,
+    10,
+    5
+   ],
    "ordre": [
     12,
     2,
