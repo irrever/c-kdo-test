@@ -3051,7 +3051,7 @@
    "heure": "20:06",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "LILY DES ROSES",
@@ -3061,7 +3061,13 @@
     "5": "EXXPERT",
     "6": "ASTRAL DREAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    5,
+    3,
+    2
+   ],
    "ordre": [
     1,
     4,
@@ -3663,7 +3669,7 @@
    "heure": "20:22",
    "distance": 2625,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "OCEAN EYES",
@@ -3675,7 +3681,13 @@
     "7": "ALVENA MATTEUS",
     "8": "TEATOX"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    3,
+    8,
+    2
+   ],
    "ordre": [
     6,
     5,
@@ -5443,7 +5455,7 @@
    "heure": "20:22",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LION'S SHARE",
@@ -5459,7 +5471,13 @@
     "11": "LOUDEN",
     "12": "B. B.'S BIG BUDDY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    2,
+    5,
+    3
+   ],
    "ordre": [
     4,
     8,
@@ -6136,7 +6154,7 @@
    "heure": "20:24",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "EL LAZLO",
@@ -6155,7 +6173,13 @@
     "14": "SHOW ME LOVE",
     "15": "MI TATA ERIC"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    6,
+    3,
+    2,
+    1
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
