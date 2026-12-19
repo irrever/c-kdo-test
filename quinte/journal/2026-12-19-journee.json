@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MEMORIAL",
@@ -29,7 +29,13 @@
     "14": "MAJOR DU BELVER",
     "15": "MELIUS AVIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    12,
+    10,
+    13
+   ],
    "ordre": [
     9,
     4,
@@ -1325,7 +1331,7 @@
    "heure": "13:19",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NINA ERA",
@@ -1338,7 +1344,13 @@
     "8": "NALISMA",
     "9": "NALA DE SMARVES"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    9,
+    3,
+    5
+   ],
    "ordre": [
     4,
     7,
@@ -1874,7 +1886,7 @@
    "heure": "13:03",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JACK LUX",
@@ -1888,7 +1900,13 @@
     "9": "IQUEM D'ERABLE",
     "10": "LOUIS MALPIC AA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    10,
+    7,
+    1
+   ],
    "ordre": [
     1,
     7,
@@ -1963,7 +1981,7 @@
    "heure": "13:40",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "3min",
    "partants": 15,
    "noms": {
     "1": "YIDDISH",
@@ -4307,7 +4325,7 @@
    "heure": "13:35",
    "distance": 4900,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "SNAP FISH",
