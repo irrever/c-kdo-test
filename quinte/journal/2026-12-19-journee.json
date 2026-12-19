@@ -1126,7 +1126,7 @@
    "heure": "12:15",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ICARE DES CHAMPS",
@@ -1144,7 +1144,13 @@
     "13": "JOOST D'OLERON",
     "14": "GISARO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    12,
+    13,
+    8,
+    3
+   ],
    "ordre": [
     7,
     13,
@@ -1768,7 +1774,7 @@
    "heure": "12:31",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "NINA D'ANGE",
