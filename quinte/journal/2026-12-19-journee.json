@@ -601,7 +601,7 @@
    "heure": "17:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NELSON DE CHANLECY",
@@ -618,7 +618,13 @@
     "12": "CHECK THIS GARDE",
     "14": "ISMAELE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    5,
+    6,
+    3
+   ],
    "ordre": [
     2,
     5,
@@ -693,7 +699,7 @@
    "heure": "17:35",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "FAR WEST BI",
@@ -2620,7 +2626,7 @@
    "heure": "17:17",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "DIVINE CHRISNAT",
@@ -2639,7 +2645,13 @@
     "14": "IL GRANDE BLACK",
     "15": "SIR WALTER"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    6,
+    5,
+    2
+   ],
    "ordre": [
     4,
     10,
@@ -3074,7 +3086,7 @@
    "heure": "17:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MERCURY",
@@ -3085,7 +3097,12 @@
     "6": "JOSHUA KS",
     "7": "SATCHMO BO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    2,
+    4
+   ],
    "ordre": [
     6,
     1,
@@ -3153,7 +3170,7 @@
    "heure": "17:40",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 7,
    "noms": {
     "1": "IVORY GREEN",
@@ -4350,7 +4367,7 @@
    "heure": "17:30",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "INCROYABLE TALENT",
@@ -4370,7 +4387,13 @@
     "15": "HOOKER DU PECH",
     "16": "KAPTAIN DE CRISTAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    3,
+    15,
+    1
+   ],
    "ordre": [
     2,
     8,
