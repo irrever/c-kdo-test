@@ -841,7 +841,7 @@
    "heure": "10:41",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "LILLY DE GOUYE",
@@ -854,7 +854,13 @@
     "8": "LADY DE MONGOCHY",
     "9": "LAVAMA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    6,
+    9,
+    2
+   ],
    "ordre": [
     2,
     7,
@@ -929,7 +935,7 @@
    "heure": "11:11",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "LONGING VENESI",
