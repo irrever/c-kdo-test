@@ -699,7 +699,7 @@
    "heure": "17:35",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "FAR WEST BI",
@@ -716,7 +716,13 @@
     "12": "LUMINOSITY",
     "13": "LEWIS RIVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    2,
+    12,
+    3
+   ],
    "ordre": [
     5,
     3,
@@ -791,7 +797,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "KOCKTAIL WOOD",
@@ -2726,7 +2732,7 @@
    "heure": "17:52",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "WAZEER",
@@ -2740,7 +2746,13 @@
     "9": "DAYNIGHT",
     "10": "ALLA COPPELLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    1,
+    9,
+    7
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -3170,7 +3182,7 @@
    "heure": "17:40",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "IVORY GREEN",
@@ -3181,7 +3193,13 @@
     "6": "FAVARA STAR",
     "7": "THE TROOPER"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    6,
+    1,
+    2
+   ],
    "ordre": [
     6,
     7,
@@ -3249,7 +3267,7 @@
    "heure": "18:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 7,
    "noms": {
     "1": "NEVADA OV",
