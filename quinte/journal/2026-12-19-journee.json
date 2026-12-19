@@ -5817,7 +5817,7 @@
    "heure": "22:22",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "OPERATNTHUNDERBOLT",
@@ -5828,7 +5828,13 @@
     "6": "STAR OF THE GUN",
     "7": "PROJECT"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    2,
+    3,
+    4
+   ],
    "ordre": [
     5,
     3,
@@ -6507,7 +6513,7 @@
    "heure": "22:32",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "KALICHE",
