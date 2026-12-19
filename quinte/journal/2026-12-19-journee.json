@@ -5902,7 +5902,7 @@
    "heure": "22:51",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "GHOSTS LIL SECRET",
@@ -5915,7 +5915,13 @@
     "8": "STORM MIAMI",
     "9": "MALIBU SMART"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    6,
+    5,
+    3
+   ],
    "ordre": [
     9,
     6,
@@ -6513,7 +6519,7 @@
    "heure": "22:32",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KALICHE",
@@ -6530,7 +6536,13 @@
     "12": "HIERRO FUNDIDO",
     "13": "MY RESILIENCE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    13,
+    4,
+    6
+   ],
    "ordre": [
     7,
     12,
@@ -6605,7 +6617,7 @@
    "heure": "23:12",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "HYPER ALPHA",
