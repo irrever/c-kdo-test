@@ -5552,7 +5552,7 @@
    "heure": "20:51",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NEODERA",
@@ -5564,7 +5564,13 @@
     "7": "BLACK CHERRY",
     "8": "MY PERFECT LADY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    5,
+    3,
+    7
+   ],
    "ordre": [
     8,
     1,
@@ -6193,7 +6199,7 @@
    "heure": "20:52",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "CAPO AZZURRA",
@@ -6211,7 +6217,13 @@
     "13": "REY DE PIURA",
     "14": "TWISTED GEM"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    12,
+    9,
+    4
+   ],
    "ordre": [
     12,
     9,
