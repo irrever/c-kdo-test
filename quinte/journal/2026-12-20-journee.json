@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "OLIVIA DE MER",
@@ -26,7 +26,13 @@
     "11": "ORIGINE CASTELLE",
     "12": "OLDHAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    7,
+    6,
+    5,
+    12
+   ],
    "ordre": [
     12,
     9,
@@ -1320,7 +1326,7 @@
    "heure": "13:25",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "INTERACTIV",
@@ -1331,7 +1337,13 @@
     "6": "EIGHTH NOTE",
     "7": "TIFFANY TWISTED"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    4,
+    7,
+    2
+   ],
    "ordre": [
     4,
     3,
@@ -1699,7 +1711,7 @@
    "heure": "13:03",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MALICIOSO",
@@ -1717,7 +1729,13 @@
     "13": "MYSTIC MAN",
     "14": "MISS MAGIQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    13,
+    10,
+    7
+   ],
    "ordre": [
     10,
     8,
@@ -1792,7 +1810,7 @@
    "heure": "13:40",
    "distance": 2800,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "M.T.RAMOS",
@@ -2887,7 +2905,7 @@
    "heure": "13:00",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MILLE VOLTS JERSOP",
@@ -2905,7 +2923,13 @@
     "13": "MOLIERE SAUTONNE",
     "14": "MUSCADET"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    14,
+    10,
+    9,
+    8
+   ],
    "ordre": [
     10,
     13,
@@ -2980,7 +3004,7 @@
    "heure": "13:30",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NEW QUEEN DUEM",
