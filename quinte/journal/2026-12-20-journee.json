@@ -2932,7 +2932,7 @@
    "heure": "20:06",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "CANNCITY",
@@ -2944,7 +2944,13 @@
     "7": "MAX WIN",
     "8": "MARIBELLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    1,
+    7,
+    4
+   ],
    "ordre": [
     6,
     2,
