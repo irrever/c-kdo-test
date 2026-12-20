@@ -1,0 +1,166 @@
+{
+  "box": [
+    7,
+    12,
+    16,
+    14,
+    10,
+    3
+  ],
+  "top5": [
+    7,
+    12,
+    16,
+    14,
+    10
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 7,
+      "nom": "CENTRICAL",
+      "rang": 1,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.5748,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "ROULETTE",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.503,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "STARAC",
+      "rang": 3,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4593,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "TAMYZ",
+      "rang": 4,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4488,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "SPANISH BREEZE CEN",
+      "rang": 5,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4115,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "QUIET KING",
+      "rang": 6,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.3941,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "KLIFF BERE",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.341,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "CASSIUS",
+      "rang": 8,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.3392,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "BONNIE MOON",
+      "rang": 9,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3379,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "ZAHYANA",
+      "rang": 10,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2896,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "CARDINAL POINT",
+      "rang": 11,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.2862,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "AGADOR",
+      "rang": 12,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.2777,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "MISTER GATZ",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1761,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "LE LAVANDOU",
+      "rang": 14,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.1608,
+      "categorie": "belle",
+      "retenu": true
+    }
+  ],
+  "date": "2026-12-21",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-20T22:09:01+00:00"
+}

@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-21",
+ "retroactif": false,
+ "fige_le": "2026-12-20T22:09:02",
+ "hippodrome": "DEAUVILLE",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 7,
+   "nom": "CENTRICAL",
+   "score": 0.6632110047934986,
+   "p_victoire": 0.13117,
+   "p_top3": 0.37064,
+   "p_top5": 0.574815
+  },
+  {
+   "numero": 12,
+   "nom": "ROULETTE",
+   "score": 0.6219364334145789,
+   "p_victoire": 0.107345,
+   "p_top3": 0.312365,
+   "p_top5": 0.502955
+  },
+  {
+   "numero": 16,
+   "nom": "STARAC",
+   "score": 0.594575673411621,
+   "p_victoire": 0.095685,
+   "p_top3": 0.28043,
+   "p_top5": 0.45935
+  },
+  {
+   "numero": 14,
+   "nom": "TAMYZ",
+   "score": 0.5877078092921804,
+   "p_victoire": 0.09285,
+   "p_top3": 0.2745,
+   "p_top5": 0.44884
+  },
+  {
+   "numero": 10,
+   "nom": "SPANISH BREEZE CEN",
+   "score": 0.5630679475763443,
+   "p_victoire": 0.081545,
+   "p_top3": 0.246955,
+   "p_top5": 0.411465
+  },
+  {
+   "numero": 3,
+   "nom": "QUIET KING",
+   "score": 0.5512575984871277,
+   "p_victoire": 0.077605,
+   "p_top3": 0.23505,
+   "p_top5": 0.39405
+  },
+  {
+   "numero": 1,
+   "nom": "KLIFF BERE",
+   "score": 0.5155163408527293,
+   "p_victoire": 0.06597,
+   "p_top3": 0.20137,
+   "p_top5": 0.341045
+  },
+  {
+   "numero": 2,
+   "nom": "CASSIUS",
+   "score": 0.5121758288882227,
+   "p_victoire": 0.065485,
+   "p_top3": 0.200515,
+   "p_top5": 0.33915
+  },
+  {
+   "numero": 6,
+   "nom": "BONNIE MOON",
+   "score": 0.5104173780324303,
+   "p_victoire": 0.065055,
+   "p_top3": 0.19809,
+   "p_top5": 0.3379
+  },
+  {
+   "numero": 9,
+   "nom": "ZAHYANA",
+   "score": 0.4701879981043503,
+   "p_victoire": 0.05398,
+   "p_top3": 0.167335,
+   "p_top5": 0.289585
+  },
+  {
+   "numero": 11,
+   "nom": "CARDINAL POINT",
+   "score": 0.4666916669134112,
+   "p_victoire": 0.053195,
+   "p_top3": 0.165755,
+   "p_top5": 0.28622
+  },
+  {
+   "numero": 13,
+   "nom": "AGADOR",
+   "score": 0.46293718302713144,
+   "p_victoire": 0.051495,
+   "p_top3": 0.159325,
+   "p_top5": 0.27769
+  },
+  {
+   "numero": 8,
+   "nom": "MISTER GATZ",
+   "score": 0.3501666177163333,
+   "p_victoire": 0.03043,
+   "p_top3": 0.09797,
+   "p_top5": 0.1761
+  },
+  {
+   "numero": 5,
+   "nom": "LE LAVANDOU",
+   "score": 0.3326496415365898,
+   "p_victoire": 0.02819,
+   "p_top3": 0.0897,
+   "p_top5": 0.160835
+  }
+ ],
+ "ordre_predit": [
+  7,
+  12,
+  16,
+  14,
+  10
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     7,
+     12,
+     16
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01165,
+    "par_combinaison": 0.01165
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.040975,
+    "par_combinaison": 0.01024375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.08787,
+    "par_combinaison": 0.008787
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.153275,
+    "par_combinaison": 0.0076637499999999996
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.006545,
+    "par_combinaison": 0.006545
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.02546,
+    "par_combinaison": 0.005092
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.062865,
+    "par_combinaison": 0.004191
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3,
+     1
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.116815,
+    "par_combinaison": 0.0033375714285714285
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004375,
+    "par_combinaison": 0.004375
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.01971,
+    "par_combinaison": 0.0032849999999999997
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3,
+     1
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.05056,
+    "par_combinaison": 0.0024076190476190478
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3,
+     1,
+     2
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.107175,
+    "par_combinaison": 0.0019138392857142859
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     7,
+     12,
+     16,
+     14,
+     10,
+     3,
+     1,
+     2,
+     6
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.20137,
+    "par_combinaison": 0.001598174603174603
+   }
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-21",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-21/R1/C1",
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-20T22:08:54+00:00",
+  "presse": {
+    "parier": [
+      3,
+      2,
+      14,
+      10,
+      1,
+      5,
+      13,
+      16
+    ],
+    "cinq": null,
+    "bases": [
+      3,
+      2
+    ],
+    "outsiders": [
+      6,
+      12,
+      8,
+      7,
+      9,
+      11,
+      15
+    ],
+    "belles": [
+      14,
+      10,
+      1,
+      5,
+      13,
+      16
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 7,
+      "nom": "CENTRICAL",
+      "score": 0.6632,
+      "rang": 1,
+      "p_victoire": 0.1312,
+      "p_top5": 0.5748
+    },
+    {
+      "numero": 12,
+      "nom": "ROULETTE",
+      "score": 0.6219,
+      "rang": 2,
+      "p_victoire": 0.1073,
+      "p_top5": 0.503
+    },
+    {
+      "numero": 16,
+      "nom": "STARAC",
+      "score": 0.5946,
+      "rang": 3,
+      "p_victoire": 0.0957,
+      "p_top5": 0.4593
+    },
+    {
+      "numero": 14,
+      "nom": "TAMYZ",
+      "score": 0.5877,
+      "rang": 4,
+      "p_victoire": 0.0929,
+      "p_top5": 0.4488
+    },
+    {
+      "numero": 10,
+      "nom": "SPANISH BREEZE CEN",
+      "score": 0.5631,
+      "rang": 5,
+      "p_victoire": 0.0815,
+      "p_top5": 0.4115
+    },
+    {
+      "numero": 3,
+      "nom": "QUIET KING",
+      "score": 0.5513,
+      "rang": 6,
+      "p_victoire": 0.0776,
+      "p_top5": 0.3941
+    },
+    {
+      "numero": 1,
+      "nom": "KLIFF BERE",
+      "score": 0.5155,
+      "rang": 7,
+      "p_victoire": 0.066,
+      "p_top5": 0.341
+    },
+    {
+      "numero": 2,
+      "nom": "CASSIUS",
+      "score": 0.5122,
+      "rang": 8,
+      "p_victoire": 0.0655,
+      "p_top5": 0.3392
+    },
+    {
+      "numero": 6,
+      "nom": "BONNIE MOON",
+      "score": 0.5104,
+      "rang": 9,
+      "p_victoire": 0.0651,
+      "p_top5": 0.3379
+    },
+    {
+      "numero": 9,
+      "nom": "ZAHYANA",
+      "score": 0.4702,
+      "rang": 10,
+      "p_victoire": 0.054,
+      "p_top5": 0.2896
+    },
+    {
+      "numero": 11,
+      "nom": "CARDINAL POINT",
+      "score": 0.4667,
+      "rang": 11,
+      "p_victoire": 0.0532,
+      "p_top5": 0.2862
+    },
+    {
+      "numero": 13,
+      "nom": "AGADOR",
+      "score": 0.4629,
+      "rang": 12,
+      "p_victoire": 0.0515,
+      "p_top5": 0.2777
+    },
+    {
+      "numero": 8,
+      "nom": "MISTER GATZ",
+      "score": 0.3502,
+      "rang": 13,
+      "p_victoire": 0.0304,
+      "p_top5": 0.1761
+    },
+    {
+      "numero": 5,
+      "nom": "LE LAVANDOU",
+      "score": 0.3326,
+      "rang": 14,
+      "p_victoire": 0.0282,
+      "p_top5": 0.1608
+    }
+  ]
+}
