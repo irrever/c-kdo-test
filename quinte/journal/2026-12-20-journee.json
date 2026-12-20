@@ -1032,7 +1032,7 @@
    "heure": "11:43",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "RICKSHAW",
@@ -1046,7 +1046,13 @@
     "9": "IMANO",
     "10": "JACQUEMONTII"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    9,
+    1,
+    10
+   ],
    "ordre": [
     1,
     2,
@@ -1121,7 +1127,7 @@
    "heure": "12:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "RAAGI",
@@ -1482,7 +1488,7 @@
    "heure": "11:59",
    "distance": 2800,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LOUKA DES AULNES",
@@ -1501,7 +1507,13 @@
     "14": "MAISY DU DONJON",
     "15": "MISTER DU LOISIR"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    11,
+    15,
+    14,
+    9
+   ],
    "ordre": [
     12,
     7,
