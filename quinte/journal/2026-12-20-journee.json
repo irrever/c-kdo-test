@@ -302,7 +302,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "SAVASTANO",
@@ -323,7 +323,13 @@
     "17": "KAISER",
     "18": "KNOCKONWOOD"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    14,
+    16,
+    1
+   ],
    "ordre": [
     15,
     12,
@@ -2123,7 +2129,7 @@
    "heure": "15:32",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 18,
    "noms": {
     "1": "INTRIGUE DE VIETTE",
@@ -3433,7 +3439,7 @@
    "heure": "15:30",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LORD DE BUCHATIERE",
@@ -3450,7 +3456,13 @@
     "12": "LEADER DE VENEL",
     "13": "LISA DU VIGNAC"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    12,
+    1,
+    13,
+    6
+   ],
    "ordre": [
     13,
     12,
