@@ -845,7 +845,7 @@
    "heure": "10:35",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NAKOTA",
@@ -857,7 +857,13 @@
     "7": "INCI",
     "8": "MAGIC MIDNIGHT"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    7,
+    5,
+    1
+   ],
    "ordre": [
     7,
     6,
@@ -932,7 +938,7 @@
    "heure": "11:08",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "MARMARA STAR",
