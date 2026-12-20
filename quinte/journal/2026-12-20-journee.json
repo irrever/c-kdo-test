@@ -302,7 +302,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 17,
    "noms": {
     "1": "SAVASTANO",
@@ -2024,7 +2024,7 @@
    "heure": "14:50",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MAMOUNIA DE LUBLE",
@@ -2042,7 +2042,13 @@
     "13": "MAGISTRALO BELLO",
     "14": "MINUS DE CHENU"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    9,
+    12,
+    1,
+    5
+   ],
    "ordre": [
     11,
     4,
@@ -3226,7 +3232,7 @@
    "heure": "14:30",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "KRUG LOVER",
@@ -3248,7 +3254,13 @@
     "17": "ERNESTO ROC",
     "18": "JEROCASH DE PHYT'S"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    14,
+    10,
+    2,
+    6
+   ],
    "ordre": [
     11,
     14,
@@ -3323,7 +3335,7 @@
    "heure": "15:00",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LUTIN DES RACQUES",
@@ -3340,7 +3352,13 @@
     "12": "LUPIN LA GARETTE",
     "13": "LIZA MARCEAUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    12,
+    4,
+    9,
+    11
+   ],
    "ordre": [
     13,
     12,
