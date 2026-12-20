@@ -2746,7 +2746,7 @@
    "heure": "19:02",
    "distance": 2600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "AGOUREIL",
@@ -2758,7 +2758,13 @@
     "7": "AL HABISSET",
     "8": "ALYAQUT"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    6,
+    3,
+    1
+   ],
    "ordre": [
     2,
     5,
