@@ -604,7 +604,7 @@
    "heure": "17:00",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KOOGOO GAAGAA",
@@ -619,7 +619,13 @@
     "10": "LISBONNE DRY",
     "11": "LIONHEART"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    11,
+    6,
+    9
+   ],
    "ordre": [
     10,
     9,
@@ -2343,7 +2349,7 @@
    "heure": "16:42",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MANDOKI",
@@ -2361,7 +2367,13 @@
     "13": "D'ORSAY",
     "14": "ROSISSIM"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    7,
+    14,
+    11
+   ],
    "ordre": [
     2,
     3,
@@ -3663,7 +3675,7 @@
    "heure": "16:30",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KOKIN DE ROUAISSE",
@@ -3678,7 +3690,13 @@
     "10": "INSTINCT DU RENARD",
     "11": "JUSTICE PROUVEE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    1,
+    2,
+    11
+   ],
    "ordre": [
     8,
     9,
