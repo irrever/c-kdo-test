@@ -204,7 +204,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NIGHT FOR YOU",
@@ -221,7 +221,13 @@
     "12": "NUEVO CASH",
     "13": "NINJA DE L'ENVOL"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    12,
+    13,
+    6
+   ],
    "ordre": [
     11,
     10,
@@ -1916,7 +1922,7 @@
    "heure": "14:15",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "KIRMANE DE LAVAU",
@@ -1937,7 +1943,13 @@
     "16": "KEL AIR D'EOLE",
     "17": "JANGO DU THANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    14,
+    9,
+    13,
+    12
+   ],
    "ordre": [
     17,
     14,
@@ -3115,7 +3127,7 @@
    "heure": "14:00",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MASCOTTE GEKA",
@@ -3133,7 +3145,13 @@
     "13": "MARIEVA DAY",
     "14": "MOUNA D'OLIVERIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    12,
+    4,
+    2,
+    13
+   ],
    "ordre": [
     12,
     13,
@@ -3208,7 +3226,7 @@
    "heure": "14:30",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 18,
    "noms": {
     "1": "KRUG LOVER",
