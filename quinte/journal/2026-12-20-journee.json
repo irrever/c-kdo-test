@@ -107,7 +107,7 @@
    "heure": "13:58",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOIRE INTENSE",
@@ -123,7 +123,13 @@
     "11": "ICE KILLER GAR",
     "12": "NEUILLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    8,
+    4,
+    10
+   ],
    "ordre": [
     4,
     6,
@@ -1810,7 +1816,7 @@
    "heure": "13:40",
    "distance": 2800,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "M.T.RAMOS",
@@ -1829,7 +1835,13 @@
     "14": "DAMISELA",
     "15": "JUNIOR BERDIERE"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    1,
+    5,
+    8,
+    10
+   ],
    "ordre": [
     11,
     14,
@@ -1904,7 +1916,7 @@
    "heure": "14:15",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 17,
    "noms": {
     "1": "KIRMANE DE LAVAU",
@@ -3004,7 +3016,7 @@
    "heure": "13:30",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NEW QUEEN DUEM",
@@ -3022,7 +3034,13 @@
     "13": "NEO MATCH",
     "14": "NINO DES ANDRAUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    14,
+    1,
+    8,
+    7
+   ],
    "ordre": [
     12,
     7,
@@ -3097,7 +3115,7 @@
    "heure": "14:00",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MASCOTTE GEKA",
