@@ -2839,7 +2839,7 @@
    "heure": "19:34",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MORPHEWAN",
@@ -2851,7 +2851,13 @@
     "7": "NOVA HOPE",
     "8": "BREIZH MOON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    8,
+    4,
+    7
+   ],
    "ordre": [
     2,
     3,
@@ -2926,7 +2932,7 @@
    "heure": "20:06",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "CANNCITY",
