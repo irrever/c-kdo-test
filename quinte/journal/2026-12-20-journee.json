@@ -1127,7 +1127,7 @@
    "heure": "12:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "RAAGI",
@@ -1143,7 +1143,13 @@
     "11": "TABASCO STAR",
     "12": "WITH ANNIE LUCK"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    7,
+    4,
+    6
+   ],
    "ordre": [
     4,
     2,
@@ -1588,7 +1594,7 @@
    "heure": "12:31",
    "distance": 2200,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NUREYEV DES GLENAN",
@@ -1606,7 +1612,13 @@
     "13": "NASSFELD",
     "14": "NARVAL DU PINAGUET"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    5,
+    11,
+    10,
+    14
+   ],
    "ordre": [
     11,
     8,
