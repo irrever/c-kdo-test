@@ -1224,7 +1224,7 @@
    "heure": "12:47",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "WALENCIA",
@@ -1239,7 +1239,13 @@
     "10": "AREYOUSURE",
     "11": "CITY OF TROY"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    2,
+    11,
+    4
+   ],
    "ordre": [
     9,
     11,
@@ -1693,7 +1699,7 @@
    "heure": "13:03",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MALICIOSO",
@@ -2881,7 +2887,7 @@
    "heure": "13:00",
    "distance": 2725,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MILLE VOLTS JERSOP",
