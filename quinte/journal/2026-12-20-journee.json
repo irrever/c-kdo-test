@@ -700,7 +700,7 @@
    "heure": "17:35",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "JACKPOT MEARAS",
@@ -2448,7 +2448,7 @@
    "heure": "17:17",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "HE TOUCHED ME",
@@ -2466,7 +2466,13 @@
     "13": "BELL SONG",
     "14": "ALICANTO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    4,
+    9,
+    10
+   ],
    "ordre": [
     13,
     7,
