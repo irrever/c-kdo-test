@@ -335,7 +335,9 @@ def _profil_course(course, lignes, par_numero):
     """Profil de la course du jour : type, distance, peloton, poids, corde, monte, difficultés."""
     discipline = course.get("discipline") or ""
     distance = int(course["distance"])
-    n = len(lignes)
+    # Les chiffres de la course portent sur les partants qui prennent le départ ; un non-partant reste dans le classement.
+    partants = [l for l in lignes if par_numero.get(l["numero"], {}).get("statut_part") != "NP"]
+    n = len(partants)
     faits = []   # (titre, texte, nature) ; nature = "mesuré" ou "contexte"
 
     if distance < 1600:
@@ -355,7 +357,7 @@ def _profil_course(course, lignes, par_numero):
         taille = "grand peloton"
     faits.append(("Taille du peloton", "%d partants : %s. Contexte Turfin : le favori gagne 44 %% en peloton de 8 ou moins, 20 %% à 16 partants et plus." % (n, taille), "contexte"))
 
-    poids = [(par_numero[l["numero"]].get("pds_calc_hand_partant"), l) for l in lignes]
+    poids = [(par_numero.get(l["numero"], {}).get("pds_calc_hand_partant"), l) for l in partants]
     poids = [(p, l) for p, l in poids if p is not None]
     if discipline in ("Plat", "Obstacle") and len(poids) >= 3:
         lourd = max(poids, key=lambda x: x[0])
@@ -366,7 +368,7 @@ def _profil_course(course, lignes, par_numero):
     elif discipline in ("Attelé", "Monté", "Trot attelé", "Trot monté"):
         faits.append(("Poids", "Pas de poids au trot : le handicap ne joue pas dans cette course.", "mesuré"))
 
-    cordes = [(par_numero[l["numero"]].get("place_corde_partant"), l) for l in lignes]
+    cordes = [(par_numero.get(l["numero"], {}).get("place_corde_partant"), l) for l in partants]
     cordes = [(c, l) for c, l in cordes if c is not None]
     if discipline in ("Plat", "Obstacle") and cordes:
         exterieures = [l["numero"] for c, l in cordes if int(c) >= max(1, int(0.7 * n))]
@@ -378,7 +380,7 @@ def _profil_course(course, lignes, par_numero):
 
     elo = _charger_elo_trot_attele()
     monte = []
-    for l in lignes:
+    for l in partants:
         drv = (l["driver"] or "").upper()
         rang_elo = elo.get(drv)
         if rang_elo:
@@ -388,7 +390,7 @@ def _profil_course(course, lignes, par_numero):
         faits.append(("Qui le monte", ("Drivers classés au top 20 ELO (instantané du 4 novembre 2026) : " + " ; ".join(monte))
                       if monte else "Aucun driver du jour dans le top 20 ELO.", "contexte"))
 
-    premieres = [l["numero"] for l in lignes if par_numero[l["numero"]].get("deferrer_partant_first_time")]
+    premieres = [l["numero"] for l in partants if par_numero.get(l["numero"], {}).get("deferrer_partant_first_time")]
     if premieres:
         faits.append(("Premiers déferrages", "n° %s : premier déferrage de leur fiche (Turfin : effet positif observé, non validé sur nos données)." % ", ".join(str(x) for x in premieres), "contexte"))
 
@@ -401,7 +403,7 @@ def _profil_course(course, lignes, par_numero):
     return "<ol class='profil'>%s</ol>" % items
 
 
-def _distinction(lignes, prob):
+def _distinction(lignes, prob, non_partants=frozenset()):
     """Rang par rang : probabilités et écart avec le cheval suivant. Marque le groupe de tête."""
     lignes_html = []
     for i, l in enumerate(lignes[:8], 1):
@@ -410,10 +412,11 @@ def _distinction(lignes, prob):
         ecart = (l["score"] - suivant["score"]) * 100 if suivant else None
         serre = ecart is not None and ecart < 2.0
         dans_top5 = "Top 5" if i <= 5 else "Hors top 5"
+        nom = html.escape(l["nom"]) + (" <span class='tag np'>non-partant</span>" if n in non_partants else "")
         lignes_html.append(
             "<tr><td>%d</td><td class='num'>%s</td><td>%s</td><td class='num'>%s</td><td class='num'>%s</td>"
             "<td class='num'>%s</td><td><span class='tag %s'>%s</span></td></tr>" % (
-                i, n, html.escape(l["nom"]), pct(prob["victoire"][n]), pct(prob["top5"][n]),
+                i, n, nom, pct(prob["victoire"][n]), pct(prob["top5"][n]),
                 ("%.1f pts" % ecart) if ecart is not None else "—",
                 "info" if i <= 5 else "", dans_top5 + (" · groupe serré" if serre and i <= 5 else "")))
     return ("<div class='wrap'><table><thead><tr><th>Rang</th><th class='num'>N°</th><th>Cheval</th>"
@@ -428,7 +431,7 @@ def _statistiques_chevaux(course, lignes):
     par_numero = {p["num_partant"]: p for p in course["partants"]}
     lignes_html = []
     for l in lignes:
-        p = par_numero[l["numero"]]
+        p = par_numero.get(l["numero"], {})
         com = ""
         for c in ((p.get("interne_note_partant") or {}).get("comments") or []):
             if c.get("label") == "Aptitudes":
@@ -440,9 +443,11 @@ def _statistiques_chevaux(course, lignes):
         except (TypeError, ValueError):
             gains = "—"
         chrono = p.get("reduction_km") or "—"
+        np_tag = " <span class='tag np'>non-partant</span>" if p.get("statut_part") == "NP" else ""
         lignes_html.append(
-            "<tr><td>n°%d %s</td><td class='num'>%s</td><td class='num'>%s</td><td class='num'>%s</td></tr>" % (
-                l["numero"], html.escape(l["nom"]), html.escape(gains), html.escape(str(chrono)), html.escape(top5)))
+            "<tr><td>n°%d %s%s</td><td class='num'>%s</td><td class='num'>%s</td><td class='num'>%s</td></tr>" % (
+                l["numero"], html.escape(l["nom"]), np_tag, html.escape(gains), html.escape(str(chrono)),
+                html.escape(top5)))
     return ("<table><thead><tr><th>Cheval</th><th class='num'>Gains de carrière</th>"
             "<th class='num'>Réduction km</th><th class='num'>Top 5 sur la distance</th></tr></thead>"
             "<tbody>%s</tbody></table>" % "".join(lignes_html))
@@ -657,15 +662,38 @@ def _pourcent(x):
     return ("%.1f %%" % (100 * x)).replace(".", ",")
 
 
-def _reaction_html(lignes, arrivee, journal, disqualifies):
-    """Explication de l'écart entre le choix du modèle et l'arrivée réelle, cheval par cheval."""
+def _enumeration(textes):
+    """« A » ; « A et B » ; « A, B et C »."""
+    return textes[0] if len(textes) == 1 else ", ".join(textes[:-1]) + " et " + textes[-1]
+
+
+# Au-dessous de ce poids, la forme ne peut pas expliquer un rang dans la note (version v2 : poids nul).
+SEUIL_POIDS_FORME = 0.05
+
+
+def _phrase_forme(p_forme):
+    """Ce que dit le rapport d'une forme récente faible, selon le poids réel de ce critère dans la note."""
+    if p_forme >= SEUIL_POIDS_FORME:
+        return " Sa forme récente était faible ; elle pèse %s de la note." % _pourcent(p_forme)
+    return (" Sa forme récente était faible, mais ce critère pèse %s de la note : il ne peut pas expliquer ce rang."
+            % _pourcent(p_forme))
+
+
+def _reaction_html(lignes, arrivee, journal, disqualifies, non_partants=frozenset(), poids=None):
+    """Explication de l'écart entre le choix du modèle et l'arrivée réelle, cheval par cheval. Un non-partant de notre
+    choix n'est ni un raté ni une erreur du modèle : il n'a pas pris le départ. `disqualifies` : {numéro: motif officiel} ;
+    `poids` : poids affichés de la méthode qui a produit le pronostic figé."""
+    poids = poids or methodes.poids_de(methodes.VERSION)
+    p_chronos = poids.get("chronos", 0.0)
+    p_forme = poids.get("forme_cheval", 0.0)
     rang_pred = {l["numero"]: i + 1 for i, l in enumerate(lignes)}
     par_num = {l["numero"]: l for l in lignes}
     rang_arr = {n: i + 1 for i, n in enumerate(arrivee)}
     pred5 = [l["numero"] for l in lignes[:5]]
     arr5 = arrivee[:5]
     bien = [n for n in pred5 if n in arr5]
-    rates = [n for n in pred5 if n not in arr5]
+    forfaits = [n for n in pred5 if n in non_partants]
+    rates = [n for n in pred5 if n not in arr5 and n not in non_partants]
     surprises = [n for n in arr5 if n not in pred5]
 
     def nom(n):
@@ -690,17 +718,24 @@ def _reaction_html(lignes, arrivee, journal, disqualifies):
         items.append("<p class='concl'><strong>Bien vu</strong> : %s.</p>" % ", ".join(
             "%s (prévu %s, arrivé %s)" % (nom(n), prevu(n), arrive(n)) for n in bien))
 
+    for n in forfaits:
+        items.append("<p class='concl'><strong>Non-partant</strong> : %s, prévu %s, n'a pas pris le départ. "
+                     "Notre choix a été figé avant son forfait : il ne compte pas dans l'arrivée.</p>" % (
+                         nom(n), prevu(n)))
+
     for n in rates:
         l = par_num[n]
         if n in disqualifies:
-            items.append("<p class='concl'><strong>Raté</strong> : %s, prévu %s, n'a pas fini : disqualifié pour allure irrégulière. "
-                         "Aucune note ne permet de prévoir ce type d'incident.</p>" % (nom(n), prevu(n)))
+            motif = disqualifies[n]   # motif officiel de l'arrivée, ex. « Disqualifié pour allure irrégulière »
+            items.append("<p class='concl'><strong>Raté</strong> : %s, prévu %s, n'a pas fini : %s. "
+                         "Aucune note ne permet de prévoir ce type d'incident.</p>" % (
+                             nom(n), prevu(n), html.escape(motif[:1].lower() + motif[1:])))
             continue
         forts, faibles, liste_faibles = forces_txt(l)
         texte = "<strong>Raté</strong> : %s, prévu %s, arrivé %s. Points forts du modèle : %s. Points faibles : %s." % (
             nom(n), prevu(n), arrive(n), forts, faibles)
         if any(f.startswith("forme") for f in liste_faibles):
-            texte += " Sa forme récente était faible. Elle pèse 25 % de la note : les autres critères l'ont compensée."
+            texte += _phrase_forme(p_forme)
         items.append("<p class='concl'>%s</p>" % texte)
 
     for n in surprises:
@@ -711,8 +746,8 @@ def _reaction_html(lignes, arrivee, journal, disqualifies):
         texte = ("<strong>Surprise</strong> : %s, arrivé %s alors que nous le prévoyions %s. "
                  "Points forts : %s. Points faibles : %s.") % (nom(n), arrive(n), prevu(n), forts, faibles)
         if any(f.startswith("chronos") for f in liste_faibles):
-            texte += (" Ses chronos étaient faibles (critère à 20 % de la note) alors qu'il a bien fini : "
-                      "notre note l'a probablement pénalisé à tort.")
+            texte += (" Ses chronos étaient faibles (critère à %s de la note) alors qu'il a bien fini : "
+                      "notre note l'a probablement pénalisé à tort.") % _pourcent(p_chronos)
         items.append("<p class='concl'>%s</p>" % texte)
 
     gagnant = arrivee[0] if arrivee else None
@@ -726,10 +761,15 @@ def _reaction_html(lignes, arrivee, journal, disqualifies):
 
     retenir = []
     tous = [n for n in rates + surprises if n in par_num and n not in disqualifies]
-    if any(any(f.startswith("chronos") for f in forces_txt(par_num[n])[2]) for n in tous):
-        retenir.append("Le critère chronos (20 % de la note) a pénalisé des chevaux qui ont bien fini : à vérifier sur les prochaines courses.")
-    if any(any(f.startswith("forme") for f in forces_txt(par_num[n])[2]) for n in rates if n in par_num and n not in disqualifies):
-        retenir.append("La forme récente (25 % de la note) a été sous-pesée pour un partant qui a tout de même bien couru : à surveiller.")
+    chronos_faibles = [n for n in tous if any(f.startswith("chronos") for f in forces_txt(par_num[n])[2])]
+    if chronos_faibles:
+        retenir.append("Le critère chronos (%s de la note) était faible pour %s : à vérifier sur les prochaines courses." % (
+            _pourcent(p_chronos), _enumeration(["n°%d %s" % (n, par_num[n]["nom"]) for n in chronos_faibles])))
+    forme_faible = [n for n in rates if n in par_num and n not in disqualifies
+                    and any(f.startswith("forme") for f in forces_txt(par_num[n])[2])]
+    if forme_faible and p_forme >= SEUIL_POIDS_FORME:
+        retenir.append("La forme récente (%s de la note) était faible pour %s : à surveiller." % (
+            _pourcent(p_forme), _enumeration(["n°%d %s" % (n, par_num[n]["nom"]) for n in forme_faible])))
     if disqualifies:
         retenir.append("Les disqualifications ne se prévoient pas avec nos données.")
     retenir.append("Une seule course ne suffit pas à modifier le modèle : le bilan cumulé dans le journal reste la mesure à suivre.")
@@ -794,7 +834,9 @@ def _bloc_officiel(course, lignes, date, arrivee, chemin_page):
     Renvoie (HTML, rapports Quinté+ publiés).
     """
     noms = {l["numero"]: l["nom"] for l in lignes}
-    disq = {p["num_partant"] for p in course["partants"] if p.get("statut_part") == "AI"}
+    disq = {p["num_partant"]: (p.get("texte_place_arrivee") or "Disqualifié") for p in course["partants"]
+            if p.get("statut_part") == "AI"}
+    non_partants = {p["num_partant"] for p in course["partants"] if p.get("statut_part") == "NP"}
     grand = "".join(
         "<div class='cell'><b>%d</b><span class='nom'>%s</span><small>%s</small></div>" % (
             n, html.escape(noms.get(n, "")), ["1er", "2e", "3e", "4e", "5e"][i])
@@ -814,7 +856,10 @@ def _bloc_officiel(course, lignes, date, arrivee, chemin_page):
             for i in range(min(5, len(pred))))
         comparaison = ("<table class='res-tab'><thead><tr><th>Rang</th><th>Notre choix</th><th>Arrivée</th></tr></thead>"
                        "<tbody>%s</tbody></table>" % lignes_cmp)
-    reaction = _reaction_html(lignes, arrivee, j, disq) if j is not None else ""
+    reaction = ""
+    if j is not None:   # les poids sont ceux de la méthode qui a produit le pronostic figé
+        reaction = _reaction_html(lignes, arrivee, j, disq, non_partants,
+                                  poids=methodes.poids_de(_version_du_pronostic(j)))
     rapports, publie = _lignes_rapports(chemin_page, arrivee)
 
     bloc = (
@@ -1265,27 +1310,29 @@ def generer(chemin_page, avec_cotes=False, journee=None, fige_le=None, vigilance
     compatibilité et ignorés. final : pronostic final historique (ancienne méthode), s'il existe."""
     course = ae.charger_etat(chemin_page)
     version = _version_du_pronostic(soir)
-    lignes_live = ae.analyser(course, version)
-    ordres = ae.simuler(lignes_live, sensibilite=methodes.sensibilite(version))
-    prob_live = ae.probabilites(ordres, lignes_live)
-    combis_live = ae.combinaisons_en_box(ordres, lignes_live)
     par_numero = {p["num_partant"]: p for p in course["partants"]}
-    par_live = {l["numero"]: l for l in lignes_live}
     if soir and soir.get("chevaux"):
+        # Pronostic figé : notes, ordre et probabilités viennent du journal, sans recalcul. La simulation est rejouée
+        # avec la même graine : elle redonne les jeux et les boîtes du figement. Un non-partant déclaré depuis reste.
+        lignes = ae.lignes_figees(course, soir["chevaux"])
+        ordres = ae.simuler(lignes, sensibilite=methodes.sensibilite(version))
         figes = {c["numero"]: c for c in soir["chevaux"]}
-        classement = sorted(figes, key=lambda n: (-figes[n]["score"], n))
+        classement = [l["numero"] for l in lignes]
         noms = {n: figes[n]["nom"] for n in figes}
         prob = {"victoire": {n: figes[n]["p_victoire"] for n in figes},
                 "top3": {n: figes[n]["p_top3"] for n in figes},
                 "top5": {n: figes[n]["p_top5"] for n in figes}}
-        combis = soir.get("combinaisons") or combis_live
+        combis = soir.get("combinaisons") or ae.combinaisons_en_box(ordres, lignes)
         ordre = list(soir.get("ordre_predit") or classement[:5])
     else:
-        classement = [l["numero"] for l in lignes_live]
-        noms = {l["numero"]: l["nom"] for l in lignes_live}
-        prob, combis = prob_live, combis_live
+        lignes = ae.analyser(course, version)
+        ordres = ae.simuler(lignes, sensibilite=methodes.sensibilite(version))
+        classement = [l["numero"] for l in lignes]
+        noms = {l["numero"]: l["nom"] for l in lignes}
+        prob = ae.probabilites(ordres, lignes)
+        combis = ae.combinaisons_en_box(ordres, lignes)
         ordre = classement[:5]
-    lignes = [par_live[n] for n in classement if n in par_live]
+    par_lignes = {l["numero"]: l for l in lignes}
     jeux = ae.jeux(ordres, lignes) if len(lignes) >= 2 else {}
     reco = ae.recommandation_par_type(combis)
     np_set = {n for n, p in par_numero.items() if p.get("statut_part") == "NP"}
@@ -1309,11 +1356,11 @@ def generer(chemin_page, avec_cotes=False, journee=None, fige_le=None, vigilance
     chevaux_html = []
     for i, n in enumerate(classement, start=1):
         p = par_numero.get(n, {})
-        l = par_live.get(n)
+        l = par_lignes.get(n)
         driver = (l or {}).get("driver") or (p.get("monte") or {}).get("nom_monte") or ""
         entraineur = (l or {}).get("entraineur") or (p.get("entraineur") or {}).get("nom_entraineur") or ""
         np_tag = " <span class='tag np'>non-partant</span>" if n in np_set else ""
-        detail = _critere_cheval(l, p, course.get("discipline")) if (l and n not in np_set) else ""
+        detail = _critere_cheval(l, p, course.get("discipline")) if l else ""
         chevaux_html.append(
             "<li class='cheval'><div class='cheval-tete'><span class='rang'>%d</span><div>"
             "<div class='nom'>n°%s %s%s</div><div class='sous'>%s · %s</div></div></div>"
@@ -1357,7 +1404,7 @@ def generer(chemin_page, avec_cotes=False, journee=None, fige_le=None, vigilance
         "<details class='card'><summary>Statistiques Equidia</summary>%s</details>"
     ) % (top5, fav_txt, boite, _resume_final_html(final), "".join(chevaux_html),
          ae.BUDGET_COMBINAISONS, recos, _boites_html(combis, reco), _jeux_simples_html(jeux),
-         _distinction(lignes, prob), _profil_course(course, lignes, par_numero),
+         _distinction(lignes, prob, np_set), _profil_course(course, lignes, par_numero),
          ("<details class='card'><summary>Avis combiné : presse et notre modèle</summary>%s</details>" % _avis_html(avis))
          if avis else "",
          _methode_html(version), _statistiques_chevaux(course, lignes))

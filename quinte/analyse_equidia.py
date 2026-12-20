@@ -106,6 +106,27 @@ def valeur_note(partant, cle):
     return None if v is None else float(v)
 
 
+def ligne_partant(course, p):
+    """Données du modèle pour un partant : musique et notes par critère, sans note globale. La note globale se calcule
+    ensuite, sur l'ensemble des partants."""
+    musique = (p.get("cheval") or {}).get("musique") or p.get("musique")
+    m_score, nb = score_musique(musique, _famille(course.get("discipline")))
+    composantes = {"musique": m_score}
+    for cle in ["aptitudes", "forme_cheval", "chronos", "tandem", "conditions", "bruits_ecuries"]:
+        composantes[cle] = valeur_note(p, cle)
+    return {
+        "numero": p["num_partant"],
+        "nom": p["cheval"]["nom_cheval"],
+        "driver": (p.get("monte") or {}).get("nom_monte"),
+        "entraineur": (p.get("entraineur") or {}).get("nom_entraineur"),
+        "musique": musique,
+        "nb_courses_musique": nb,
+        "score": None,
+        "composantes": composantes,
+        "manquants": [cle for cle in methodes.NOTES if composantes.get(cle) is None],
+    }
+
+
 def analyser(course, version=None):
     """Lignes du modèle, de la meilleure note à la moins bonne. version : « v1 » ou « v2 » (par défaut, la méthode
     courante). Une page déjà publiée se rend avec la version qui a calculé son pronostic, pour rester identique."""
@@ -114,28 +135,31 @@ def analyser(course, version=None):
     for p in course["partants"]:
         if p.get("statut_part") == "NP":
             continue  # non-partant exclu (les disqualifiés à l'arrivée restent des partants)
-        musique = (p.get("cheval") or {}).get("musique") or p.get("musique")
-        m_score, nb = score_musique(musique, _famille(course.get("discipline")))
-        composantes = {"musique": m_score}
-        for cle in ["aptitudes", "forme_cheval", "chronos", "tandem", "conditions", "bruits_ecuries"]:
-            composantes[cle] = valeur_note(p, cle)
-        lignes.append({
-            "numero": p["num_partant"],
-            "nom": p["cheval"]["nom_cheval"],
-            "driver": (p.get("monte") or {}).get("nom_monte"),
-            "entraineur": (p.get("entraineur") or {}).get("nom_entraineur"),
-            "musique": musique,
-            "nb_courses_musique": nb,
-            "score": None,
-            "composantes": composantes,
-            "manquants": [cle for cle in methodes.NOTES if composantes.get(cle) is None],
-        })
+        lignes.append(ligne_partant(course, p))
     # Calcul après la boucle. Version 2 : une note absente prend la moyenne des partants. Version 1 : elle compte 0,5.
     rows = [[l["composantes"].get(cle) for cle in methodes.NOTES] for l in lignes]
     notes = methodes.score_v1(rows) if version == "v1" else methodes.score_v2(rows)
     for l, note in zip(lignes, notes):
         l["score"] = note
     # Tri déterministe : d'abord par note, puis par numéro. Ainsi le résultat ne dépend pas de l'ordre de la page.
+    lignes.sort(key=lambda x: (-x["score"], x["numero"]))
+    return lignes
+
+
+def lignes_figees(course, figes):
+    """Lignes du pronostic figé : tous les partants du figement, avec la note et l'ordre du journal. Rien n'est
+    recalculé. Un partant déclaré non-partant depuis reste dans la liste ; ses critères sont lus sur sa fiche."""
+    par_numero = {p["num_partant"]: p for p in course["partants"]}
+    lignes = []
+    for c in figes:
+        p = par_numero.get(c["numero"])
+        if p is not None:
+            l = ligne_partant(course, p)
+        else:
+            l = {"numero": c["numero"], "nom": c["nom"], "driver": None, "entraineur": None, "musique": None,
+                 "nb_courses_musique": 0, "score": None, "composantes": {}, "manquants": list(methodes.NOTES)}
+        l["score"] = c["score"]
+        lignes.append(l)
     lignes.sort(key=lambda x: (-x["score"], x["numero"]))
     return lignes
 
