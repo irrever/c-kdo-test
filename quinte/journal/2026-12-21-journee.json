@@ -507,7 +507,7 @@
    "heure": "16:50",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "HASAPIKO",
@@ -526,7 +526,13 @@
     "14": "KAPANI",
     "15": "SONNAZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    12,
+    3,
+    7
+   ],
    "ordre": [
     11,
     3,
@@ -2173,7 +2179,7 @@
    "heure": "16:32",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NIKY DE LA CROU",
@@ -2190,7 +2196,13 @@
     "12": "NOBILUS BAR",
     "13": "NASHAAB"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    4,
+    9,
+    12
+   ],
    "ordre": [
     11,
     12,
@@ -2265,7 +2277,7 @@
    "heure": "17:07",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 18,
    "noms": {
     "1": "MOLENE DE L'ITON",
