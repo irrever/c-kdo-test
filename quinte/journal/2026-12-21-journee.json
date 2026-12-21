@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "KLIFF BERE",
@@ -28,7 +28,13 @@
     "14": "TAMYZ",
     "16": "STARAC"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    6,
+    14,
+    1
+   ],
    "ordre": [
     7,
     12,
@@ -1736,7 +1742,7 @@
    "heure": "14:12",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 18,
    "noms": {
     "1": "KONG DODVILLE",
