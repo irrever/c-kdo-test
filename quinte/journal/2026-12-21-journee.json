@@ -607,7 +607,7 @@
    "heure": "17:25",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SEVENSIX",
@@ -623,7 +623,13 @@
     "11": "FETE DE TROP",
     "12": "OLYMPIC FILLY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    8,
+    6,
+    1
+   ],
    "ordre": [
     1,
     6,
@@ -2277,7 +2283,7 @@
    "heure": "17:07",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MOLENE DE L'ITON",
@@ -2299,7 +2305,13 @@
     "17": "MAMZELLE D'HERIPRE",
     "18": "MY LADY PRINCESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    17,
+    15,
+    8,
+    9,
+    16
+   ],
    "ordre": [
     15,
     18,
@@ -2374,7 +2386,7 @@
    "heure": "17:42",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "LARGO SOMOLLI",
