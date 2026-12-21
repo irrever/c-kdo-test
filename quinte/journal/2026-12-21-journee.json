@@ -941,7 +941,7 @@
    "heure": "11:35",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "BAMBINO",
@@ -954,7 +954,13 @@
     "8": "TIGER THAL FAL",
     "9": "UMAMI GRINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    2,
+    1,
+    8
+   ],
    "ordre": [
     2,
     7,
