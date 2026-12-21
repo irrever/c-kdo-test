@@ -2694,7 +2694,7 @@
    "heure": "19:27",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "ORNELA JOSSELYN",
@@ -2711,7 +2711,13 @@
     "12": "ONAMARIA",
     "13": "ONE POWER"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    12,
+    1,
+    9,
+    3
+   ],
    "ordre": [
     8,
     5,
@@ -3060,7 +3066,7 @@
    "heure": "19:11",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "WUALDINI",
@@ -3075,7 +3081,13 @@
     "10": "TUN TUN SAUR",
     "11": "MORO DE VENECIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    2,
+    5,
+    6
+   ],
    "ordre": [
     6,
     3,
