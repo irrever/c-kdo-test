@@ -1234,7 +1234,7 @@
    "heure": "13:11",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ESCALINA",
@@ -1252,7 +1252,13 @@
     "13": "SUN RISE",
     "14": "ANARUSSIA FAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    1,
+    5,
+    10,
+    2
+   ],
    "ordre": [
     9,
     10,
@@ -1627,7 +1633,7 @@
    "heure": "13:27",
    "distance": 2875,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "KILLER JAYF",
@@ -1649,7 +1655,13 @@
     "17": "JACKPOT DES BORDES",
     "18": "KENENISA SKILL"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    3,
+    13,
+    6,
+    5
+   ],
    "ordre": [
     9,
     1,
