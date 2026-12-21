@@ -2792,7 +2792,7 @@
    "heure": "19:59",
    "distance": 2925,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NOBBY STILES BOKO",
@@ -2807,7 +2807,13 @@
     "10": "LOTUS ZEN",
     "11": "KOALA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    9,
+    6,
+    1
+   ],
    "ordre": [
     6,
     2,
@@ -3162,7 +3168,7 @@
    "heure": "19:43",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "YO Y DIEZ MAS",
@@ -3176,7 +3182,13 @@
     "9": "ERKAN",
     "10": "LA CURURA"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    6,
+    1,
+    7
+   ],
    "ordre": [
     4,
     3,
@@ -3251,7 +3263,7 @@
    "heure": "20:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 7,
    "noms": {
     "1": "KOUNDE",
