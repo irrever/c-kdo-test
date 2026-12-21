@@ -1133,7 +1133,7 @@
    "heure": "12:39",
    "distance": 1750,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "ALIT ATLAS",
@@ -1153,7 +1153,13 @@
     "15": "WARRAK",
     "16": "ZAYANI MAAMORA"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    11,
+    3,
+    8,
+    6
+   ],
    "ordre": [
     2,
     5,
@@ -1228,7 +1234,7 @@
    "heure": "13:11",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "ESCALINA",
@@ -1518,7 +1524,7 @@
    "heure": "12:55",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MAJA DU MIREL",
@@ -1540,7 +1546,13 @@
     "17": "MA ROSE DE SARTHE",
     "18": "MISS DAM LORRAINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    16,
+    9,
+    12,
+    13
+   ],
    "ordre": [
     18,
     13,
