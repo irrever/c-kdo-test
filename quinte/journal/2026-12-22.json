@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-22",
+ "retroactif": false,
+ "fige_le": "2026-12-21T22:11:45",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 16,
+   "nom": "JOYEUX DU LANDRET",
+   "score": 0.7533492195162935,
+   "p_victoire": 0.191345,
+   "p_top3": 0.502505,
+   "p_top5": 0.722845
+  },
+  {
+   "numero": 7,
+   "nom": "IDOLE ELDE",
+   "score": 0.6675087589766979,
+   "p_victoire": 0.129685,
+   "p_top3": 0.369355,
+   "p_top5": 0.579515
+  },
+  {
+   "numero": 8,
+   "nom": "JIBI DU FRUITIER",
+   "score": 0.626683037264669,
+   "p_victoire": 0.107355,
+   "p_top3": 0.31649,
+   "p_top5": 0.5105
+  },
+  {
+   "numero": 2,
+   "nom": "JERZINHO SPORT",
+   "score": 0.5374341651571714,
+   "p_victoire": 0.070255,
+   "p_top3": 0.217915,
+   "p_top5": 0.37192
+  },
+  {
+   "numero": 14,
+   "nom": "HOLD UP RANAIS",
+   "score": 0.5266098118283796,
+   "p_victoire": 0.06676,
+   "p_top3": 0.208385,
+   "p_top5": 0.35829
+  },
+  {
+   "numero": 13,
+   "nom": "IMAGE D'ATALANTE",
+   "score": 0.5018882701272767,
+   "p_victoire": 0.059565,
+   "p_top3": 0.186545,
+   "p_top5": 0.324025
+  },
+  {
+   "numero": 3,
+   "nom": "IN LOVE REGLISSE",
+   "score": 0.4984206949006432,
+   "p_victoire": 0.05941,
+   "p_top3": 0.18571,
+   "p_top5": 0.32006
+  },
+  {
+   "numero": 4,
+   "nom": "JALIMEDE",
+   "score": 0.4938186062598906,
+   "p_victoire": 0.05768,
+   "p_top3": 0.18155,
+   "p_top5": 0.313765
+  },
+  {
+   "numero": 9,
+   "nom": "IMPERATRICE VITELA",
+   "score": 0.4768795904391866,
+   "p_victoire": 0.053715,
+   "p_top3": 0.168525,
+   "p_top5": 0.2953
+  },
+  {
+   "numero": 10,
+   "nom": "IF I TELL YOU",
+   "score": 0.3905512424148808,
+   "p_victoire": 0.03615,
+   "p_top3": 0.115785,
+   "p_top5": 0.206965
+  },
+  {
+   "numero": 5,
+   "nom": "IVOIRE DAIRPET",
+   "score": 0.38937358652983245,
+   "p_victoire": 0.036125,
+   "p_top3": 0.115785,
+   "p_top5": 0.206965
+  },
+  {
+   "numero": 6,
+   "nom": "ISERIA GRIFF",
+   "score": 0.344051403121197,
+   "p_victoire": 0.02909,
+   "p_top3": 0.09407,
+   "p_top5": 0.16998
+  },
+  {
+   "numero": 11,
+   "nom": "IDOLE DE MEAT",
+   "score": 0.3265538464923892,
+   "p_victoire": 0.02639,
+   "p_top3": 0.086635,
+   "p_top5": 0.156575
+  },
+  {
+   "numero": 12,
+   "nom": "HERCULE DE LEAU",
+   "score": 0.2689023863748005,
+   "p_victoire": 0.019885,
+   "p_top3": 0.064835,
+   "p_top5": 0.1207
+  },
+  {
+   "numero": 15,
+   "nom": "GENERAL DU NORD",
+   "score": 0.26418303950063854,
+   "p_victoire": 0.01989,
+   "p_top3": 0.06511,
+   "p_top5": 0.1199
+  },
+  {
+   "numero": 17,
+   "nom": "HYDROMEL",
+   "score": 0.2578475467621802,
+   "p_victoire": 0.018875,
+   "p_top3": 0.062475,
+   "p_top5": 0.115185
+  },
+  {
+   "numero": 1,
+   "nom": "IN LOVE DE JIEL",
+   "score": 0.23911740723387853,
+   "p_victoire": 0.017825,
+   "p_top3": 0.058325,
+   "p_top5": 0.10751
+  }
+ ],
+ "ordre_predit": [
+  16,
+  7,
+  8,
+  2,
+  14
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     16,
+     7,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.02625,
+    "par_combinaison": 0.02625
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.064375,
+    "par_combinaison": 0.01609375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.11701,
+    "par_combinaison": 0.011701
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.179875,
+    "par_combinaison": 0.00899375
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01131,
+    "par_combinaison": 0.01131
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.03606,
+    "par_combinaison": 0.0072120000000000005
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.07561,
+    "par_combinaison": 0.005040666666666666
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13,
+     3
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.13454,
+    "par_combinaison": 0.0038439999999999998
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.006375,
+    "par_combinaison": 0.006375
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.02372,
+    "par_combinaison": 0.003953333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13,
+     3
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.05842,
+    "par_combinaison": 0.002781904761904762
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13,
+     3,
+     4
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.119035,
+    "par_combinaison": 0.002125625
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     16,
+     7,
+     8,
+     2,
+     14,
+     13,
+     3,
+     4,
+     9
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.206485,
+    "par_combinaison": 0.0016387698412698413
+   }
+  ]
+ }
+}

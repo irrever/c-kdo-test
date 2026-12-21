@@ -1,0 +1,196 @@
+{
+  "box": [
+    16,
+    7,
+    8,
+    2,
+    14,
+    13
+  ],
+  "top5": [
+    16,
+    7,
+    8,
+    2,
+    14
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 16,
+      "nom": "JOYEUX DU LANDRET",
+      "rang": 1,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.7228,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "IDOLE ELDE",
+      "rang": 2,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.5795,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "JIBI DU FRUITIER",
+      "rang": 3,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.5105,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "JERZINHO SPORT",
+      "rang": 4,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.3719,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "HOLD UP RANAIS",
+      "rang": 5,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.3583,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "IMAGE D'ATALANTE",
+      "rang": 6,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.324,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "IN LOVE REGLISSE",
+      "rang": 7,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.3201,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "JALIMEDE",
+      "rang": 8,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.3138,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "IMPERATRICE VITELA",
+      "rang": 9,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2953,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "IF I TELL YOU",
+      "rang": 10,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.207,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "IVOIRE DAIRPET",
+      "rang": 11,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.207,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "ISERIA GRIFF",
+      "rang": 12,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.17,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "IDOLE DE MEAT",
+      "rang": 13,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1566,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "HERCULE DE LEAU",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1207,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "GENERAL DU NORD",
+      "rang": 15,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1199,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 17,
+      "nom": "HYDROMEL",
+      "rang": 16,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1152,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "IN LOVE DE JIEL",
+      "rang": 17,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1075,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-22",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-21T22:11:39+00:00"
+}

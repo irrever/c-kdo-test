@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-22",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-22/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-21T22:11:35+00:00",
+  "presse": {
+    "parier": [
+      2,
+      9,
+      7,
+      5,
+      8,
+      16,
+      13,
+      3
+    ],
+    "cinq": null,
+    "bases": [
+      2,
+      9,
+      7
+    ],
+    "outsiders": [
+      14,
+      17,
+      11,
+      6,
+      4,
+      10
+    ],
+    "belles": [
+      5,
+      8,
+      16,
+      13,
+      3
+    ],
+    "delaisses": [
+      1,
+      15,
+      12
+    ]
+  },
+  "notre": [
+    {
+      "numero": 16,
+      "nom": "JOYEUX DU LANDRET",
+      "score": 0.7533,
+      "rang": 1,
+      "p_victoire": 0.1913,
+      "p_top5": 0.7228
+    },
+    {
+      "numero": 7,
+      "nom": "IDOLE ELDE",
+      "score": 0.6675,
+      "rang": 2,
+      "p_victoire": 0.1297,
+      "p_top5": 0.5795
+    },
+    {
+      "numero": 8,
+      "nom": "JIBI DU FRUITIER",
+      "score": 0.6267,
+      "rang": 3,
+      "p_victoire": 0.1074,
+      "p_top5": 0.5105
+    },
+    {
+      "numero": 2,
+      "nom": "JERZINHO SPORT",
+      "score": 0.5374,
+      "rang": 4,
+      "p_victoire": 0.0703,
+      "p_top5": 0.3719
+    },
+    {
+      "numero": 14,
+      "nom": "HOLD UP RANAIS",
+      "score": 0.5266,
+      "rang": 5,
+      "p_victoire": 0.0668,
+      "p_top5": 0.3583
+    },
+    {
+      "numero": 13,
+      "nom": "IMAGE D'ATALANTE",
+      "score": 0.5019,
+      "rang": 6,
+      "p_victoire": 0.0596,
+      "p_top5": 0.324
+    },
+    {
+      "numero": 3,
+      "nom": "IN LOVE REGLISSE",
+      "score": 0.4984,
+      "rang": 7,
+      "p_victoire": 0.0594,
+      "p_top5": 0.3201
+    },
+    {
+      "numero": 4,
+      "nom": "JALIMEDE",
+      "score": 0.4938,
+      "rang": 8,
+      "p_victoire": 0.0577,
+      "p_top5": 0.3138
+    },
+    {
+      "numero": 9,
+      "nom": "IMPERATRICE VITELA",
+      "score": 0.4769,
+      "rang": 9,
+      "p_victoire": 0.0537,
+      "p_top5": 0.2953
+    },
+    {
+      "numero": 10,
+      "nom": "IF I TELL YOU",
+      "score": 0.3906,
+      "rang": 10,
+      "p_victoire": 0.0362,
+      "p_top5": 0.207
+    },
+    {
+      "numero": 5,
+      "nom": "IVOIRE DAIRPET",
+      "score": 0.3894,
+      "rang": 11,
+      "p_victoire": 0.0361,
+      "p_top5": 0.207
+    },
+    {
+      "numero": 6,
+      "nom": "ISERIA GRIFF",
+      "score": 0.3441,
+      "rang": 12,
+      "p_victoire": 0.0291,
+      "p_top5": 0.17
+    },
+    {
+      "numero": 11,
+      "nom": "IDOLE DE MEAT",
+      "score": 0.3266,
+      "rang": 13,
+      "p_victoire": 0.0264,
+      "p_top5": 0.1566
+    },
+    {
+      "numero": 12,
+      "nom": "HERCULE DE LEAU",
+      "score": 0.2689,
+      "rang": 14,
+      "p_victoire": 0.0199,
+      "p_top5": 0.1207
+    },
+    {
+      "numero": 15,
+      "nom": "GENERAL DU NORD",
+      "score": 0.2642,
+      "rang": 15,
+      "p_victoire": 0.0199,
+      "p_top5": 0.1199
+    },
+    {
+      "numero": 17,
+      "nom": "HYDROMEL",
+      "score": 0.2578,
+      "rang": 16,
+      "p_victoire": 0.0189,
+      "p_top5": 0.1152
+    },
+    {
+      "numero": 1,
+      "nom": "IN LOVE DE JIEL",
+      "score": 0.2391,
+      "rang": 17,
+      "p_victoire": 0.0178,
+      "p_top5": 0.1075
+    }
+  ]
+}
