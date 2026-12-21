@@ -3624,7 +3624,7 @@
    "heure": "22:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HARRY GO",
@@ -3640,7 +3640,13 @@
     "11": "SIETE DEL NUEVE",
     "12": "NOS JUNTO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    12,
+    2,
+    9,
+    10
+   ],
    "ordre": [
     7,
     12,
@@ -3715,7 +3721,7 @@
    "heure": "23:15",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "SOS DE BOCA",
@@ -4166,7 +4172,7 @@
    "heure": "23:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "COMO TE DIGO",
