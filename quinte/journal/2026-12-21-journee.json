@@ -704,7 +704,7 @@
    "heure": "18:00",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "MORROPHORE",
@@ -2386,7 +2386,7 @@
    "heure": "17:42",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LARGO SOMOLLI",
@@ -2404,7 +2404,13 @@
     "13": "LINGOT D'ARGENT",
     "14": "LUTIN DE BOISNEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    9,
+    12,
+    14,
+    8
+   ],
    "ordre": [
     9,
     10,
