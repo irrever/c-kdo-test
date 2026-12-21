@@ -3492,7 +3492,7 @@
    "heure": "21:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "DISCOLA",
@@ -3507,7 +3507,13 @@
     "10": "BAR IMPERIO",
     "11": "PUKI"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    11,
+    6,
+    3
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -3521,7 +3527,7 @@
    "heure": "22:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "TRUFA NERA",
@@ -3981,7 +3987,7 @@
    "heure": "22:00",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "CHAMAME",
