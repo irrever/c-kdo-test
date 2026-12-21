@@ -600,6 +600,8 @@ const BUCKET = 'medias';
 /* Mode de l'application. Interrupteur : true = mode réel (cadeau payant en euros), false = mode gratuit (crédits fictifs, sans paiement).
    Le mode réel reste dans le code, désactivé tant qu'un partenaire de paiement n'a pas confirmé. Plus de changement de mode depuis l'écran. */
 const MODE_REEL_ACTIF = false;
+/* Paiement de test (build TestFlight uniquement) : aucun argent n'est prélevé. Le build iOS payant le passe à true ; false dans la version publique. */
+const PAIEMENT_TEST = false;
 const MODE = MODE_REEL_ACTIF ? 'cadeau' : 'gratuit';
 const CREDITS = MODE !== 'cadeau';   /* crédits : le mode gratuit */
 document.documentElement.classList.toggle('mode-gratuit', CREDITS);
@@ -1955,7 +1957,7 @@ function screenCreate() {
   return `
   ${hdr(FREE ? 'Étape 1 sur 2' : 'Étape 1 sur 4', 'Personnalisez votre carte')}
   <div class="section cr">
-    ${MODE === 'cadeau' ? '<div class="hint" style="text-align:center">Mode 1 · réel</div>' : ''}${mesBlockHtml()}
+    ${MODE === 'cadeau' ? `<div class="hint" style="text-align:center">Mode 1 · réel${PAIEMENT_TEST ? ' · TEST, aucun paiement' : ''}</div>` : ''}${mesBlockHtml()}
     ${S.mediaUrl
       ? `<button class="btn2" style="margin-top:8px;width:100%" data-act="removemedia">Supprimer</button>`
       : cardMediaBlockHtml()}
@@ -2425,7 +2427,7 @@ function recapFootHtml() {
   if (soloMultiNow()) return `${footErr()}<p class="footnote">Pour l’instant, le total est de ${eur(total)}, frais compris. Vous personnalisez les cartes à l’étape suivante, puis vous payez une seule fois.</p><button class="primary" data-cta data-act="tocards">Continuer vers vos cartes</button>`;
   return `${footErr()}${S.group
     ? '<p class="footnote">Vous ne payez rien maintenant. Vos amis ajoutent leur part, puis vous réglez le total.</p><button class="primary" data-cta data-act="submit">Créer le lien à partager</button>'
-    : `<p class="footnote">Vous payez ${eur(total)}. ${esc(S.recipient)} ${splitCount() > 1 ? `recevra ${splitCount()} cartes, pour ${eur(S.amount)} au total` : `recevra une carte de ${eur(cardAmount())}`}.</p><button class="btn-envoi" data-cta data-act="submit">${S.busy ? 'Création en cours…' : 'Envoyer à ' + esc(S.recipient) + ' (' + eur(total) + ')'}</button>`}`;
+    : `<p class="footnote">Vous payez ${eur(total)}. ${esc(S.recipient)} ${splitCount() > 1 ? `recevra ${splitCount()} cartes, pour ${eur(S.amount)} au total` : `recevra une carte de ${eur(cardAmount())}`}.</p>${PAIEMENT_TEST ? '<p class="footnote">TEST : aucun argent n’est prélevé.</p>' : ''}<button class="btn-envoi" data-cta data-act="submit">${S.busy ? 'Création en cours…' : 'Envoyer à ' + esc(S.recipient) + ' (' + eur(total) + ')'}</button>`}`;
 }
 /* Met à jour seulement les montants et le pied, pendant la saisie du numéro */
 function refreshRecapFees() {

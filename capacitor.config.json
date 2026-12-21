@@ -1,0 +1,8 @@
+{
+  "appId": "me.ckdo.app",
+  "appName": "c.kdo",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

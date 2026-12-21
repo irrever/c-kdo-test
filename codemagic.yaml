@@ -1,0 +1,68 @@
+workflows:
+  ios-testflight:
+    name: c.kdo iOS (TestFlight)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      # Nom exact de la clé API App Store Connect saisi dans Codemagic (rôle App Manager)
+      app_store_connect: REMPLACER_PAR_NOM_INTEGRATION
+    environment:
+      # Apple exige Xcode 26 ou plus récent pour les envois. Vérifier la version proposée par Codemagic.
+      xcode: latest
+      cocoapods: default
+      node: 22
+      groups:
+        # Groupe de variables Codemagic « ckdo-paid-test » : CKDO_SUPABASE_URL et CKDO_SUPABASE_ANON_KEY (base de la version payante)
+        - ckdo-paid-test
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: me.ckdo.app
+      vars:
+        XCODE_WORKSPACE: "App.xcworkspace"
+        XCODE_SCHEME: "App"
+        # Identifiant numérique de la fiche App Store Connect, à renseigner après sa création
+        APP_STORE_APP_ID: "REMPLACER_PAR_APP_ID"
+    scripts:
+      - name: Installer les dépendances Capacitor
+        script: |
+          npm ci
+      - name: Copier index.html dans www
+        script: |
+          npm run build:www
+      - name: Activer la version payante en test (aucun argent réel)
+        script: |
+          set -e
+          F=www/index.html
+          [ -n "$CKDO_SUPABASE_URL" ] && [ -n "$CKDO_SUPABASE_ANON_KEY" ] || { echo "Variables CKDO_SUPABASE_* absentes du groupe ckdo-paid-test"; exit 1; }
+          sed -i 's/^const MODE_REEL_ACTIF = false;/const MODE_REEL_ACTIF = true;/' "$F"
+          sed -i 's/^const PAIEMENT_TEST = false;/const PAIEMENT_TEST = true;/' "$F"
+          sed -i "s#SUPABASE_URL: 'https://kkboaehuflmizikcicjg.supabase.co'#SUPABASE_URL: '$CKDO_SUPABASE_URL'#" "$F"
+          sed -i "s#SUPABASE_ANON_KEY: '[^']*'#SUPABASE_ANON_KEY: '$CKDO_SUPABASE_ANON_KEY'#" "$F"
+          grep -q "^const MODE_REEL_ACTIF = true;" "$F"
+          grep -q "^const PAIEMENT_TEST = true;" "$F"
+          grep -qF "$CKDO_SUPABASE_URL" "$F"
+      - name: Synchroniser la coque iOS
+        script: |
+          npx cap sync ios
+      - name: Appliquer les profils de signature
+        script: |
+          cd ios/App
+          xcode-project use-profiles
+      - name: Incrémenter le numéro de build
+        script: |
+          cd ios/App
+          LATEST_BUILD_NUMBER=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APP_ID")
+          agvtool new-version -all $((LATEST_BUILD_NUMBER + 1))
+      - name: Compiler et signer l'IPA
+        script: |
+          cd ios/App
+          xcode-project build-ipa \
+            --workspace "$XCODE_WORKSPACE" \
+            --scheme "$XCODE_SCHEME"
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        submit_to_app_store: false

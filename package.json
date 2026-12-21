@@ -1,0 +1,21 @@
+{
+  "name": "ckdo-ios-shell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coque iOS Capacitor pour c.kdo (embarque index.html)",
+  "scripts": {
+    "build:www": "mkdir -p www && cp index.html www/index.html",
+    "cap:add:ios": "cap add ios",
+    "cap:sync:ios": "npm run build:www && cap sync ios"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.7.1",
+    "@capacitor/ios": "8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.1"
+  }
+}
