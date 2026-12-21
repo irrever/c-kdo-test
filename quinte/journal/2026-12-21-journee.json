@@ -109,7 +109,7 @@
    "heure": "14:30",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "LITTLE HAVANA",
@@ -1742,7 +1742,7 @@
    "heure": "14:12",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "KONG DODVILLE",
@@ -1764,7 +1764,13 @@
     "17": "KERIBIA DU ROC",
     "18": "KID SMILE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    13,
+    17,
+    2,
+    8
+   ],
    "ordre": [
     17,
     16,
