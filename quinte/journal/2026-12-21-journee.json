@@ -2888,7 +2888,7 @@
    "heure": "20:31",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "JACK FLAC",
@@ -2904,7 +2904,13 @@
     "11": "KANTISSIME WINNER",
     "12": "KADO DES MOLLES"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    12,
+    8,
+    1,
+    4
+   ],
    "ordre": [
     11,
     1,
@@ -3294,7 +3300,7 @@
    "heure": "20:47",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "OH QUE NOCHE",
@@ -3309,7 +3315,13 @@
     "10": "LA ABU",
     "11": "KIASTRELO"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    8,
+    2,
+    4
+   ],
    "ordre": [
     6,
     11,
@@ -3384,7 +3396,7 @@
    "heure": "21:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "LAKHOSVKY",
@@ -3772,7 +3784,7 @@
    "heure": "21:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "EL ROSE",
