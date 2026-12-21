@@ -2888,7 +2888,7 @@
    "heure": "20:31",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "JACK FLAC",
@@ -3263,7 +3263,7 @@
    "heure": "20:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "KOUNDE",
@@ -3274,7 +3274,13 @@
     "6": "JANTO",
     "7": "AMERICANO STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    1,
+    6,
+    5
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
