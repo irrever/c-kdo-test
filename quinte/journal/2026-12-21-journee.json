@@ -208,7 +208,7 @@
    "heure": "15:05",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NICK BOUTIQUE",
@@ -226,7 +226,13 @@
     "13": "MY DARLING",
     "14": "PEARL DE NUIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    1,
+    8,
+    3
+   ],
    "ordre": [
     10,
     4,
@@ -1952,7 +1958,7 @@
    "heure": "15:22",
    "distance": 2875,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LORD BRIDGERTON",
@@ -1971,7 +1977,13 @@
     "14": "LAGHERTHA DU PONT",
     "15": "LUPIN DU RIB"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    2,
+    3,
+    12,
+    5
+   ],
    "ordre": [
     15,
     5,
