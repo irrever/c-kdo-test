@@ -848,7 +848,7 @@
    "heure": "11:05",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "SHAKPOET FAL",
@@ -860,7 +860,13 @@
     "7": "HIGH SPIN",
     "8": "FREE VAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    2,
+    6,
+    7
+   ],
    "ordre": [
     3,
     7,
