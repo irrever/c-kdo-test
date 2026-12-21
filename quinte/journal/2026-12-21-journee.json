@@ -704,7 +704,7 @@
    "heure": "18:00",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MORROPHORE",
@@ -723,7 +723,13 @@
     "14": "AMIE AMOUR",
     "15": "FELICITAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    12,
+    13,
+    3,
+    15
+   ],
    "ordre": [
     11,
     8,
@@ -798,7 +804,7 @@
    "heure": "18:37",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "AZ ZEIVA",
@@ -2485,7 +2491,7 @@
    "heure": "18:20",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "2": "KAROUZO",
@@ -2502,7 +2508,13 @@
     "13": "KELMEC",
     "14": "HARLEM DE L'ITON"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    12,
+    10,
+    6,
+    8
+   ],
    "ordre": [
     3,
     8,
@@ -2943,7 +2955,7 @@
    "heure": "18:37",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "SORRENTO",
