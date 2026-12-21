@@ -3396,7 +3396,7 @@
    "heure": "21:15",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LAKHOSVKY",
@@ -3411,7 +3411,13 @@
     "10": "CELERIS",
     "11": "RITMO SALVAJE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    4,
+    6,
+    8
+   ],
    "ordre": [
     10,
     5,
@@ -3486,7 +3492,7 @@
    "heure": "21:45",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 11,
    "noms": {
     "1": "DISCOLA",
@@ -3784,7 +3790,7 @@
    "heure": "21:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "EL ROSE",
@@ -3799,7 +3805,13 @@
     "10": "AMOR FATAL",
     "11": "TODITO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    5,
+    10,
+    7
+   ],
    "ordre": [
     7,
     2,
@@ -3874,7 +3886,7 @@
    "heure": "21:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "CAMPEREADA",
@@ -3888,7 +3900,13 @@
     "9": "LUNFARDIA",
     "10": "ASIRIZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    2,
+    4,
+    6
+   ],
    "ordre": [
     9,
     3,
