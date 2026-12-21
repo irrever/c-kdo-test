@@ -407,7 +407,7 @@
    "heure": "16:15",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KHAMEPHIS GAME",
@@ -426,7 +426,13 @@
     "14": "RECOLETTY",
     "15": "RAW ENERGY"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    13,
+    14,
+    12
+   ],
    "ordre": [
     15,
     9,
@@ -2167,7 +2173,7 @@
    "heure": "16:32",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NIKY DE LA CROU",
