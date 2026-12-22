@@ -696,7 +696,7 @@
    "heure": "18:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LOLITA DE MIELOUI",
@@ -714,7 +714,13 @@
     "13": "LOLITA STEED",
     "14": "LEGENDE DE NILREM"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    5,
+    1,
+    6
+   ],
    "ordre": [
     8,
     9,
@@ -2251,7 +2257,7 @@
    "heure": "17:42",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "BLACK STORM",
@@ -2269,7 +2275,13 @@
     "13": "PERFECTO",
     "14": "STEPASIDE BELL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    4,
+    9,
+    2
+   ],
    "ordre": [
     2,
     14,
