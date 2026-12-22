@@ -1,0 +1,176 @@
+{
+  "box": [
+    6,
+    15,
+    2,
+    16,
+    5,
+    12
+  ],
+  "top5": [
+    6,
+    15,
+    2,
+    16,
+    5
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 6,
+      "nom": "SAINT SAENS",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.5323,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "CITY BABE",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.5286,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "WEEKEN",
+      "rang": 3,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.5199,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "TIZIAN",
+      "rang": 4,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.4619,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "TALENTUOSO",
+      "rang": 5,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.4086,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "NOFIX",
+      "rang": 6,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4006,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "SWEET CHOP",
+      "rang": 7,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.3946,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "TISSIMO",
+      "rang": 8,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.3203,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "ZAKOSHA",
+      "rang": 9,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.2848,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "WADI",
+      "rang": 10,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.2466,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "FELIX AUX ORMES",
+      "rang": 11,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2265,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "PAINTELLO",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2089,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "FIRE REBEL",
+      "rang": 13,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.1938,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "OMICRONE",
+      "rang": 14,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1707,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "ROYALWOOD",
+      "rang": 15,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.102,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-23",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-22T22:07:55+00:00"
+}

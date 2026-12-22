@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-23",
+ "retroactif": false,
+ "fige_le": "2026-12-22T22:07:58",
+ "hippodrome": "DEAUVILLE",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 6,
+   "nom": "SAINT SAENS",
+   "score": 0.5728783173918367,
+   "p_victoire": 0.117075,
+   "p_top3": 0.336325,
+   "p_top5": 0.532305
+  },
+  {
+   "numero": 15,
+   "nom": "CITY BABE",
+   "score": 0.5720335279241608,
+   "p_victoire": 0.11505,
+   "p_top3": 0.332185,
+   "p_top5": 0.528625
+  },
+  {
+   "numero": 2,
+   "nom": "WEEKEN",
+   "score": 0.566603141867227,
+   "p_victoire": 0.11376,
+   "p_top3": 0.326005,
+   "p_top5": 0.519855
+  },
+  {
+   "numero": 16,
+   "nom": "TIZIAN",
+   "score": 0.5303538747580732,
+   "p_victoire": 0.096335,
+   "p_top3": 0.283815,
+   "p_top5": 0.461855
+  },
+  {
+   "numero": 5,
+   "nom": "TALENTUOSO",
+   "score": 0.4955914050462788,
+   "p_victoire": 0.08064,
+   "p_top3": 0.24503,
+   "p_top5": 0.40857
+  },
+  {
+   "numero": 12,
+   "nom": "NOFIX",
+   "score": 0.4909291477574576,
+   "p_victoire": 0.07977,
+   "p_top3": 0.23973,
+   "p_top5": 0.40059
+  },
+  {
+   "numero": 1,
+   "nom": "SWEET CHOP",
+   "score": 0.48798501494426477,
+   "p_victoire": 0.078935,
+   "p_top3": 0.23707,
+   "p_top5": 0.3946
+  },
+  {
+   "numero": 3,
+   "nom": "TISSIMO",
+   "score": 0.4316680699399136,
+   "p_victoire": 0.060615,
+   "p_top3": 0.187775,
+   "p_top5": 0.3203
+  },
+  {
+   "numero": 10,
+   "nom": "ZAKOSHA",
+   "score": 0.4015847422508852,
+   "p_victoire": 0.053085,
+   "p_top3": 0.16464,
+   "p_top5": 0.284815
+  },
+  {
+   "numero": 11,
+   "nom": "WADI",
+   "score": 0.3658370609733828,
+   "p_victoire": 0.044995,
+   "p_top3": 0.1407,
+   "p_top5": 0.2466
+  },
+  {
+   "numero": 4,
+   "nom": "FELIX AUX ORMES",
+   "score": 0.3447376097086897,
+   "p_victoire": 0.0411,
+   "p_top3": 0.129585,
+   "p_top5": 0.22648
+  },
+  {
+   "numero": 14,
+   "nom": "PAINTELLO",
+   "score": 0.32698534052743505,
+   "p_victoire": 0.03768,
+   "p_top3": 0.117995,
+   "p_top5": 0.20887
+  },
+  {
+   "numero": 7,
+   "nom": "FIRE REBEL",
+   "score": 0.31026435567320826,
+   "p_victoire": 0.03396,
+   "p_top3": 0.10815,
+   "p_top5": 0.193805
+  },
+  {
+   "numero": 9,
+   "nom": "OMICRONE",
+   "score": 0.28087940312404003,
+   "p_victoire": 0.029635,
+   "p_top3": 0.09503,
+   "p_top5": 0.170685
+  },
+  {
+   "numero": 13,
+   "nom": "ROYALWOOD",
+   "score": 0.16070610792868512,
+   "p_victoire": 0.017365,
+   "p_top3": 0.055965,
+   "p_top5": 0.102045
+  }
+ ],
+ "ordre_predit": [
+  6,
+  15,
+  2,
+  16,
+  5
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     6,
+     15,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.013395,
+    "par_combinaison": 0.013395
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.046535,
+    "par_combinaison": 0.01163375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.097205,
+    "par_combinaison": 0.0097205
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.16823,
+    "par_combinaison": 0.008411499999999999
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.007945,
+    "par_combinaison": 0.007945
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.02933,
+    "par_combinaison": 0.005866
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.071905,
+    "par_combinaison": 0.0047936666666666666
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12,
+     1
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.145035,
+    "par_combinaison": 0.004143857142857143
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.005205,
+    "par_combinaison": 0.005205
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.023675,
+    "par_combinaison": 0.003945833333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12,
+     1
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.06812,
+    "par_combinaison": 0.003243809523809524
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12,
+     1,
+     3
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.13422,
+    "par_combinaison": 0.0023967857142857146
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     6,
+     15,
+     2,
+     16,
+     5,
+     12,
+     1,
+     3,
+     10
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.222315,
+    "par_combinaison": 0.001764404761904762
+   }
+  ]
+ }
+}
