@@ -3487,7 +3487,7 @@
    "heure": "22:15",
    "distance": 2840,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MISS J.P.D'AVEL",
@@ -3499,7 +3499,13 @@
     "7": "WATERLOO",
     "8": "PITBULL SONATA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    5,
+    1,
+    2
+   ],
    "ordre": [
     6,
     1,
