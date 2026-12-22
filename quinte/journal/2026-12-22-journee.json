@@ -2356,7 +2356,7 @@
    "heure": "18:20",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "GRECIAN STAR",
@@ -2374,7 +2374,13 @@
     "13": "LE CHAT BOTTE",
     "14": "NIGHT ACTION"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    11,
+    7,
+    10
+   ],
    "ordre": [
     6,
     5,
@@ -2798,7 +2804,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "PEPITE DES D",
