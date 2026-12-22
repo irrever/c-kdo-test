@@ -402,7 +402,7 @@
    "heure": "16:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KRISTALE D'ERABLE",
@@ -418,7 +418,13 @@
     "11": "KETTY ANGOT",
     "12": "KACEY BELL"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    10,
+    7,
+    6,
+    3
+   ],
    "ordre": [
     11,
     4,
@@ -1934,7 +1940,7 @@
    "heure": "15:57",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "POCA GEN",
@@ -1954,7 +1960,13 @@
     "15": "BEAUTIFUL MEMORY",
     "16": "LONG KE WAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    15,
+    10,
+    6
+   ],
    "ordre": [
     3,
     12,
@@ -2029,7 +2041,7 @@
    "heure": "16:32",
    "distance": 3100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "NUTALL",
