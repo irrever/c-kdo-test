@@ -747,7 +747,7 @@
    "heure": "11:10",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MISTER BLAI",
@@ -761,7 +761,13 @@
     "9": "NASH CEGE",
     "10": "MAHOU SP"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    6,
+    2,
+    10
+   ],
    "ordre": [
     4,
     5,
@@ -836,7 +842,7 @@
    "heure": "11:35",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "NICO ATAC",
