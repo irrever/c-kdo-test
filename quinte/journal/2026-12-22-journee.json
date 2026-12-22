@@ -747,7 +747,7 @@
    "heure": "11:10",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "MISTER BLAI",
