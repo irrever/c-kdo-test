@@ -600,7 +600,7 @@
    "heure": "17:25",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "IGO CLEA",
@@ -615,7 +615,13 @@
     "10": "HOLD UP DES VENTES",
     "11": "JUPITER DE PLAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    11,
+    5,
+    1
+   ],
    "ordre": [
     8,
     7,
@@ -2146,7 +2152,7 @@
    "heure": "17:07",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "SANPEDRO",
@@ -2164,7 +2170,13 @@
     "13": "BLACK MAGIC WOMAN",
     "14": "KARAWAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    7,
+    14,
+    9,
+    1
+   ],
    "ordre": [
     6,
     7,
@@ -2239,7 +2251,7 @@
    "heure": "17:42",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "BLACK STORM",
