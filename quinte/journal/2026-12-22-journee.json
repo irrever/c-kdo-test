@@ -3410,7 +3410,7 @@
    "heure": "21:45",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "SILVER JACK",
@@ -3420,7 +3420,13 @@
     "5": "SAM PIERJI",
     "6": "ROCKY MOM"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    1,
+    6,
+    3
+   ],
    "ordre": [
     6,
     1,
