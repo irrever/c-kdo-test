@@ -3311,7 +3311,7 @@
    "heure": "21:15",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "UN MEC DE REVE",
@@ -3329,7 +3329,13 @@
     "13": "NECTAR DES ILES",
     "14": "URIO HOUBLONNIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    9,
+    12,
+    8
+   ],
    "ordre": [
     12,
     1,
