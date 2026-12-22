@@ -2649,7 +2649,7 @@
    "heure": "19:59",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LE FUTUR",
@@ -2660,7 +2660,13 @@
     "7": "REVE DE VIE",
     "8": "RUSH TO WAIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    6,
+    8,
+    2
+   ],
    "ordre": [
     5,
     2,
@@ -3009,7 +3015,7 @@
    "heure": "19:43",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NANA RONVILLAIS",
@@ -3026,7 +3032,13 @@
     "12": "NENA NINETY NINE",
     "13": "NICOLETTE MESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    12,
+    11,
+    4,
+    8
+   ],
    "ordre": [
     1,
     9,
@@ -3101,7 +3113,7 @@
    "heure": "20:15",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "NAVARO DE CHANELLE",
