@@ -2455,7 +2455,7 @@
    "heure": "18:55",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LOVE ADDICT",
@@ -2472,7 +2472,13 @@
     "13": "LAKE DREAM",
     "14": "PERFECT MOON"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    1,
+    6,
+    5
+   ],
    "ordre": [
     5,
     10,
@@ -2804,7 +2810,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "PEPITE DES D",
@@ -2820,7 +2826,13 @@
     "11": "PANTANI STARLAKE",
     "12": "TRAUSTI"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    9,
+    7,
+    10,
+    4
+   ],
    "ordre": [
     11,
     8,
@@ -2895,7 +2907,7 @@
    "heure": "19:11",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 11,
    "noms": {
     "1": "PALMA BASE",
