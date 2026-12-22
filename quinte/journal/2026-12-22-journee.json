@@ -302,7 +302,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NINO DE TIMBOEUF",
@@ -321,7 +321,13 @@
     "14": "NOBLE DE SOURCE",
     "15": "NEFERHOTEP"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    12,
+    15,
+    6
+   ],
    "ordre": [
     15,
     8,
@@ -1928,7 +1934,7 @@
    "heure": "15:57",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "POCA GEN",
