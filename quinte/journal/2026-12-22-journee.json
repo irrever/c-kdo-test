@@ -2553,7 +2553,7 @@
    "heure": "19:27",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "GOLDEN RUN",
@@ -2568,7 +2568,13 @@
     "10": "OBSCURE",
     "11": "FATHIYYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    10,
+    2,
+    4
+   ],
    "ordre": [
     1,
     9,
@@ -2907,7 +2913,7 @@
    "heure": "19:11",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "PALMA BASE",
@@ -2922,7 +2928,13 @@
     "10": "FEELS LIKE FOREVER (SE)",
     "11": "MOON BLUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    10,
+    7,
+    6,
+    1
+   ],
    "ordre": [
     10,
     1,
@@ -2997,7 +3009,7 @@
    "heure": "19:43",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "NANA RONVILLAIS",
