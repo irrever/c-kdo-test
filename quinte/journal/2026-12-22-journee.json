@@ -206,7 +206,7 @@
    "heure": "15:05",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "OLOROSO",
@@ -221,7 +221,13 @@
     "10": "OTHELLO DU QUENNE",
     "11": "ORACIO DE LAUNI"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    4,
+    11,
+    2
+   ],
    "ordre": [
     7,
     10,
@@ -296,7 +302,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "NINO DE TIMBOEUF",
@@ -1822,7 +1828,7 @@
    "heure": "15:22",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "I STILL DREAM",
@@ -1841,7 +1847,13 @@
     "15": "TEMIRI",
     "16": "ELIOTT CHOP"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    2,
+    11,
+    5
+   ],
    "ordre": [
     10,
     16,
