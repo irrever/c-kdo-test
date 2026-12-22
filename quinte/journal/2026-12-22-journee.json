@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "IN LOVE DE JIEL",
@@ -31,7 +31,13 @@
     "16": "JOYEUX DU LANDRET",
     "17": "HYDROMEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    2,
+    3,
+    9,
+    1
+   ],
    "ordre": [
     16,
     7,
@@ -1609,7 +1615,7 @@
    "heure": "14:12",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "SCATY CHOP",
