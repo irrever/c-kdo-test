@@ -112,7 +112,7 @@
    "heure": "14:30",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NOUBA DU SAPHIR",
@@ -125,7 +125,13 @@
     "8": "NICOLETTA DU CLOS",
     "9": "NORMA FIRST"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    2,
+    9,
+    5
+   ],
    "ordre": [
     8,
     7,
@@ -1615,7 +1621,7 @@
    "heure": "14:12",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SCATY CHOP",
@@ -1634,7 +1640,13 @@
     "14": "LADY SPOOKY CEN",
     "15": "MISS PIGGY CEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    3,
+    1,
+    4
+   ],
    "ordre": [
     3,
     8,
