@@ -2734,7 +2734,7 @@
    "heure": "20:31",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "HUTTON",
@@ -2747,7 +2747,13 @@
     "8": "BON ESPRIT",
     "9": "GRIS DE PERLES"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    8,
+    1,
+    7
+   ],
    "ordre": [
     1,
     2,
@@ -3113,7 +3119,7 @@
    "heure": "20:15",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NAVARO DE CHANELLE",
@@ -3128,7 +3134,13 @@
     "10": "NEWTON NOIR",
     "11": "NEVADA DE JYR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    3,
+    11,
+    10
+   ],
    "ordre": [
     5,
     3,
