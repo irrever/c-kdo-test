@@ -499,7 +499,7 @@
    "heure": "16:50",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MADERE",
@@ -519,7 +519,13 @@
     "15": "MAJA D'OLMEN",
     "16": "MISS BELGRAVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    15,
+    11,
+    14,
+    5
+   ],
    "ordre": [
     2,
     13,
@@ -2041,7 +2047,7 @@
    "heure": "16:32",
    "distance": 3100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NUTALL",
@@ -2059,7 +2065,13 @@
     "13": "NOBLESSE REBEL",
     "14": "LIGHT MUST ON"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    12,
+    5,
+    3,
+    4
+   ],
    "ordre": [
     9,
     5,
@@ -2134,7 +2146,7 @@
    "heure": "17:07",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "SANPEDRO",
