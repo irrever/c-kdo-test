@@ -3215,7 +3215,7 @@
    "heure": "20:47",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "TRAVELING GIRL",
@@ -3230,7 +3230,13 @@
     "10": "MISTER DE LAHAYE",
     "11": "MANCHESTER SPORT"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    7,
+    8,
+    3
+   ],
    "ordre": [
     1,
     6,
