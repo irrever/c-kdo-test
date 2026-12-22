@@ -1036,7 +1036,7 @@
    "heure": "12:39",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "JACALA DE FONTAINE",
@@ -1052,7 +1052,13 @@
     "11": "FLASH DES MAJ",
     "12": "HIT MONEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    4,
+    5,
+    9,
+    12
+   ],
    "ordre": [
     10,
     8,
@@ -1127,7 +1133,7 @@
    "heure": "13:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "2": "MAR DURAN",
@@ -1399,7 +1405,7 @@
    "heure": "12:55",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "BLUE SEA",
@@ -1416,7 +1422,13 @@
     "12": "MR POCKET",
     "13": "SIR GOLD"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    4,
+    2,
+    13,
+    8
+   ],
    "ordre": [
     8,
     6,
