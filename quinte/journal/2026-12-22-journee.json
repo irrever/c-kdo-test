@@ -1133,7 +1133,7 @@
    "heure": "13:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "2": "MAR DURAN",
@@ -1152,7 +1152,13 @@
     "15": "MAIG DE LADIL",
     "16": "KANTICO LOULOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    10,
+    3,
+    12
+   ],
    "ordre": [
     15,
     11,
@@ -1503,7 +1509,7 @@
    "heure": "13:27",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "DJET'M",
@@ -1522,7 +1528,13 @@
     "14": "CELENDARIA",
     "15": "IDONOTWANT"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    8,
+    3,
+    7,
+    5
+   ],
    "ordre": [
     13,
     7,
