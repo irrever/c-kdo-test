@@ -300,7 +300,7 @@
    "heure": "15:40",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CELESTIAL",
@@ -316,7 +316,13 @@
     "11": "CZAJKOWSKI",
     "12": "ARANYANI"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    2,
+    9,
+    11
+   ],
    "ordre": [
     8,
     10,
@@ -391,7 +397,7 @@
    "heure": "16:15",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 14,
    "noms": {
     "1": "TERANGA",
@@ -1556,7 +1562,7 @@
    "heure": "15:57",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "IGOR DU PLANTIS",
@@ -1577,7 +1583,13 @@
     "16": "GREG DE NIRO",
     "17": "COOL KRONOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    12,
+    4,
+    10,
+    17
+   ],
    "ordre": [
     3,
     12,
@@ -2428,7 +2440,7 @@
    "heure": "15:50",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HELENE FEELING",
@@ -2444,7 +2456,13 @@
     "11": "REGAL GEM",
     "12": "PRESTIGE GOOD"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    9,
+    12,
+    4
+   ],
    "ordre": [
     5,
     12,
