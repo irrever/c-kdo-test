@@ -397,7 +397,7 @@
    "heure": "16:15",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "TERANGA",
@@ -415,7 +415,13 @@
     "13": "ASTERALE",
     "14": "AUDELADESETOILES"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    13,
+    6,
+    2,
+    4
+   ],
    "ordre": [
     13,
     8,
@@ -2537,7 +2543,7 @@
    "heure": "16:32",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MORGANA JIEL",
@@ -2557,7 +2563,13 @@
     "15": "MODE CATZ",
     "16": "MIRELLA DE LOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    11,
+    15,
+    16,
+    12
+   ],
    "ordre": [
     3,
     8,
