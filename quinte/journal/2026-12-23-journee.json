@@ -3164,7 +3164,7 @@
    "heure": "19:59",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ODE A L'AMOUR",
@@ -3180,7 +3180,13 @@
     "11": "OPIUM DRY",
     "12": "OSCAR PIYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    5,
+    8,
+    3
+   ],
    "ordre": [
     8,
     10,
@@ -3819,7 +3825,7 @@
    "heure": "19:43",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NICOS DE LA CRIERE (FR)",
@@ -3835,7 +3841,13 @@
     "11": "KENZO FAMILY",
     "12": "JEZEBEL DREAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    5,
+    4,
+    10
+   ],
    "ordre": [
     3,
     2,
