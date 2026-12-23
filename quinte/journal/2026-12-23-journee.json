@@ -941,7 +941,7 @@
    "heure": "12:25",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "OVNI DE LA COTE",
@@ -954,7 +954,13 @@
     "8": "OCCITAN",
     "9": "OBELLA DES BORDES"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    7,
+    5,
+    3
+   ],
    "ordre": [
     6,
     8,
@@ -1695,7 +1701,7 @@
    "heure": "12:10",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HYMNBOOK",
@@ -1711,7 +1717,13 @@
     "11": "LOVELY MILES",
     "12": "PRESIDENT PEGASUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    2,
+    1,
+    7,
+    11
+   ],
    "ordre": [
     7,
     11,
@@ -1786,7 +1798,7 @@
    "heure": "12:40",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "POCKETING",
