@@ -206,7 +206,7 @@
    "heure": "15:05",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "DUC D'AUMALE",
@@ -1352,7 +1352,7 @@
    "heure": "14:47",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MUMBAY",
@@ -1370,7 +1370,13 @@
     "13": "MAJORA BELLA",
     "14": "MIDINETTE DU YUCCA"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    10,
+    9,
+    14,
+    6
+   ],
    "ordre": [
     10,
     6,
@@ -2216,7 +2222,7 @@
    "heure": "14:45",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "BRAVE STAR",
@@ -2232,7 +2238,13 @@
     "11": "CONGHUA GALAXY",
     "12": "TURBO GRANNY"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    7,
+    5,
+    4
+   ],
    "ordre": [
     10,
     7,
@@ -2307,7 +2319,7 @@
    "heure": "15:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "LEADING AGILITY",
