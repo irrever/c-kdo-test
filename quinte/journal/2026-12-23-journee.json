@@ -3067,7 +3067,7 @@
    "heure": "19:27",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOTCH UP",
@@ -3083,7 +3083,13 @@
     "11": "NOLAN DE PERVENCHE",
     "12": "NO COUNTRYNESS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    8,
+    6,
+    11,
+    9
+   ],
    "ordre": [
     4,
     10,
@@ -3718,7 +3724,7 @@
    "heure": "19:11",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "RAJAH",
@@ -3732,7 +3738,13 @@
     "9": "QUICK TUESDAY",
     "10": "OTINI BIANCO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    3,
+    6,
+    9
+   ],
    "ordre": [
     5,
     10,
@@ -3807,7 +3819,7 @@
    "heure": "19:43",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "NICOS DE LA CRIERE (FR)",
