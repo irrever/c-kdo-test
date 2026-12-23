@@ -1035,7 +1035,7 @@
    "heure": "12:55",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "LA BIO JOSSELYN",
@@ -1798,7 +1798,7 @@
    "heure": "12:40",
    "distance": 2200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "POCKETING",
@@ -1814,7 +1814,13 @@
     "11": "SONIC LINER",
     "12": "VICTOR SUPREME"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    12,
+    1,
+    10,
+    3
+   ],
    "ordre": [
     10,
     12,
@@ -1889,7 +1895,7 @@
    "heure": "13:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "WUKONG JEWELLERY",
