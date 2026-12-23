@@ -3261,7 +3261,7 @@
    "heure": "20:31",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "NAXA DE PLAY",
@@ -3922,7 +3922,7 @@
    "heure": "20:15",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "UNE DE ZEUN",
@@ -3936,7 +3936,13 @@
     "9": "GUYA DI GIRIFALCO (IT)",
     "10": "INGOLF SEA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    2,
+    6,
+    10
+   ],
    "ordre": [
     3,
     7,
