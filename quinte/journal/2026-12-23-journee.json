@@ -4120,7 +4120,7 @@
    "heure": "21:15",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NEW EPISODE",
@@ -4132,7 +4132,13 @@
     "7": "OSHAWA RIVER",
     "8": "ZAMPANO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    4,
+    3,
+    1
+   ],
    "ordre": [
     6,
     8,
@@ -4207,7 +4213,7 @@
    "heure": "21:45",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 7,
    "noms": {
     "1": "LITTLE NELLIE",
