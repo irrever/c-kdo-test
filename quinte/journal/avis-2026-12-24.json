@@ -1,0 +1,186 @@
+{
+  "box": [
+    4,
+    11,
+    3,
+    8,
+    2,
+    6
+  ],
+  "top5": [
+    4,
+    11,
+    3,
+    8,
+    2
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 4,
+      "nom": "JALNA GIRL",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4431,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "JACINTHE DU BOIRON",
+      "rang": 2,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.4285,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "JOG JELOCA",
+      "rang": 3,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.4207,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "JASPER PIYA",
+      "rang": 4,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.4204,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "JUSTICIA GLAM",
+      "rang": 5,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.3522,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "JAEGER MAN",
+      "rang": 6,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.352,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "JOURNAL INTIME",
+      "rang": 7,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3236,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "JOHORE",
+      "rang": 8,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3191,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "JEUNE ORANGE COTON",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3073,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "JADORE D'ISQUES",
+      "rang": 10,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.3072,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "JIQUEL",
+      "rang": 11,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.2917,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "JUMBY BAY",
+      "rang": 12,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.2772,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "JORIA MESLOISE",
+      "rang": 13,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.2604,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "JAG LUCAXELO",
+      "rang": 14,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.2254,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "JAVA DES AUGERIES",
+      "rang": 15,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.1473,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "JOKER D'OCCAGNES",
+      "rang": 16,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.124,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-24",
+  "r": 1,
+  "c": 6,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-23T22:07:55+00:00"
+}

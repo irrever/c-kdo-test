@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-24",
+ "retroactif": false,
+ "fige_le": "2026-12-23T22:07:57",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C6",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 4,
+   "nom": "JALNA GIRL",
+   "score": 0.6431734195965483,
+   "p_victoire": 0.09481,
+   "p_top3": 0.27533,
+   "p_top5": 0.443055
+  },
+  {
+   "numero": 11,
+   "nom": "JACINTHE DU BOIRON",
+   "score": 0.6348378751630559,
+   "p_victoire": 0.089195,
+   "p_top3": 0.2635,
+   "p_top5": 0.42852
+  },
+  {
+   "numero": 3,
+   "nom": "JOG JELOCA",
+   "score": 0.6295104973546212,
+   "p_victoire": 0.088865,
+   "p_top3": 0.25881,
+   "p_top5": 0.42073
+  },
+  {
+   "numero": 8,
+   "nom": "JASPER PIYA",
+   "score": 0.6291348045742534,
+   "p_victoire": 0.088465,
+   "p_top3": 0.25878,
+   "p_top5": 0.420365
+  },
+  {
+   "numero": 2,
+   "nom": "JUSTICIA GLAM",
+   "score": 0.5813590093970036,
+   "p_victoire": 0.07111,
+   "p_top3": 0.21194,
+   "p_top5": 0.352215
+  },
+  {
+   "numero": 6,
+   "nom": "JAEGER MAN",
+   "score": 0.5803838879513584,
+   "p_victoire": 0.06996,
+   "p_top3": 0.211155,
+   "p_top5": 0.352
+  },
+  {
+   "numero": 14,
+   "nom": "JOURNAL INTIME",
+   "score": 0.5601809871291153,
+   "p_victoire": 0.063555,
+   "p_top3": 0.19293,
+   "p_top5": 0.32359
+  },
+  {
+   "numero": 5,
+   "nom": "JOHORE",
+   "score": 0.5578206724500737,
+   "p_victoire": 0.062875,
+   "p_top3": 0.190825,
+   "p_top5": 0.319075
+  },
+  {
+   "numero": 10,
+   "nom": "JEUNE ORANGE COTON",
+   "score": 0.5467030629375624,
+   "p_victoire": 0.06091,
+   "p_top3": 0.183625,
+   "p_top5": 0.307335
+  },
+  {
+   "numero": 15,
+   "nom": "JADORE D'ISQUES",
+   "score": 0.5451801222220486,
+   "p_victoire": 0.059725,
+   "p_top3": 0.181555,
+   "p_top5": 0.307165
+  },
+  {
+   "numero": 1,
+   "nom": "JIQUEL",
+   "score": 0.5324377550340755,
+   "p_victoire": 0.05682,
+   "p_top3": 0.1724,
+   "p_top5": 0.291685
+  },
+  {
+   "numero": 12,
+   "nom": "JUMBY BAY",
+   "score": 0.5193607206177018,
+   "p_victoire": 0.05373,
+   "p_top3": 0.163955,
+   "p_top5": 0.277175
+  },
+  {
+   "numero": 7,
+   "nom": "JORIA MESLOISE",
+   "score": 0.5042544230042303,
+   "p_victoire": 0.049985,
+   "p_top3": 0.152345,
+   "p_top5": 0.260385
+  },
+  {
+   "numero": 16,
+   "nom": "JAG LUCAXELO",
+   "score": 0.4704668144890307,
+   "p_victoire": 0.04166,
+   "p_top3": 0.129935,
+   "p_top5": 0.225365
+  },
+  {
+   "numero": 13,
+   "nom": "JAVA DES AUGERIES",
+   "score": 0.3704972273251819,
+   "p_victoire": 0.0261,
+   "p_top3": 0.08302,
+   "p_top5": 0.14734
+  },
+  {
+   "numero": 9,
+   "nom": "JOKER D'OCCAGNES",
+   "score": 0.33083672928820457,
+   "p_victoire": 0.022235,
+   "p_top3": 0.069895,
+   "p_top5": 0.124
+  }
+ ],
+ "ordre_predit": [
+  4,
+  11,
+  3,
+  8,
+  2
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     4,
+     11,
+     3
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.006055,
+    "par_combinaison": 0.006055
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.0237,
+    "par_combinaison": 0.005925
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.05139,
+    "par_combinaison": 0.0051389999999999995
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.09268,
+    "par_combinaison": 0.004634
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.003035,
+    "par_combinaison": 0.003035
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.011985,
+    "par_combinaison": 0.0023970000000000003
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.030975,
+    "par_combinaison": 0.002065
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6,
+     14
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.060775,
+    "par_combinaison": 0.0017364285714285715
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.0016,
+    "par_combinaison": 0.0016
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.007805,
+    "par_combinaison": 0.0013008333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6,
+     14
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.021435,
+    "par_combinaison": 0.0010207142857142856
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6,
+     14,
+     5
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.048555,
+    "par_combinaison": 0.0008670535714285715
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     4,
+     11,
+     3,
+     8,
+     2,
+     6,
+     14,
+     5,
+     10
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.09353,
+    "par_combinaison": 0.0007423015873015874
+   }
+  ]
+ }
+}
