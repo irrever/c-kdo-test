@@ -796,7 +796,7 @@
    "heure": "18:37",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "2": "HERODION",
@@ -813,7 +813,13 @@
     "13": "GORA ERREALA",
     "14": "GIN GEMBRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    14,
+    8,
+    3,
+    9
+   ],
    "ordre": [
     6,
     3,
@@ -2965,7 +2971,7 @@
    "heure": "18:55",
    "distance": 2750,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KAVALE DE BOLERO",
@@ -2980,7 +2986,13 @@
     "10": "JAKA DU RUEL",
     "11": "KING DE PLAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    11,
+    9,
+    8,
+    10
+   ],
    "ordre": [
     10,
     9,
@@ -3613,7 +3625,7 @@
    "heure": "18:37",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "PURPLE RAIN",
@@ -3625,7 +3637,13 @@
     "7": "SEVENTH HEAVEN",
     "8": "PELE BOKO"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    1,
+    2,
+    3
+   ],
    "ordre": [
     4,
     2,
@@ -3700,7 +3718,7 @@
    "heure": "19:11",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "RAJAH",
