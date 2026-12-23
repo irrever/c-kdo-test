@@ -796,7 +796,7 @@
    "heure": "18:37",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "2": "HERODION",
@@ -2864,7 +2864,7 @@
    "heure": "18:20",
    "distance": 2750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LEGGERO DES RAYERS",
@@ -2884,7 +2884,13 @@
     "15": "LEWIS D'ALEXIANE",
     "16": "LOULOU DE L'AUNAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    12,
+    10,
+    15,
+    8
+   ],
    "ordre": [
     14,
     12,
@@ -3508,7 +3514,7 @@
    "heure": "18:10",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "FABIA GALLENT",
@@ -3526,7 +3532,13 @@
     "13": "HUGGY MOKO",
     "14": "HAUT EN COULEUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    6,
+    11,
+    13
+   ],
    "ordre": [
     7,
     10,
@@ -3601,7 +3613,7 @@
    "heure": "18:37",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "PURPLE RAIN",
