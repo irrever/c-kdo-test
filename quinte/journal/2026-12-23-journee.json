@@ -1035,7 +1035,7 @@
    "heure": "12:55",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LA BIO JOSSELYN",
@@ -1055,7 +1055,13 @@
     "15": "LOLITA DE RICO",
     "16": "LUNA BLACK"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    5,
+    2,
+    4
+   ],
    "ordre": [
     4,
     5,
@@ -1130,7 +1136,7 @@
    "heure": "13:27",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "NOUIC DI PALBA",
@@ -1895,7 +1901,7 @@
    "heure": "13:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "WUKONG JEWELLERY",
@@ -1911,7 +1917,13 @@
     "11": "VERBIER",
     "12": "HAPPY BRETHREN"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    6,
+    4,
+    11
+   ],
    "ordre": [
     11,
     9,
@@ -1986,7 +1998,7 @@
    "heure": "13:40",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "ACE",
