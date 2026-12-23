@@ -206,7 +206,7 @@
    "heure": "15:05",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "DUC D'AUMALE",
@@ -219,7 +219,13 @@
     "8": "POLIAKOFF",
     "9": "ERRUPTIUM"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    6,
+    5,
+    9
+   ],
    "ordre": [
     1,
     4,
@@ -294,7 +300,7 @@
    "heure": "15:40",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "CELESTIAL",
@@ -1451,7 +1457,7 @@
    "heure": "15:22",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MISTRAL D'ESTRELLA",
@@ -1469,7 +1475,13 @@
     "13": "MAC TYSON",
     "14": "MANCEAU DU BRAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    4,
+    3,
+    14
+   ],
    "ordre": [
     5,
     11,
@@ -2319,7 +2331,7 @@
    "heure": "15:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LEADING AGILITY",
@@ -2335,7 +2347,13 @@
     "11": "LEGEND RED HARE",
     "12": "TOGETHER WE VALUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    2,
+    4,
+    7
+   ],
    "ordre": [
     1,
     4,
