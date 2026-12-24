@@ -10,7 +10,7 @@
    "heure": "12:11",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "3min",
    "partants": 16,
    "noms": {
     "1": "IDEAL DE DOMPIERRE",
@@ -844,7 +844,7 @@
    "heure": "11:53",
    "distance": 3900,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "UPANISHAD",
@@ -856,7 +856,13 @@
     "7": "MASCARET BLEU",
     "8": "NEVEU EN BLEU"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    4,
+    8,
+    6
+   ],
    "ordre": [
     4,
     2,
