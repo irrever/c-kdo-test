@@ -2158,7 +2158,7 @@
    "heure": "18:29",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "SWANN TEN DOORN",
@@ -2172,7 +2172,13 @@
     "9": "MANHATTAN DU LUDE",
     "10": "LYS D'AVRIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    6,
+    2,
+    1
+   ],
    "ordre": [
     6,
     9,
@@ -2615,7 +2621,7 @@
    "heure": "18:12",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MEILING VX",
@@ -2635,7 +2641,13 @@
     "15": "LA NIT DE LLEVANT",
     "16": "JULIETTE ORANGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    13,
+    7,
+    3,
+    9
+   ],
    "ordre": [
     12,
     8,
