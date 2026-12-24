@@ -307,7 +307,7 @@
    "heure": "13:58",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NONNE D'ERABLE",
@@ -324,7 +324,13 @@
     "12": "NINA DU COJEUL",
     "13": "NIKITA DES ARRIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    2,
+    7,
+    6,
+    1
+   ],
    "ordre": [
     9,
     1,
@@ -1126,7 +1132,7 @@
    "heure": "13:40",
    "distance": 4000,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "LENZA CONTI",
@@ -1138,7 +1144,13 @@
     "8": "JOST",
     "9": "JAGUAR DU LARGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    4,
+    5,
+    7
+   ],
    "ordre": [
     7,
     6,
