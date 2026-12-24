@@ -1,0 +1,196 @@
+{
+  "box": [
+    18,
+    9,
+    13,
+    4,
+    7,
+    17
+  ],
+  "top5": [
+    18,
+    9,
+    13,
+    4,
+    7
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 18,
+      "nom": "INDY DE MAI",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.631,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "HEAVEN D'ECAJEUL",
+      "rang": 2,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.5483,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "INSERT BOY",
+      "rang": 3,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.5475,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "INDY DE LA FYE",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4048,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "IZIJAL",
+      "rang": 5,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3694,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 17,
+      "nom": "IDEAL DE NGANDA",
+      "rang": 6,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.3387,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 2,
+      "nom": "HILTON DU HOULET",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3245,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "IVARUN",
+      "rang": 8,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2788,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "HORACE D'ARTHENAY",
+      "rang": 9,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.2778,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "INSTINCTIF",
+      "rang": 10,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.2586,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "INFIEL",
+      "rang": 11,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1955,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "IASELMA",
+      "rang": 12,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1863,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "HELALI DE MONTCEAU",
+      "rang": 13,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1578,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "HIRIUS DE GUEZ",
+      "rang": 14,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.152,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "INEDIT DU PAVILLON",
+      "rang": 15,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.1203,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "GITANO JACK",
+      "rang": 16,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1118,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "GOLD DE CHIMAY",
+      "rang": 17,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.0969,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-25",
+  "r": 1,
+  "c": 5,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-24T22:07:56+00:00"
+}

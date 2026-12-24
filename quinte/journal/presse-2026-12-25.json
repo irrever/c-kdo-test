@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "r": 1,
+  "c": 5,
+  "url": "https://www.equidia.fr/courses/2026-12-25/R1/C5",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-24T22:07:53+00:00",
+  "presse": {
+    "parier": [
+      13,
+      18,
+      7,
+      2,
+      5,
+      1,
+      9,
+      4
+    ],
+    "cinq": null,
+    "bases": [
+      13,
+      18,
+      7
+    ],
+    "outsiders": [
+      3,
+      6,
+      15,
+      17,
+      10,
+      11,
+      14
+    ],
+    "belles": [
+      2,
+      5,
+      1,
+      9,
+      4
+    ],
+    "delaisses": [
+      16,
+      12,
+      8
+    ]
+  },
+  "notre": [
+    {
+      "numero": 18,
+      "nom": "INDY DE MAI",
+      "score": 0.7203,
+      "rang": 1,
+      "p_victoire": 0.1521,
+      "p_top5": 0.631
+    },
+    {
+      "numero": 9,
+      "nom": "HEAVEN D'ECAJEUL",
+      "score": 0.6719,
+      "rang": 2,
+      "p_victoire": 0.1219,
+      "p_top5": 0.5483
+    },
+    {
+      "numero": 13,
+      "nom": "INSERT BOY",
+      "score": 0.6717,
+      "rang": 3,
+      "p_victoire": 0.1218,
+      "p_top5": 0.5475
+    },
+    {
+      "numero": 4,
+      "nom": "INDY DE LA FYE",
+      "score": 0.5823,
+      "rang": 4,
+      "p_victoire": 0.0805,
+      "p_top5": 0.4048
+    },
+    {
+      "numero": 7,
+      "nom": "IZIJAL",
+      "score": 0.5578,
+      "rang": 5,
+      "p_victoire": 0.0706,
+      "p_top5": 0.3694
+    },
+    {
+      "numero": 17,
+      "nom": "IDEAL DE NGANDA",
+      "score": 0.5349,
+      "rang": 6,
+      "p_victoire": 0.0647,
+      "p_top5": 0.3387
+    },
+    {
+      "numero": 2,
+      "nom": "HILTON DU HOULET",
+      "score": 0.5246,
+      "rang": 7,
+      "p_victoire": 0.0616,
+      "p_top5": 0.3245
+    },
+    {
+      "numero": 11,
+      "nom": "IVARUN",
+      "score": 0.4868,
+      "rang": 8,
+      "p_victoire": 0.0515,
+      "p_top5": 0.2788
+    },
+    {
+      "numero": 5,
+      "nom": "HORACE D'ARTHENAY",
+      "score": 0.4841,
+      "rang": 9,
+      "p_victoire": 0.0513,
+      "p_top5": 0.2778
+    },
+    {
+      "numero": 10,
+      "nom": "INSTINCTIF",
+      "score": 0.4664,
+      "rang": 10,
+      "p_victoire": 0.0473,
+      "p_top5": 0.2586
+    },
+    {
+      "numero": 6,
+      "nom": "INFIEL",
+      "score": 0.3992,
+      "rang": 11,
+      "p_victoire": 0.0347,
+      "p_top5": 0.1955
+    },
+    {
+      "numero": 3,
+      "nom": "IASELMA",
+      "score": 0.3871,
+      "rang": 12,
+      "p_victoire": 0.0329,
+      "p_top5": 0.1863
+    },
+    {
+      "numero": 15,
+      "nom": "HELALI DE MONTCEAU",
+      "score": 0.3507,
+      "rang": 13,
+      "p_victoire": 0.0277,
+      "p_top5": 0.1578
+    },
+    {
+      "numero": 1,
+      "nom": "HIRIUS DE GUEZ",
+      "score": 0.3435,
+      "rang": 14,
+      "p_victoire": 0.0259,
+      "p_top5": 0.152
+    },
+    {
+      "numero": 14,
+      "nom": "INEDIT DU PAVILLON",
+      "score": 0.2868,
+      "rang": 15,
+      "p_victoire": 0.0204,
+      "p_top5": 0.1203
+    },
+    {
+      "numero": 16,
+      "nom": "GITANO JACK",
+      "score": 0.2735,
+      "rang": 16,
+      "p_victoire": 0.0188,
+      "p_top5": 0.1118
+    },
+    {
+      "numero": 12,
+      "nom": "GOLD DE CHIMAY",
+      "score": 0.238,
+      "rang": 17,
+      "p_victoire": 0.0164,
+      "p_top5": 0.0969
+    }
+  ]
+}

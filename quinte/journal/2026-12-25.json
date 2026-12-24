@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-25",
+ "retroactif": false,
+ "fige_le": "2026-12-24T22:07:58",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C5",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 18,
+   "nom": "INDY DE MAI",
+   "score": 0.7203412679747769,
+   "p_victoire": 0.152085,
+   "p_top3": 0.419065,
+   "p_top5": 0.63102
+  },
+  {
+   "numero": 9,
+   "nom": "HEAVEN D'ECAJEUL",
+   "score": 0.6718840655328872,
+   "p_victoire": 0.12186,
+   "p_top3": 0.34706,
+   "p_top5": 0.548325
+  },
+  {
+   "numero": 13,
+   "nom": "INSERT BOY",
+   "score": 0.671718140756253,
+   "p_victoire": 0.121765,
+   "p_top3": 0.348275,
+   "p_top5": 0.5475
+  },
+  {
+   "numero": 4,
+   "nom": "INDY DE LA FYE",
+   "score": 0.5822690314333162,
+   "p_victoire": 0.080505,
+   "p_top3": 0.242005,
+   "p_top5": 0.404795
+  },
+  {
+   "numero": 7,
+   "nom": "IZIJAL",
+   "score": 0.5578071687761385,
+   "p_victoire": 0.07059,
+   "p_top3": 0.218655,
+   "p_top5": 0.369445
+  },
+  {
+   "numero": 17,
+   "nom": "IDEAL DE NGANDA",
+   "score": 0.5348935579196373,
+   "p_victoire": 0.064665,
+   "p_top3": 0.198115,
+   "p_top5": 0.338695
+  },
+  {
+   "numero": 2,
+   "nom": "HILTON DU HOULET",
+   "score": 0.5246368114989277,
+   "p_victoire": 0.06163,
+   "p_top3": 0.19002,
+   "p_top5": 0.324535
+  },
+  {
+   "numero": 11,
+   "nom": "IVARUN",
+   "score": 0.4868288106857916,
+   "p_victoire": 0.051545,
+   "p_top3": 0.161665,
+   "p_top5": 0.278825
+  },
+  {
+   "numero": 5,
+   "nom": "HORACE D'ARTHENAY",
+   "score": 0.48407713290700377,
+   "p_victoire": 0.05131,
+   "p_top3": 0.159465,
+   "p_top5": 0.2778
+  },
+  {
+   "numero": 10,
+   "nom": "INSTINCTIF",
+   "score": 0.46641679072424663,
+   "p_victoire": 0.047325,
+   "p_top3": 0.148105,
+   "p_top5": 0.258575
+  },
+  {
+   "numero": 6,
+   "nom": "INFIEL",
+   "score": 0.3991684622265118,
+   "p_victoire": 0.034655,
+   "p_top3": 0.11061,
+   "p_top5": 0.19545
+  },
+  {
+   "numero": 3,
+   "nom": "IASELMA",
+   "score": 0.3870884645900756,
+   "p_victoire": 0.032905,
+   "p_top3": 0.10469,
+   "p_top5": 0.18634
+  },
+  {
+   "numero": 15,
+   "nom": "HELALI DE MONTCEAU",
+   "score": 0.3507330408770959,
+   "p_victoire": 0.027685,
+   "p_top3": 0.08838,
+   "p_top5": 0.157805
+  },
+  {
+   "numero": 1,
+   "nom": "HIRIUS DE GUEZ",
+   "score": 0.3435128296442513,
+   "p_victoire": 0.02589,
+   "p_top3": 0.08372,
+   "p_top5": 0.15197
+  },
+  {
+   "numero": 14,
+   "nom": "INEDIT DU PAVILLON",
+   "score": 0.28675988258463175,
+   "p_victoire": 0.02037,
+   "p_top3": 0.065825,
+   "p_top5": 0.12031
+  },
+  {
+   "numero": 16,
+   "nom": "GITANO JACK",
+   "score": 0.2734552508027065,
+   "p_victoire": 0.01879,
+   "p_top3": 0.061375,
+   "p_top5": 0.11176
+  },
+  {
+   "numero": 12,
+   "nom": "GOLD DE CHIMAY",
+   "score": 0.238013192719192,
+   "p_victoire": 0.016425,
+   "p_top3": 0.05297,
+   "p_top5": 0.09685
+  }
+ ],
+ "ordre_predit": [
+  18,
+  9,
+  13,
+  4,
+  7
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     18,
+     9,
+     13
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.02114,
+    "par_combinaison": 0.02114
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.0578,
+    "par_combinaison": 0.01445
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.109715,
+    "par_combinaison": 0.010971499999999999
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.172535,
+    "par_combinaison": 0.008626749999999999
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01013,
+    "par_combinaison": 0.01013
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.03403,
+    "par_combinaison": 0.0068059999999999996
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.073055,
+    "par_combinaison": 0.004870333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17,
+     2
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.13035,
+    "par_combinaison": 0.0037242857142857143
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00617,
+    "par_combinaison": 0.00617
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.023295,
+    "par_combinaison": 0.0038825
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17,
+     2
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.057245,
+    "par_combinaison": 0.002725952380952381
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17,
+     2,
+     11
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.107505,
+    "par_combinaison": 0.001919732142857143
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     18,
+     9,
+     13,
+     4,
+     7,
+     17,
+     2,
+     11,
+     5
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.181885,
+    "par_combinaison": 0.001443531746031746
+   }
+  ]
+ }
+}
