@@ -209,7 +209,7 @@
    "heure": "13:23",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NEPTUNE DE VAL",
@@ -226,7 +226,13 @@
     "12": "NAVAH MERCURY",
     "13": "NEW LOOK SENOVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    11,
+    12,
+    6,
+    4
+   ],
    "ordre": [
     8,
     11,
@@ -1043,7 +1049,7 @@
    "heure": "13:05",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "IVAN DU BERRY",
@@ -1053,7 +1059,13 @@
     "5": "AFLEURDEPEAU",
     "6": "MENTION SPECIALE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    2,
+    1,
+    6
+   ],
    "ordre": [
     6,
     1,
@@ -1114,7 +1126,7 @@
    "heure": "13:40",
    "distance": 4000,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "LENZA CONTI",
