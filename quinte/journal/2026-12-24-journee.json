@@ -111,7 +111,7 @@
    "heure": "12:48",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NARUTO UZUMAKI",
@@ -128,7 +128,13 @@
     "12": "NELSON DE GUELLE",
     "13": "NORMAN DE BLARY"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    13,
+    8,
+    2,
+    3
+   ],
    "ordre": [
     7,
     9,
@@ -943,7 +949,7 @@
    "heure": "12:28",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "PORZMAN",
@@ -956,7 +962,13 @@
     "8": "LE CHARME",
     "9": "DEMOISEL DE PARIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    1,
+    6,
+    7
+   ],
    "ordre": [
     3,
     1,
@@ -1031,7 +1043,7 @@
    "heure": "13:05",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 6,
    "noms": {
     "1": "IVAN DU BERRY",
