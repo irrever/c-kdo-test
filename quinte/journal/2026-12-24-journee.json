@@ -10,7 +10,7 @@
    "heure": "12:11",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "IDEAL DE DOMPIERRE",
@@ -30,7 +30,13 @@
     "15": "IENISSE DE BARBRAY",
     "16": "IGOR DU PARC"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    16,
+    9,
+    7,
+    12
+   ],
    "ordre": [
     4,
     11,
@@ -937,7 +943,7 @@
    "heure": "12:28",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "PORZMAN",
