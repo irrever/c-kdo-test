@@ -599,7 +599,7 @@
    "heure": "15:50",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MADRELLO",
@@ -621,7 +621,13 @@
     "17": "MAGNUS TOR",
     "18": "MILORD DU LORAULT"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    12,
+    13,
+    17,
+    4
+   ],
    "ordre": [
     11,
     4,
@@ -1428,7 +1434,7 @@
    "heure": "15:32",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "GRANDBAT",
@@ -1446,7 +1452,13 @@
     "13": "WUTZELITA",
     "14": "L'OREE DES BLAISES"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    4,
+    3,
+    11,
+    1
+   ],
    "ordre": [
     7,
     14,
@@ -1521,7 +1533,7 @@
    "heure": "16:07",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "PINZOLO",
@@ -1691,7 +1703,7 @@
    "heure": "15:40",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "TIQUILA VIBE",
@@ -1700,7 +1712,13 @@
     "4": "TI AMO DU MOT",
     "5": "TULIPE OASIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    3,
+    5,
+    1
+   ],
    "ordre": [
     2,
     4,
@@ -1754,7 +1772,7 @@
    "heure": "16:10",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "NOBLE D'OR",
