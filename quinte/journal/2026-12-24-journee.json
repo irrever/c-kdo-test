@@ -800,7 +800,7 @@
    "heure": "17:02",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "XANTHIS IBIZA",
@@ -817,7 +817,13 @@
     "12": "KASSYA",
     "13": "IN RACE LORRAINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    2,
+    6,
+    1
+   ],
    "ordre": [
     12,
     2,
@@ -1964,7 +1970,7 @@
    "heure": "17:19",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "KEEP THE FAITH",
@@ -1977,7 +1983,13 @@
     "8": "KALOU DE LODEON",
     "9": "INTREPIDE MARCEAUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    1,
+    2,
+    8
+   ],
    "ordre": [
     7,
     3,
@@ -2401,7 +2413,7 @@
    "heure": "17:07",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NOURS D'AMOUR",
@@ -2418,7 +2430,13 @@
     "12": "L'ENAMORA VIC",
     "13": "NORAI"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    8,
+    13,
+    7
+   ],
    "ordre": [
     5,
     13,
@@ -2493,7 +2511,7 @@
    "heure": "17:37",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "LUTECE DES RACQUES",
