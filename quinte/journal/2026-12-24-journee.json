@@ -2253,7 +2253,7 @@
    "heure": "19:04",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KAPOOR D'OLMEN",
@@ -2265,7 +2265,12 @@
     "7": "LAMSOU SAN",
     "8": "HADES DU THEYS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    3,
+    7
+   ],
    "ordre": [
     1,
     7,
