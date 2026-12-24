@@ -800,7 +800,7 @@
    "heure": "17:02",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "XANTHIS IBIZA",
@@ -1869,7 +1869,7 @@
    "heure": "16:42",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JIMBO SPORT",
@@ -1883,7 +1883,13 @@
     "9": "IRISH NICE ELGE",
     "10": "GERICAULT"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    3,
+    10,
+    7
+   ],
    "ordre": [
     6,
     1,
@@ -2395,7 +2401,7 @@
    "heure": "17:07",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NOURS D'AMOUR",
