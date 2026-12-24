@@ -2253,7 +2253,7 @@
    "heure": "19:04",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "KAPOOR D'OLMEN",
@@ -2722,7 +2722,7 @@
    "heure": "18:47",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LATIN KRONOS",
@@ -2736,7 +2736,13 @@
     "9": "MARCTIC VIC",
     "10": "NOBLE DE LADIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    7,
+    5,
+    2,
+    8
+   ],
    "ordre": [
     10,
     9,
