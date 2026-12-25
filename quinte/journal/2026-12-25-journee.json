@@ -1710,7 +1710,7 @@
    "heure": "17:53",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "RASCAL VREDEBEST",
@@ -1722,7 +1722,13 @@
     "7": "UCANWIN BRIGADOON",
     "8": "IOSEF JET"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    7,
+    5,
+    3
+   ],
    "ordre": [
     8,
     7,
@@ -2234,7 +2240,7 @@
    "heure": "17:35",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "GRANELLI MF",
@@ -2248,7 +2254,13 @@
     "9": "DERBY WINNER",
     "10": "RIBANNA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    3,
+    9,
+    6,
+    4
+   ],
    "ordre": [
     2,
     3,
@@ -2323,7 +2335,7 @@
    "heure": "18:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "CANAVARO WIKING",
