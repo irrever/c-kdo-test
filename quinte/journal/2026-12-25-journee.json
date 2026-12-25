@@ -1957,7 +1957,7 @@
    "heure": "19:33",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "OIKA VRIJTHOUT",
@@ -1967,7 +1967,13 @@
     "5": "JACKY BAROSSO",
     "6": "PAULO GREENWOOD"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    6,
+    2,
+    4
+   ],
    "ordre": [
     6,
     5,
@@ -2539,7 +2545,7 @@
    "heure": "19:17",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "GLOBAL FAIR PLAY",
@@ -2550,7 +2556,13 @@
     "6": "ULTRABLUE",
     "7": "NORTHERN ROSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    4,
+    6,
+    2
+   ],
    "ordre": [
     7,
     6,
