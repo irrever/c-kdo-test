@@ -695,7 +695,7 @@
    "heure": "17:02",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KSAR UNICK",
@@ -715,7 +715,13 @@
     "15": "KISS YOU PIYA",
     "16": "KARAMEL DES BOSC"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    11,
+    6,
+    3
+   ],
    "ordre": [
     1,
     7,
@@ -1516,7 +1522,7 @@
    "heure": "16:42",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KING HAZELAAR",
@@ -1528,7 +1534,13 @@
     "7": "NERVOLO",
     "8": "NERO HOLLANDIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    4,
+    1,
+    5
+   ],
    "ordre": [
     7,
     5,
@@ -2055,7 +2067,7 @@
    "heure": "16:45",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "UNDERDOG",
@@ -2066,7 +2078,12 @@
     "6": "RINGO GREENWOOD",
     "7": "BLACK SUNNY"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    6,
+    1
+   ],
    "ordre": [
     6,
     5,
@@ -2134,7 +2151,7 @@
    "heure": "17:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 6,
    "noms": {
     "1": "MOUNTAIN AFFAIR",
