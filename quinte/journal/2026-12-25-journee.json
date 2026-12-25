@@ -502,7 +502,7 @@
    "heure": "15:50",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MAXOU DES IFS",
@@ -516,7 +516,13 @@
     "9": "MAGNOLIADARCHE",
     "10": "MALUMA D'ANGIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    5,
+    8,
+    6
+   ],
    "ordre": [
     6,
     5,
@@ -1309,7 +1315,7 @@
    "heure": "15:32",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SORAYA",
@@ -1328,7 +1334,13 @@
     "14": "KALIRISK DU GRENAT",
     "15": "GET LUCKY"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    4,
+    9,
+    2
+   ],
    "ordre": [
     2,
     11,
@@ -1403,7 +1415,7 @@
    "heure": "16:07",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "LUGER",
