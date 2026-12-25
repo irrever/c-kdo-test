@@ -748,7 +748,7 @@
    "heure": "12:00",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "PASCIALELLA",
@@ -758,7 +758,13 @@
     "5": "MIKI BILLY",
     "6": "BRUN DE TZAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    2,
+    6,
+    5
+   ],
    "ordre": [
     2,
     4,
