@@ -1880,7 +1880,7 @@
    "heure": "19:01",
    "distance": 2600,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "MAYLO",
@@ -1890,7 +1890,13 @@
     "5": "FLEURON D'ACADIE",
     "6": "FLOREAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    4,
+    1,
+    2
+   ],
    "ordre": [
     4,
     5,
@@ -2438,7 +2444,7 @@
    "heure": "18:45",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NEUF DU PAPE",
@@ -2452,7 +2458,13 @@
     "9": "TYRON HILL",
     "10": "GORDON MIJACK"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    4,
+    6,
+    8
+   ],
    "ordre": [
     10,
     9,
