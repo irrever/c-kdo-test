@@ -10,7 +10,7 @@
    "heure": "12:48",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NOBLESSE DELA COUR",
@@ -27,7 +27,13 @@
     "12": "NORALIE TENSAU",
     "13": "NANA DE CURRAIZE"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    7,
+    11,
+    10,
+    9
+   ],
    "ordre": [
     7,
     11,
@@ -910,7 +916,7 @@
    "heure": "13:05",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "TEDERINO",
