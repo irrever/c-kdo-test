@@ -302,7 +302,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MELO DU LOCHEUR",
@@ -319,7 +319,13 @@
     "12": "MAMBO DE LA VALLEE",
     "13": "MOJITO PLANCHETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    2,
+    12,
+    13
+   ],
    "ordre": [
     5,
     10,
@@ -394,7 +400,7 @@
    "heure": "15:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 17,
    "noms": {
     "1": "HIRIUS DE GUEZ",
@@ -1202,7 +1208,7 @@
    "heure": "14:50",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "ROYAL PALOMA",
@@ -1216,7 +1222,13 @@
     "9": "JANGO D'AIRY",
     "10": "SUROIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    3,
+    7,
+    2
+   ],
    "ordre": [
     4,
     7,
