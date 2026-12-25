@@ -207,7 +207,7 @@
    "heure": "13:58",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "OMBREE MADRIK",
@@ -1007,7 +1007,7 @@
    "heure": "13:40",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ROCK AND ROLL",
@@ -1020,7 +1020,13 @@
     "8": "MADISON ROQUE",
     "9": "JIGORO"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    2,
+    7,
+    8,
+    1
+   ],
    "ordre": [
     2,
     3,
