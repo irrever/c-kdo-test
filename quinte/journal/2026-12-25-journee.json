@@ -1803,7 +1803,7 @@
    "heure": "18:28",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "PASHA NEWPORT",
@@ -1813,7 +1813,13 @@
     "5": "JOS MAZA",
     "6": "HADES DE VANDEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    6,
+    2,
+    3
+   ],
    "ordre": [
     4,
     5,
@@ -2335,7 +2341,7 @@
    "heure": "18:10",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CANAVARO WIKING",
@@ -2351,7 +2357,13 @@
     "11": "VEYRON BROS",
     "12": "IAMTHEONEWHOKNOCKS"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    4,
+    5,
+    2,
+    10
+   ],
    "ordre": [
     5,
     8,
@@ -2426,7 +2438,7 @@
    "heure": "18:45",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 10,
    "noms": {
     "1": "NEUF DU PAPE",
