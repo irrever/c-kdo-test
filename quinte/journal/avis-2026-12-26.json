@@ -1,0 +1,166 @@
+{
+  "box": [
+    8,
+    3,
+    12,
+    14,
+    2,
+    5
+  ],
+  "top5": [
+    8,
+    3,
+    12,
+    14,
+    2
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 8,
+      "nom": "ILEO PIERJI",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.6398,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "HEUREUX DE FLEUR",
+      "rang": 2,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.6161,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "IRON DU GERS",
+      "rang": 3,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.5236,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "HAMILTON DU HAM",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.5093,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "I STILL LOVING YOU",
+      "rang": 5,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.4195,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "IMPERATOR D'ELA",
+      "rang": 6,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.4153,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "IN RED",
+      "rang": 7,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.4062,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "HEADSCOTT",
+      "rang": 8,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.3264,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "GUERRIER CASTELETS",
+      "rang": 9,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.3243,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "ILLUSION JIPAD",
+      "rang": 10,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2852,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "GALA DE CRENNES",
+      "rang": 11,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1521,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "GINO VIVA",
+      "rang": 12,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.1482,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "IOUPY TOLLEVILLE",
+      "rang": 13,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1188,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "HANNAH",
+      "rang": 14,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1149,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-26",
+  "r": 1,
+  "c": 4,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-25T22:07:59+00:00"
+}

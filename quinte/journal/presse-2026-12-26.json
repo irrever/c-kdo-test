@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-26",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-26/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-25T22:07:53+00:00",
+  "presse": {
+    "parier": [
+      10,
+      12,
+      9,
+      14,
+      8,
+      7,
+      3,
+      2
+    ],
+    "cinq": null,
+    "bases": [
+      10,
+      12,
+      9,
+      14
+    ],
+    "outsiders": [
+      5,
+      4,
+      6
+    ],
+    "belles": [
+      8,
+      7,
+      3,
+      2
+    ],
+    "delaisses": [
+      13,
+      11,
+      1
+    ]
+  },
+  "notre": [
+    {
+      "numero": 8,
+      "nom": "ILEO PIERJI",
+      "score": 0.6627,
+      "rang": 1,
+      "p_victoire": 0.1491,
+      "p_top5": 0.6398
+    },
+    {
+      "numero": 3,
+      "nom": "HEUREUX DE FLEUR",
+      "score": 0.6491,
+      "rang": 2,
+      "p_victoire": 0.1408,
+      "p_top5": 0.6161
+    },
+    {
+      "numero": 12,
+      "nom": "IRON DU GERS",
+      "score": 0.595,
+      "rang": 3,
+      "p_victoire": 0.1093,
+      "p_top5": 0.5236
+    },
+    {
+      "numero": 14,
+      "nom": "HAMILTON DU HAM",
+      "score": 0.5861,
+      "rang": 4,
+      "p_victoire": 0.1046,
+      "p_top5": 0.5093
+    },
+    {
+      "numero": 2,
+      "nom": "I STILL LOVING YOU",
+      "score": 0.5308,
+      "rang": 5,
+      "p_victoire": 0.0803,
+      "p_top5": 0.4195
+    },
+    {
+      "numero": 5,
+      "nom": "IMPERATOR D'ELA",
+      "score": 0.5283,
+      "rang": 6,
+      "p_victoire": 0.0803,
+      "p_top5": 0.4153
+    },
+    {
+      "numero": 9,
+      "nom": "IN RED",
+      "score": 0.5218,
+      "rang": 7,
+      "p_victoire": 0.0779,
+      "p_top5": 0.4062
+    },
+    {
+      "numero": 10,
+      "nom": "HEADSCOTT",
+      "score": 0.4633,
+      "rang": 8,
+      "p_victoire": 0.06,
+      "p_top5": 0.3264
+    },
+    {
+      "numero": 4,
+      "nom": "GUERRIER CASTELETS",
+      "score": 0.4608,
+      "rang": 9,
+      "p_victoire": 0.0591,
+      "p_top5": 0.3243
+    },
+    {
+      "numero": 7,
+      "nom": "ILLUSION JIPAD",
+      "score": 0.4289,
+      "rang": 10,
+      "p_victoire": 0.0512,
+      "p_top5": 0.2852
+    },
+    {
+      "numero": 13,
+      "nom": "GALA DE CRENNES",
+      "score": 0.2818,
+      "rang": 11,
+      "p_victoire": 0.0247,
+      "p_top5": 0.1521
+    },
+    {
+      "numero": 6,
+      "nom": "GINO VIVA",
+      "score": 0.274,
+      "rang": 12,
+      "p_victoire": 0.0247,
+      "p_top5": 0.1482
+    },
+    {
+      "numero": 1,
+      "nom": "IOUPY TOLLEVILLE",
+      "score": 0.2253,
+      "rang": 13,
+      "p_victoire": 0.0191,
+      "p_top5": 0.1188
+    },
+    {
+      "numero": 11,
+      "nom": "HANNAH",
+      "score": 0.2159,
+      "rang": 14,
+      "p_victoire": 0.0191,
+      "p_top5": 0.1149
+    }
+  ]
+}

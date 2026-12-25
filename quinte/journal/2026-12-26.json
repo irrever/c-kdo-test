@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-26",
+ "retroactif": false,
+ "fige_le": "2026-12-25T22:08:01",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 8,
+   "nom": "ILEO PIERJI",
+   "score": 0.66265928280683,
+   "p_victoire": 0.14908,
+   "p_top3": 0.418005,
+   "p_top5": 0.639845
+  },
+  {
+   "numero": 3,
+   "nom": "HEUREUX DE FLEUR",
+   "score": 0.6491046894121077,
+   "p_victoire": 0.140765,
+   "p_top3": 0.395345,
+   "p_top5": 0.616105
+  },
+  {
+   "numero": 12,
+   "nom": "IRON DU GERS",
+   "score": 0.5949577238948955,
+   "p_victoire": 0.109265,
+   "p_top3": 0.322285,
+   "p_top5": 0.52363
+  },
+  {
+   "numero": 14,
+   "nom": "HAMILTON DU HAM",
+   "score": 0.5860819639014262,
+   "p_victoire": 0.10456,
+   "p_top3": 0.31107,
+   "p_top5": 0.50935
+  },
+  {
+   "numero": 2,
+   "nom": "I STILL LOVING YOU",
+   "score": 0.530846493977187,
+   "p_victoire": 0.08029,
+   "p_top3": 0.24679,
+   "p_top5": 0.419475
+  },
+  {
+   "numero": 5,
+   "nom": "IMPERATOR D'ELA",
+   "score": 0.5283121170341333,
+   "p_victoire": 0.080345,
+   "p_top3": 0.24623,
+   "p_top5": 0.415345
+  },
+  {
+   "numero": 9,
+   "nom": "IN RED",
+   "score": 0.5217505922696226,
+   "p_victoire": 0.0779,
+   "p_top3": 0.23928,
+   "p_top5": 0.40622
+  },
+  {
+   "numero": 10,
+   "nom": "HEADSCOTT",
+   "score": 0.46326257475091376,
+   "p_victoire": 0.059955,
+   "p_top3": 0.186865,
+   "p_top5": 0.32644
+  },
+  {
+   "numero": 4,
+   "nom": "GUERRIER CASTELETS",
+   "score": 0.46076210026095854,
+   "p_victoire": 0.059125,
+   "p_top3": 0.18507,
+   "p_top5": 0.324325
+  },
+  {
+   "numero": 7,
+   "nom": "ILLUSION JIPAD",
+   "score": 0.4288541677510669,
+   "p_victoire": 0.05116,
+   "p_top3": 0.161315,
+   "p_top5": 0.285225
+  },
+  {
+   "numero": 13,
+   "nom": "GALA DE CRENNES",
+   "score": 0.28184163460465594,
+   "p_victoire": 0.024705,
+   "p_top3": 0.08192,
+   "p_top5": 0.15206
+  },
+  {
+   "numero": 6,
+   "nom": "GINO VIVA",
+   "score": 0.27397776097567883,
+   "p_victoire": 0.0247,
+   "p_top3": 0.08009,
+   "p_top5": 0.14822
+  },
+  {
+   "numero": 1,
+   "nom": "IOUPY TOLLEVILLE",
+   "score": 0.22530544557607224,
+   "p_victoire": 0.01907,
+   "p_top3": 0.06368,
+   "p_top5": 0.118825
+  },
+  {
+   "numero": 11,
+   "nom": "HANNAH",
+   "score": 0.21588227201811877,
+   "p_victoire": 0.01908,
+   "p_top3": 0.062055,
+   "p_top5": 0.114935
+  }
+ ],
+ "ordre_predit": [
+  8,
+  3,
+  12,
+  14,
+  2
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     8,
+     3,
+     12
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.02156,
+    "par_combinaison": 0.02156
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.07243,
+    "par_combinaison": 0.0181075
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.138865,
+    "par_combinaison": 0.0138865
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.231785,
+    "par_combinaison": 0.011589249999999999
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.014315,
+    "par_combinaison": 0.014315
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.048675,
+    "par_combinaison": 0.009735
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.113015,
+    "par_combinaison": 0.007534333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5,
+     9
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.216385,
+    "par_combinaison": 0.006182428571428571
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01024,
+    "par_combinaison": 0.01024
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.04301,
+    "par_combinaison": 0.007168333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5,
+     9
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.115725,
+    "par_combinaison": 0.0055107142857142855
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5,
+     9,
+     10
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.215325,
+    "par_combinaison": 0.0038450892857142854
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     8,
+     3,
+     12,
+     14,
+     2,
+     5,
+     9,
+     10,
+     4
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.363405,
+    "par_combinaison": 0.0028841666666666664
+   }
+  ]
+ }
+}
