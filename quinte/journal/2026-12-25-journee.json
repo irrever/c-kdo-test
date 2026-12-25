@@ -825,7 +825,7 @@
    "heure": "12:30",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "ANOTHER WORLD",
@@ -836,7 +836,13 @@
     "6": "L'AZIZA DES PLACES",
     "7": "PROUD LUCY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    1,
+    2,
+    3,
+    5
+   ],
    "ordre": [
     4,
     2,
