@@ -108,7 +108,7 @@
    "heure": "13:23",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "O SOLE MIO GRIFF",
@@ -126,7 +126,13 @@
     "13": "OK D'EURVAD",
     "14": "OLLISTER CYJUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    12,
+    13,
+    9,
+    10
+   ],
    "ordre": [
     13,
     10,
@@ -916,7 +922,7 @@
    "heure": "13:05",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "TEDERINO",
@@ -927,7 +933,13 @@
     "6": "NO PAIN NO GAIN",
     "7": "MAILUNE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    7,
+    6,
+    3
+   ],
    "ordre": [
     1,
     7,
@@ -995,7 +1007,7 @@
    "heure": "13:40",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 9,
    "noms": {
     "1": "ROCK AND ROLL",
