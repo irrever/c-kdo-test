@@ -207,7 +207,7 @@
    "heure": "13:58",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "OMBREE MADRIK",
@@ -221,7 +221,13 @@
     "9": "OLBIA SPEED",
     "10": "OSTREA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    9,
+    3,
+    10
+   ],
    "ordre": [
     10,
     9,
@@ -296,7 +302,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "MELO DU LOCHEUR",
@@ -1101,7 +1107,7 @@
    "heure": "14:15",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MISS OLIVATE",
@@ -1115,7 +1121,13 @@
     "10": "SAFURA",
     "11": "MIRAGE DES PINS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    11,
+    10,
+    5
+   ],
    "ordre": [
     3,
     1,
