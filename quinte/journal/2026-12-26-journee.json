@@ -4189,7 +4189,7 @@
    "heure": "22:50",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LUSH LIPS",
@@ -4205,7 +4205,13 @@
     "11": "CAPTURING",
     "12": "STARSHIP IMPULSIVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    5,
+    9,
+    8
+   ],
    "ordre": [
     5,
     4,
