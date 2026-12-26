@@ -4286,7 +4286,7 @@
    "heure": "23:20",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "TROPICAL WATERS",
@@ -4300,7 +4300,13 @@
     "9": "DYNAMIC CHARGE",
     "10": "SUGAR LADY"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    5,
+    10,
+    2,
+    8
+   ],
    "ordre": [
     5,
     8,
