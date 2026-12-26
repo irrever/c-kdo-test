@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LUCKY DE POMMERAY",
@@ -26,7 +26,13 @@
     "11": "LOOKING DU CAIEU",
     "12": "LACLOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    3,
+    10,
+    12
+   ],
    "ordre": [
     6,
     10,
@@ -1599,7 +1605,7 @@
    "heure": "13:40",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "MY LITTLE DARLING",
@@ -2736,7 +2742,7 @@
    "heure": "13:45",
    "distance": 3200,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "CARNIVAL DAY",
