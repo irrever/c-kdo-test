@@ -4019,7 +4019,7 @@
    "heure": "21:48",
    "distance": 1800,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "CUGINO",
@@ -4031,7 +4031,13 @@
     "7": "GRAN ORIENTE",
     "8": "DIVIN PROPOS"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    2,
+    6,
+    4,
+    5
+   ],
    "ordre": [
     7,
     2,
