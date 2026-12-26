@@ -2771,7 +2771,7 @@
    "heure": "20:38",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOGARA DES GLENAN",
@@ -2787,7 +2787,13 @@
     "11": "NACRE DE FIERVILLE",
     "12": "NINIA DALAMEDA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    12,
+    11,
+    7,
+    10
+   ],
    "ordre": [
     12,
     5,
@@ -3824,7 +3830,7 @@
    "heure": "20:47",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "STARSHIP MELODY",
@@ -3836,7 +3842,13 @@
     "7": "CRYINGINTHERAIN",
     "8": "KOKOMOTION"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    7,
+    1,
+    4
+   ],
    "ordre": [
     5,
     3,
