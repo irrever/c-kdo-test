@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-27",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2026-12-27/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-26T22:08:50+00:00",
+  "presse": {
+    "parier": [
+      17,
+      18,
+      16,
+      4,
+      8,
+      14,
+      13,
+      15
+    ],
+    "cinq": null,
+    "bases": [
+      17,
+      18,
+      16
+    ],
+    "outsiders": [
+      11,
+      7,
+      12,
+      2,
+      5,
+      6,
+      10
+    ],
+    "belles": [
+      4,
+      8,
+      14,
+      13,
+      15
+    ],
+    "delaisses": [
+      9,
+      1,
+      3
+    ]
+  },
+  "notre": [
+    {
+      "numero": 14,
+      "nom": "KEEP ASKING",
+      "score": 0.788,
+      "rang": 1,
+      "p_victoire": 0.128,
+      "p_top5": 0.5559
+    },
+    {
+      "numero": 13,
+      "nom": "LA YUCA",
+      "score": 0.7757,
+      "rang": 2,
+      "p_victoire": 0.12,
+      "p_top5": 0.5332
+    },
+    {
+      "numero": 15,
+      "nom": "FREE TIME JEPSON",
+      "score": 0.7351,
+      "rang": 3,
+      "p_victoire": 0.1003,
+      "p_top5": 0.4669
+    },
+    {
+      "numero": 8,
+      "nom": "LIBERTE DE CHOISEL",
+      "score": 0.6652,
+      "rang": 4,
+      "p_victoire": 0.0732,
+      "p_top5": 0.3635
+    },
+    {
+      "numero": 18,
+      "nom": "FRANK GIO",
+      "score": 0.6562,
+      "rang": 5,
+      "p_victoire": 0.0691,
+      "p_top5": 0.3518
+    },
+    {
+      "numero": 17,
+      "nom": "DREAM MINE",
+      "score": 0.6433,
+      "rang": 6,
+      "p_victoire": 0.0646,
+      "p_top5": 0.3343
+    },
+    {
+      "numero": 7,
+      "nom": "L'AS DESBOIS",
+      "score": 0.6348,
+      "rang": 7,
+      "p_victoire": 0.0626,
+      "p_top5": 0.3213
+    },
+    {
+      "numero": 4,
+      "nom": "LORD DU BASSIN",
+      "score": 0.6151,
+      "rang": 8,
+      "p_victoire": 0.0576,
+      "p_top5": 0.2975
+    },
+    {
+      "numero": 6,
+      "nom": "LEARN TO FLY",
+      "score": 0.6109,
+      "rang": 9,
+      "p_victoire": 0.0564,
+      "p_top5": 0.2944
+    },
+    {
+      "numero": 16,
+      "nom": "LOMBOK JIEL",
+      "score": 0.5953,
+      "rang": 10,
+      "p_victoire": 0.0527,
+      "p_top5": 0.2763
+    },
+    {
+      "numero": 2,
+      "nom": "LARIANO",
+      "score": 0.5143,
+      "rang": 11,
+      "p_victoire": 0.036,
+      "p_top5": 0.1992
+    },
+    {
+      "numero": 5,
+      "nom": "PHANTOM EXPRESS",
+      "score": 0.4985,
+      "rang": 12,
+      "p_victoire": 0.0335,
+      "p_top5": 0.1847
+    },
+    {
+      "numero": 12,
+      "nom": "BULLET THE BLUESKY",
+      "score": 0.4929,
+      "rang": 13,
+      "p_victoire": 0.0331,
+      "p_top5": 0.1819
+    },
+    {
+      "numero": 11,
+      "nom": "LIZA JOSSELYN",
+      "score": 0.4667,
+      "rang": 14,
+      "p_victoire": 0.0295,
+      "p_top5": 0.1611
+    },
+    {
+      "numero": 10,
+      "nom": "FIRST OF MIND",
+      "score": 0.4606,
+      "rang": 15,
+      "p_victoire": 0.0271,
+      "p_top5": 0.1552
+    },
+    {
+      "numero": 9,
+      "nom": "FALCO KILLER GAR",
+      "score": 0.434,
+      "rang": 16,
+      "p_victoire": 0.0248,
+      "p_top5": 0.1415
+    },
+    {
+      "numero": 1,
+      "nom": "OLLI BOKO",
+      "score": 0.4305,
+      "rang": 17,
+      "p_victoire": 0.0238,
+      "p_top5": 0.1364
+    },
+    {
+      "numero": 3,
+      "nom": "LOULOU DE MYE",
+      "score": 0.1806,
+      "rang": 18,
+      "p_victoire": 0.0079,
+      "p_top5": 0.0449
+    }
+  ]
+}

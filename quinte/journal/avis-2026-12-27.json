@@ -1,0 +1,206 @@
+{
+  "box": [
+    14,
+    13,
+    15,
+    8,
+    18,
+    17
+  ],
+  "top5": [
+    14,
+    13,
+    15,
+    8,
+    18
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 14,
+      "nom": "KEEP ASKING",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.5559,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "LA YUCA",
+      "rang": 2,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.5332,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "FREE TIME JEPSON",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4669,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "LIBERTE DE CHOISEL",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3635,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 18,
+      "nom": "FRANK GIO",
+      "rang": 5,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.3518,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 17,
+      "nom": "DREAM MINE",
+      "rang": 6,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.3343,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 7,
+      "nom": "L'AS DESBOIS",
+      "rang": 7,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.3213,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "LORD DU BASSIN",
+      "rang": 8,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.2975,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "LEARN TO FLY",
+      "rang": 9,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.2944,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "LOMBOK JIEL",
+      "rang": 10,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.2763,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "LARIANO",
+      "rang": 11,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.1992,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "PHANTOM EXPRESS",
+      "rang": 12,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.1847,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "BULLET THE BLUESKY",
+      "rang": 13,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1819,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "LIZA JOSSELYN",
+      "rang": 14,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1611,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "FIRST OF MIND",
+      "rang": 15,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.1552,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "FALCO KILLER GAR",
+      "rang": 16,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.1415,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "OLLI BOKO",
+      "rang": 17,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.1364,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "LOULOU DE MYE",
+      "rang": 18,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.0449,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-27",
+  "r": 1,
+  "c": 4,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-26T22:08:52+00:00"
+}

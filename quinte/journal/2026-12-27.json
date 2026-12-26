@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-27",
+ "retroactif": false,
+ "fige_le": "2026-12-26T22:08:55",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 14,
+   "nom": "KEEP ASKING",
+   "score": 0.7880319645418337,
+   "p_victoire": 0.12798,
+   "p_top3": 0.35981,
+   "p_top5": 0.55587
+  },
+  {
+   "numero": 13,
+   "nom": "LA YUCA",
+   "score": 0.7756836691787462,
+   "p_victoire": 0.12,
+   "p_top3": 0.34036,
+   "p_top5": 0.533245
+  },
+  {
+   "numero": 15,
+   "nom": "FREE TIME JEPSON",
+   "score": 0.7350544112059192,
+   "p_victoire": 0.100275,
+   "p_top3": 0.290235,
+   "p_top5": 0.466865
+  },
+  {
+   "numero": 8,
+   "nom": "LIBERTE DE CHOISEL",
+   "score": 0.6652140316908897,
+   "p_victoire": 0.073155,
+   "p_top3": 0.21908,
+   "p_top5": 0.36354
+  },
+  {
+   "numero": 18,
+   "nom": "FRANK GIO",
+   "score": 0.6562440388239381,
+   "p_victoire": 0.06905,
+   "p_top3": 0.209795,
+   "p_top5": 0.35184
+  },
+  {
+   "numero": 17,
+   "nom": "DREAM MINE",
+   "score": 0.6433273787156252,
+   "p_victoire": 0.0646,
+   "p_top3": 0.197815,
+   "p_top5": 0.334265
+  },
+  {
+   "numero": 7,
+   "nom": "L'AS DESBOIS",
+   "score": 0.6348374500984582,
+   "p_victoire": 0.062605,
+   "p_top3": 0.19031,
+   "p_top5": 0.321275
+  },
+  {
+   "numero": 4,
+   "nom": "LORD DU BASSIN",
+   "score": 0.6150886693794799,
+   "p_victoire": 0.057615,
+   "p_top3": 0.175795,
+   "p_top5": 0.297515
+  },
+  {
+   "numero": 6,
+   "nom": "LEARN TO FLY",
+   "score": 0.6109046116778066,
+   "p_victoire": 0.056405,
+   "p_top3": 0.173805,
+   "p_top5": 0.294355
+  },
+  {
+   "numero": 16,
+   "nom": "LOMBOK JIEL",
+   "score": 0.5953195860934725,
+   "p_victoire": 0.05265,
+   "p_top3": 0.161235,
+   "p_top5": 0.276255
+  },
+  {
+   "numero": 2,
+   "nom": "LARIANO",
+   "score": 0.5142828568040009,
+   "p_victoire": 0.03605,
+   "p_top3": 0.11307,
+   "p_top5": 0.199225
+  },
+  {
+   "numero": 5,
+   "nom": "PHANTOM EXPRESS",
+   "score": 0.4984531405174959,
+   "p_victoire": 0.033515,
+   "p_top3": 0.106115,
+   "p_top5": 0.184695
+  },
+  {
+   "numero": 12,
+   "nom": "BULLET THE BLUESKY",
+   "score": 0.4928944344528091,
+   "p_victoire": 0.033055,
+   "p_top3": 0.103665,
+   "p_top5": 0.181935
+  },
+  {
+   "numero": 11,
+   "nom": "LIZA JOSSELYN",
+   "score": 0.46669791774804453,
+   "p_victoire": 0.029485,
+   "p_top3": 0.091895,
+   "p_top5": 0.161105
+  },
+  {
+   "numero": 10,
+   "nom": "FIRST OF MIND",
+   "score": 0.4605681187852999,
+   "p_victoire": 0.027125,
+   "p_top3": 0.08691,
+   "p_top5": 0.15519
+  },
+  {
+   "numero": 9,
+   "nom": "FALCO KILLER GAR",
+   "score": 0.4340222483422754,
+   "p_victoire": 0.02476,
+   "p_top3": 0.07894,
+   "p_top5": 0.14154
+  },
+  {
+   "numero": 1,
+   "nom": "OLLI BOKO",
+   "score": 0.43054644346086685,
+   "p_victoire": 0.023775,
+   "p_top3": 0.07629,
+   "p_top5": 0.13636
+  },
+  {
+   "numero": 3,
+   "nom": "LOULOU DE MYE",
+   "score": 0.18062997579776127,
+   "p_victoire": 0.0079,
+   "p_top3": 0.024875,
+   "p_top5": 0.044925
+  }
+ ],
+ "ordre_predit": [
+  14,
+  13,
+  15,
+  8,
+  18
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     14,
+     13,
+     15
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01366,
+    "par_combinaison": 0.01366
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.038215,
+    "par_combinaison": 0.00955375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.07614,
+    "par_combinaison": 0.007614
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.126,
+    "par_combinaison": 0.0063
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00576,
+    "par_combinaison": 0.00576
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.02034,
+    "par_combinaison": 0.0040680000000000004
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.0468,
+    "par_combinaison": 0.00312
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17,
+     7
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.088525,
+    "par_combinaison": 0.0025292857142857144
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00313,
+    "par_combinaison": 0.00313
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.013195,
+    "par_combinaison": 0.0021991666666666665
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17,
+     7
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.034345,
+    "par_combinaison": 0.0016354761904761904
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17,
+     7,
+     4
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.07082,
+    "par_combinaison": 0.001264642857142857
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     14,
+     13,
+     15,
+     8,
+     18,
+     17,
+     7,
+     4,
+     6
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.12984,
+    "par_combinaison": 0.0010304761904761906
+   }
+  ]
+ }
+}
