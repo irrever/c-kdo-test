@@ -694,7 +694,7 @@
    "heure": "17:35",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MISSLADY DU VICLAU",
@@ -707,7 +707,13 @@
     "8": "METIDJA",
     "9": "MY QUALITA PIYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    4,
+    1,
+    6
+   ],
    "ordre": [
     3,
     8,
@@ -782,7 +788,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "LOUNA D'OR",
@@ -2267,7 +2273,7 @@
    "heure": "17:52",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MUSTANGA DU NOYER",
@@ -2287,7 +2293,13 @@
     "15": "MIRAMAR",
     "16": "MISS BELLEVUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    16,
+    10,
+    3,
+    11
+   ],
    "ordre": [
     10,
     5,
