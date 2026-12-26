@@ -834,7 +834,7 @@
    "heure": "10:05",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "INNOZENZ",
@@ -844,7 +844,12 @@
     "5": "SQATOR BLANC",
     "6": "QUEENS HONOUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    3,
+    6
+   ],
    "ordre": [
     3,
     5,
