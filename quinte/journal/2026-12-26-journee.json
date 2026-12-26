@@ -3923,7 +3923,7 @@
    "heure": "21:18",
    "distance": 1670,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "VENEZUELAN HOPE",
@@ -3938,7 +3938,13 @@
     "10": "JAVA BUZZ",
     "11": "NEVER SAY NEVER"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    4,
+    6,
+    1
+   ],
    "ordre": [
     7,
     8,
