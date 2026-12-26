@@ -694,7 +694,7 @@
    "heure": "17:35",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "MISSLADY DU VICLAU",
@@ -2168,7 +2168,7 @@
    "heure": "17:17",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MARIT MARIANNE",
@@ -2186,7 +2186,13 @@
     "13": "MADE IN MARCEAUX",
     "14": "MANZANA TIME"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    10,
+    7,
+    14,
+    9
+   ],
    "ordre": [
     12,
     9,
