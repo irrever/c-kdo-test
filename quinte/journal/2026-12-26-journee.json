@@ -2675,7 +2675,7 @@
    "heure": "20:06",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NEWMAN DE BANVILLE",
@@ -2690,7 +2690,13 @@
     "10": "NAPOLEON DU CAUX",
     "11": "NAZKO BELLO"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    9,
+    2,
+    3
+   ],
    "ordre": [
     11,
     9,
@@ -2765,7 +2771,7 @@
    "heure": "20:38",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "NOGARA DES GLENAN",
@@ -3724,7 +3730,7 @@
    "heure": "20:18",
    "distance": 1670,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "BOOMBOX BETTY",
@@ -3737,7 +3743,13 @@
     "8": "LOPING ALONG",
     "9": "FULL EXCHANGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    7,
+    5,
+    8
+   ],
    "ordre": [
     3,
     7,
