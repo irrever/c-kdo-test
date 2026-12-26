@@ -498,7 +498,7 @@
    "heure": "16:25",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JOSHUA PEJI",
@@ -512,7 +512,13 @@
     "9": "IMPALA DE VAL",
     "11": "IDEALE DU CHENE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    5,
+    11,
+    8
+   ],
    "ordre": [
     9,
     6,
@@ -1958,7 +1964,7 @@
    "heure": "16:07",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "EAGLEHAWK",
@@ -1976,7 +1982,13 @@
     "13": "COMTE NOIR",
     "14": "HAPPY HUNTER"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    13,
+    4,
+    12
+   ],
    "ordre": [
     5,
     4,
@@ -2051,7 +2063,7 @@
    "heure": "16:42",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 14,
    "noms": {
     "1": "MAGMA",
@@ -3097,7 +3109,7 @@
    "heure": "16:07",
    "distance": 4120,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "AGUELLID",
@@ -3110,7 +3122,13 @@
     "8": "YOUDECIDE",
     "9": "KAPABILITY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    1,
+    6,
+    2,
+    8
+   ],
    "ordre": [
     1,
     7,
@@ -3185,7 +3203,7 @@
    "heure": "16:40",
    "distance": 4930,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "TAKE NO CHANCES",
