@@ -397,7 +397,7 @@
    "heure": "15:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KER DE TOUES",
@@ -417,7 +417,13 @@
     "15": "KISS ATOUT",
     "16": "KISMET"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    10,
+    4,
+    9,
+    3
+   ],
    "ordre": [
     8,
     11,
@@ -1952,7 +1958,7 @@
    "heure": "16:07",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "EAGLEHAWK",
@@ -2997,7 +3003,7 @@
    "heure": "15:30",
    "distance": 4800,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "BANBRIDGE",
@@ -3010,7 +3016,13 @@
     "8": "LULAMBA",
     "9": "PIC D'ORHY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    6,
+    7,
+    5,
+    9
+   ],
    "ordre": [
     6,
     3,
@@ -3085,7 +3097,7 @@
    "heure": "16:07",
    "distance": 4120,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "AGUELLID",
