@@ -593,7 +593,7 @@
    "heure": "17:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LITCHI BAM",
@@ -613,7 +613,13 @@
     "15": "LAST DES BROUSSES",
     "16": "LOQUIDY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    13,
+    14,
+    15,
+    9
+   ],
    "ordre": [
     13,
     7,
@@ -2063,7 +2069,7 @@
    "heure": "16:42",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MAGMA",
@@ -2081,7 +2087,13 @@
     "13": "MAHARAJA TOUSSAC",
     "14": "MEILLEUR KURYS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    12,
+    11,
+    5,
+    8
+   ],
    "ordre": [
     13,
     8,
@@ -3203,7 +3215,7 @@
    "heure": "16:40",
    "distance": 4930,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "TAKE NO CHANCES",
@@ -3217,7 +3229,13 @@
     "9": "MISS GOLDFIRE",
     "10": "MAYHEM MYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    3,
+    7,
+    4
+   ],
    "ordre": [
     2,
     8,
