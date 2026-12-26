@@ -4112,7 +4112,7 @@
    "heure": "22:20",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "FULL SCREEN",
@@ -4122,7 +4122,13 @@
     "5": "EMERGING MARKET",
     "6": "BARTHOLDY"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    4,
+    2,
+    3
+   ],
    "ordre": [
     2,
     3,
