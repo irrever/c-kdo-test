@@ -107,7 +107,7 @@
    "heure": "13:58",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NATURALE MAG",
@@ -123,7 +123,13 @@
     "11": "NOBEL VENESI",
     "12": "NIKY ELDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    9,
+    5,
+    11
+   ],
    "ordre": [
     10,
     5,
@@ -1605,7 +1611,7 @@
    "heure": "13:40",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MY LITTLE DARLING",
@@ -1619,7 +1625,13 @@
     "9": "GOLDI",
     "10": "AVALIGHT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    8,
+    1,
+    7
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -2742,7 +2754,7 @@
    "heure": "13:45",
    "distance": 3200,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "CARNIVAL DAY",
@@ -2757,7 +2769,13 @@
     "10": "WITHOUT CAUSE",
     "11": "WOLF RAYET"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    3,
+    8,
+    1,
+    2
+   ],
    "ordre": [
     3,
     7,
