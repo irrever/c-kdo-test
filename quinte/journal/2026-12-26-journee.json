@@ -910,7 +910,7 @@
    "heure": "10:35",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MARANTAO",
@@ -924,7 +924,13 @@
     "9": "ELISA",
     "10": "MERIDA"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    5,
+    10,
+    9
+   ],
    "ordre": [
     7,
     10,
@@ -999,7 +1005,7 @@
    "heure": "11:05",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KOFFI MERCURE",
@@ -1011,7 +1017,13 @@
     "7": "ALLEZ CHANDOS",
     "8": "MAGADAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    2,
+    5,
+    4,
+    6
+   ],
    "ordre": [
     1,
     4,
