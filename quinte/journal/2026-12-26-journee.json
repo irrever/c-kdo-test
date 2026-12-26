@@ -1098,7 +1098,7 @@
    "heure": "11:35",
    "distance": 1300,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "AL HITMI",
@@ -1111,7 +1111,13 @@
     "8": "WINGS OF GLORY",
     "9": "FAROUKH"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    3,
+    6,
+    1
+   ],
    "ordre": [
     1,
     7,
@@ -1186,7 +1192,7 @@
    "heure": "12:10",
    "distance": 2300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "NACHTHIMMEL",
@@ -1368,7 +1374,7 @@
    "heure": "11:53",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "TAKAVOR",
@@ -1379,7 +1385,13 @@
     "6": "SZECHUAN",
     "7": "HOMBRE VERTICAL"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    3,
+    1,
+    2
+   ],
    "ordre": [
     2,
     3,
