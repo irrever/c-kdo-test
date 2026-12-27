@@ -405,7 +405,7 @@
    "heure": "15:50",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KADOLE JULOUROZO",
@@ -421,7 +421,13 @@
     "11": "KUNAMATATA",
     "12": "KALIAKIE PHEDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    11,
+    6,
+    5,
+    10
+   ],
    "ordre": [
     12,
     6,
@@ -2194,7 +2200,7 @@
    "heure": "16:07",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "NIGHT FASHION",
@@ -3523,7 +3529,7 @@
    "heure": "16:00",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LEZIRA SPORT",
@@ -3543,7 +3549,13 @@
     "15": "LUXURIO VICI",
     "16": "LOULOU'S TEAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    6,
+    8,
+    14
+   ],
    "ordre": [
     15,
     11,
