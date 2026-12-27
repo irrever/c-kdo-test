@@ -598,7 +598,7 @@
    "heure": "17:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "GUGLIELMO JET",
@@ -619,7 +619,13 @@
     "17": "RECYCLE CASH",
     "18": "GINGER GIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    1,
+    4,
+    7
+   ],
    "ordre": [
     7,
     3,
@@ -2304,7 +2310,7 @@
    "heure": "16:42",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NARCISSO BELLO",
@@ -2321,7 +2327,13 @@
     "12": "NUMBER ONE BOND",
     "13": "NAZARIO DRY"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    5,
+    11,
+    2
+   ],
    "ordre": [
     7,
     1,
@@ -3642,7 +3654,7 @@
    "heure": "16:30",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KAMELINE",
@@ -3662,7 +3674,13 @@
     "15": "IDEE FIXE BREIZH",
     "16": "HELTER SKELTER"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    5,
+    4,
+    3,
+    16
+   ],
    "ordre": [
     11,
     14,
