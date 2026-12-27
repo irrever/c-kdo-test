@@ -700,7 +700,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "LUCKY DU BOUFARD",
@@ -2408,7 +2408,7 @@
    "heure": "17:17",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KLEMS DE JAVIE",
@@ -2428,7 +2428,13 @@
     "15": "KELYO DU SOLNAN",
     "16": "IL PRESIDENTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    1,
+    9,
+    8
+   ],
    "ordre": [
     1,
     8,
