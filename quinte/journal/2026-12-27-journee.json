@@ -2814,7 +2814,7 @@
    "heure": "19:34",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LESLIE JUTH",
@@ -2828,7 +2828,13 @@
     "9": "LUXY BLUE",
     "10": "LILLY DE GOUYE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    7,
+    9,
+    8,
+    3
+   ],
    "ordre": [
     8,
     9,
@@ -2903,7 +2909,7 @@
    "heure": "20:06",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MALICE BLEUE",
