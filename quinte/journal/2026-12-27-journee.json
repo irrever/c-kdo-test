@@ -2909,7 +2909,7 @@
    "heure": "20:06",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MALICE BLEUE",
@@ -2927,7 +2927,13 @@
     "13": "MY DREAM DU GRAIS",
     "14": "MISTRAL LOMIG"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    3,
+    13,
+    5,
+    12
+   ],
    "ordre": [
     10,
     7,
