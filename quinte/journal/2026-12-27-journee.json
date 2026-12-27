@@ -799,7 +799,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "MAYA DES GENETS",
@@ -813,7 +813,13 @@
     "9": "MYGIRL DES FORGES",
     "10": "MAMMA MIA DE LOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    2,
+    5,
+    4,
+    9
+   ],
    "ordre": [
     6,
     8,
@@ -2612,7 +2618,7 @@
    "heure": "18:27",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ILLUSTRE FERM",
@@ -2628,7 +2634,13 @@
     "11": "HUDO DU RUEL",
     "12": "JINGLE DU PONT"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    3,
+    10,
+    6,
+    8
+   ],
    "ordre": [
     11,
     10,
