@@ -1,0 +1,206 @@
+{
+  "box": [
+    6,
+    13,
+    2,
+    5,
+    8,
+    16
+  ],
+  "top5": [
+    6,
+    13,
+    2,
+    5,
+    8
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 6,
+      "nom": "RAFFLES PRINCE",
+      "rang": 1,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4463,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "OVALIE",
+      "rang": 2,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.4036,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "EH MAN",
+      "rang": 3,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3669,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "MORPHO",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3556,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "CHATEAU ESQUIULE",
+      "rang": 5,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.3469,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "SUD AFRICAINE",
+      "rang": 6,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3442,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "MAESTRANZO",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3252,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 4,
+      "nom": "GEMMA DODVILLE",
+      "rang": 8,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3206,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 15,
+      "nom": "MON COEUR DU NORD",
+      "rang": 9,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2904,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 18,
+      "nom": "MARQUIS MARINE",
+      "rang": 10,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.2893,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "MAYKA DU REPONET",
+      "rang": 11,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.261,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "BRULON DE MIX",
+      "rang": 12,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.2588,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "KAVIK",
+      "rang": 13,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.2461,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "MR NOBODY",
+      "rang": 14,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.1892,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "MIATCHU",
+      "rang": 15,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.1858,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 9,
+      "nom": "ELLE A TOUT CA",
+      "rang": 16,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1483,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 17,
+      "nom": "EMSILORD",
+      "rang": 17,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.1153,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "MR RAFFLES",
+      "rang": 18,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.1064,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-28",
+  "r": 1,
+  "c": 5,
+  "hippodrome": "PAU",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-27T22:08:09+00:00"
+}

@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-28",
+ "retroactif": false,
+ "fige_le": "2026-12-27T22:08:12",
+ "hippodrome": "PAU",
+ "course": "R1C5",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 6,
+   "nom": "RAFFLES PRINCE",
+   "score": 0.7516861376815995,
+   "p_victoire": 0.09747,
+   "p_top3": 0.280135,
+   "p_top5": 0.446305
+  },
+  {
+   "numero": 13,
+   "nom": "OVALIE",
+   "score": 0.7243483376166416,
+   "p_victoire": 0.083865,
+   "p_top3": 0.247875,
+   "p_top5": 0.403645
+  },
+  {
+   "numero": 2,
+   "nom": "EH MAN",
+   "score": 0.6983203555558778,
+   "p_victoire": 0.07579,
+   "p_top3": 0.22359,
+   "p_top5": 0.366895
+  },
+  {
+   "numero": 5,
+   "nom": "MORPHO",
+   "score": 0.6914652881847355,
+   "p_victoire": 0.07331,
+   "p_top3": 0.215755,
+   "p_top5": 0.35564
+  },
+  {
+   "numero": 8,
+   "nom": "CHATEAU ESQUIULE",
+   "score": 0.6832239970101692,
+   "p_victoire": 0.07102,
+   "p_top3": 0.21142,
+   "p_top5": 0.34692
+  },
+  {
+   "numero": 16,
+   "nom": "SUD AFRICAINE",
+   "score": 0.6815679600034683,
+   "p_victoire": 0.06973,
+   "p_top3": 0.20783,
+   "p_top5": 0.344235
+  },
+  {
+   "numero": 10,
+   "nom": "MAESTRANZO",
+   "score": 0.6660766215642483,
+   "p_victoire": 0.06426,
+   "p_top3": 0.195215,
+   "p_top5": 0.325195
+  },
+  {
+   "numero": 4,
+   "nom": "GEMMA DODVILLE",
+   "score": 0.6648286870114605,
+   "p_victoire": 0.064675,
+   "p_top3": 0.1928,
+   "p_top5": 0.32056
+  },
+  {
+   "numero": 15,
+   "nom": "MON COEUR DU NORD",
+   "score": 0.6393907878129198,
+   "p_victoire": 0.057455,
+   "p_top3": 0.174025,
+   "p_top5": 0.290435
+  },
+  {
+   "numero": 18,
+   "nom": "MARQUIS MARINE",
+   "score": 0.6372783586938234,
+   "p_victoire": 0.057175,
+   "p_top3": 0.17269,
+   "p_top5": 0.289305
+  },
+  {
+   "numero": 14,
+   "nom": "MAYKA DU REPONET",
+   "score": 0.6110869829874219,
+   "p_victoire": 0.05083,
+   "p_top3": 0.153425,
+   "p_top5": 0.26097
+  },
+  {
+   "numero": 1,
+   "nom": "BRULON DE MIX",
+   "score": 0.6084896269651496,
+   "p_victoire": 0.04992,
+   "p_top3": 0.15275,
+   "p_top5": 0.258785
+  },
+  {
+   "numero": 11,
+   "nom": "KAVIK",
+   "score": 0.5958225664315214,
+   "p_victoire": 0.047825,
+   "p_top3": 0.14585,
+   "p_top5": 0.246145
+  },
+  {
+   "numero": 12,
+   "nom": "MR NOBODY",
+   "score": 0.5339835910930828,
+   "p_victoire": 0.035715,
+   "p_top3": 0.10992,
+   "p_top5": 0.189155
+  },
+  {
+   "numero": 3,
+   "nom": "MIATCHU",
+   "score": 0.5314784452875566,
+   "p_victoire": 0.03421,
+   "p_top3": 0.10692,
+   "p_top5": 0.185795
+  },
+  {
+   "numero": 9,
+   "nom": "ELLE A TOUT CA",
+   "score": 0.4767269494590327,
+   "p_victoire": 0.02705,
+   "p_top3": 0.08428,
+   "p_top5": 0.14832
+  },
+  {
+   "numero": 17,
+   "nom": "EMSILORD",
+   "score": 0.423731908252049,
+   "p_victoire": 0.020425,
+   "p_top3": 0.065385,
+   "p_top5": 0.11529
+  },
+  {
+   "numero": 7,
+   "nom": "MR RAFFLES",
+   "score": 0.40050853480996207,
+   "p_victoire": 0.019275,
+   "p_top3": 0.060135,
+   "p_top5": 0.106405
+  }
+ ],
+ "ordre_predit": [
+  6,
+  13,
+  2,
+  5,
+  8
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     6,
+     13,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004875,
+    "par_combinaison": 0.004875
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.01746,
+    "par_combinaison": 0.004365
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.040135,
+    "par_combinaison": 0.0040135
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.074605,
+    "par_combinaison": 0.00373025
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.002025,
+    "par_combinaison": 0.002025
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.008535,
+    "par_combinaison": 0.0017069999999999998
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.022795,
+    "par_combinaison": 0.0015196666666666666
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16,
+     10
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.047405,
+    "par_combinaison": 0.0013544285714285715
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.001,
+    "par_combinaison": 0.001
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.005175,
+    "par_combinaison": 0.0008625
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16,
+     10
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.01544,
+    "par_combinaison": 0.0007352380952380952
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16,
+     10,
+     4
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.036745,
+    "par_combinaison": 0.0006561607142857143
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     6,
+     13,
+     2,
+     5,
+     8,
+     16,
+     10,
+     4,
+     15
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.07055,
+    "par_combinaison": 0.0005599206349206349
+   }
+  ]
+ }
+}

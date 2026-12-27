@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-28",
+  "r": 1,
+  "c": 5,
+  "url": "https://www.equidia.fr/courses/2026-12-28/R1/C5",
+  "hippodrome": "PAU",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-27T22:08:02+00:00",
+  "presse": {
+    "parier": [
+      8,
+      1,
+      2,
+      4,
+      13,
+      6,
+      14,
+      9
+    ],
+    "cinq": null,
+    "bases": [
+      8
+    ],
+    "outsiders": [
+      15,
+      12,
+      11,
+      5,
+      18,
+      7,
+      3,
+      16,
+      17,
+      10
+    ],
+    "belles": [
+      1,
+      2,
+      4,
+      13,
+      6,
+      14,
+      9
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 6,
+      "nom": "RAFFLES PRINCE",
+      "score": 0.7517,
+      "rang": 1,
+      "p_victoire": 0.0975,
+      "p_top5": 0.4463
+    },
+    {
+      "numero": 13,
+      "nom": "OVALIE",
+      "score": 0.7243,
+      "rang": 2,
+      "p_victoire": 0.0839,
+      "p_top5": 0.4036
+    },
+    {
+      "numero": 2,
+      "nom": "EH MAN",
+      "score": 0.6983,
+      "rang": 3,
+      "p_victoire": 0.0758,
+      "p_top5": 0.3669
+    },
+    {
+      "numero": 5,
+      "nom": "MORPHO",
+      "score": 0.6915,
+      "rang": 4,
+      "p_victoire": 0.0733,
+      "p_top5": 0.3556
+    },
+    {
+      "numero": 8,
+      "nom": "CHATEAU ESQUIULE",
+      "score": 0.6832,
+      "rang": 5,
+      "p_victoire": 0.071,
+      "p_top5": 0.3469
+    },
+    {
+      "numero": 16,
+      "nom": "SUD AFRICAINE",
+      "score": 0.6816,
+      "rang": 6,
+      "p_victoire": 0.0697,
+      "p_top5": 0.3442
+    },
+    {
+      "numero": 10,
+      "nom": "MAESTRANZO",
+      "score": 0.6661,
+      "rang": 7,
+      "p_victoire": 0.0643,
+      "p_top5": 0.3252
+    },
+    {
+      "numero": 4,
+      "nom": "GEMMA DODVILLE",
+      "score": 0.6648,
+      "rang": 8,
+      "p_victoire": 0.0647,
+      "p_top5": 0.3206
+    },
+    {
+      "numero": 15,
+      "nom": "MON COEUR DU NORD",
+      "score": 0.6394,
+      "rang": 9,
+      "p_victoire": 0.0575,
+      "p_top5": 0.2904
+    },
+    {
+      "numero": 18,
+      "nom": "MARQUIS MARINE",
+      "score": 0.6373,
+      "rang": 10,
+      "p_victoire": 0.0572,
+      "p_top5": 0.2893
+    },
+    {
+      "numero": 14,
+      "nom": "MAYKA DU REPONET",
+      "score": 0.6111,
+      "rang": 11,
+      "p_victoire": 0.0508,
+      "p_top5": 0.261
+    },
+    {
+      "numero": 1,
+      "nom": "BRULON DE MIX",
+      "score": 0.6085,
+      "rang": 12,
+      "p_victoire": 0.0499,
+      "p_top5": 0.2588
+    },
+    {
+      "numero": 11,
+      "nom": "KAVIK",
+      "score": 0.5958,
+      "rang": 13,
+      "p_victoire": 0.0478,
+      "p_top5": 0.2461
+    },
+    {
+      "numero": 12,
+      "nom": "MR NOBODY",
+      "score": 0.534,
+      "rang": 14,
+      "p_victoire": 0.0357,
+      "p_top5": 0.1892
+    },
+    {
+      "numero": 3,
+      "nom": "MIATCHU",
+      "score": 0.5315,
+      "rang": 15,
+      "p_victoire": 0.0342,
+      "p_top5": 0.1858
+    },
+    {
+      "numero": 9,
+      "nom": "ELLE A TOUT CA",
+      "score": 0.4767,
+      "rang": 16,
+      "p_victoire": 0.0271,
+      "p_top5": 0.1483
+    },
+    {
+      "numero": 17,
+      "nom": "EMSILORD",
+      "score": 0.4237,
+      "rang": 17,
+      "p_victoire": 0.0204,
+      "p_top5": 0.1153
+    },
+    {
+      "numero": 7,
+      "nom": "MR RAFFLES",
+      "score": 0.4005,
+      "rang": 18,
+      "p_victoire": 0.0193,
+      "p_top5": 0.1064
+    }
+  ]
+}
