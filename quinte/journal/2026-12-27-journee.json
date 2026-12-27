@@ -933,7 +933,7 @@
    "heure": "11:11",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "KING TIME TY",
@@ -944,7 +944,13 @@
     "6": "IMPENSABLE",
     "7": "FULL D'AMOUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    3,
+    7,
+    1
+   ],
    "ordre": [
     5,
     4,
@@ -1012,7 +1018,7 @@
    "heure": "11:43",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 13,
    "noms": {
     "1": "VELVET VENUS",
@@ -1375,7 +1381,7 @@
    "heure": "11:27",
    "distance": 2000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "NEW BILL",
@@ -1384,7 +1390,13 @@
     "4": "PRINCE D'AZUR",
     "5": "PASSAGE VALLET"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    1,
+    4,
+    3
+   ],
    "ordre": [
     2,
     1,
