@@ -106,7 +106,7 @@
    "heure": "13:58",
    "distance": 2175,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NOUMEA LIGNERIES",
@@ -124,7 +124,13 @@
     "13": "NEREIDA",
     "14": "NOOR DU CAMPUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    9,
+    13,
+    4,
+    7
+   ],
    "ordre": [
     8,
     9,
@@ -1775,7 +1781,7 @@
    "heure": "13:40",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MALWINA BELLA",
@@ -1794,7 +1800,13 @@
     "14": "ADELA",
     "15": "AL RASSOUL"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    12,
+    11,
+    5,
+    1
+   ],
    "ordre": [
     11,
     9,
@@ -3080,7 +3092,7 @@
    "heure": "14:00",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MOURA CHAK",
@@ -3100,7 +3112,13 @@
     "15": "MEXICO",
     "16": "MISTRAL DE LOISEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    3,
+    13,
+    16
+   ],
    "ordre": [
     11,
     14,
