@@ -700,7 +700,7 @@
    "heure": "17:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LUCKY DU BOUFARD",
@@ -718,7 +718,13 @@
     "13": "LARIMAR",
     "14": "LOOK DE GINAI"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    11,
+    13,
+    12
+   ],
    "ordre": [
     14,
     13,
@@ -793,7 +799,7 @@
    "heure": "18:10",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "MAYA DES GENETS",
@@ -2509,7 +2515,7 @@
    "heure": "17:52",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LABEL TURGOT",
@@ -2525,7 +2531,13 @@
     "11": "LUTIN DE BOISNEY",
     "12": "LEE ROCK BOND"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    4,
+    8,
+    1
+   ],
    "ordre": [
     9,
     4,
