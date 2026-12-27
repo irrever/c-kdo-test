@@ -1018,7 +1018,7 @@
    "heure": "11:43",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "VELVET VENUS",
@@ -1035,7 +1035,13 @@
     "12": "KNOWU CUCU",
     "13": "NEEDLEFISH BOKO"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    11,
+    8,
+    2,
+    5
+   ],
    "ordre": [
     2,
     11,
@@ -1110,7 +1116,7 @@
    "heure": "12:15",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "MAVERICK",
@@ -1450,7 +1456,7 @@
    "heure": "11:59",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MODELE ABSOLU",
@@ -1463,7 +1469,13 @@
     "8": "ZAGALA",
     "9": "SARI MAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    8,
+    6,
+    2,
+    9
+   ],
    "ordre": [
     9,
     6,
