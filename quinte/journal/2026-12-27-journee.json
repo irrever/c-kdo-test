@@ -302,7 +302,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "OLLI BOKO",
@@ -324,7 +324,13 @@
     "17": "DREAM MINE",
     "18": "FRANK GIO"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    18,
+    7,
+    8,
+    11
+   ],
    "ordre": [
     14,
     13,
@@ -2087,7 +2093,7 @@
    "heure": "15:32",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "EVERSTAR",
@@ -2107,7 +2113,13 @@
     "15": "MUNGASHA",
     "16": "HOLA VALQUIRIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    14,
+    15,
+    6
+   ],
    "ordre": [
     13,
     1,
@@ -3312,7 +3324,7 @@
    "heure": "15:00",
    "distance": 2425,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LORD DU GILET",
@@ -3329,7 +3341,13 @@
     "12": "KISS ME JIVE",
     "13": "KOKI DE SPERETOUT"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    7,
+    9,
+    13,
+    11
+   ],
    "ordre": [
     6,
     8,
@@ -3404,7 +3422,7 @@
    "heure": "15:30",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KASTEL LOVE",
@@ -3424,7 +3442,13 @@
     "15": "GHOST DE BEAULIEU",
     "16": "HIPPOMENE QUESNOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    1,
+    12,
+    10
+   ],
    "ordre": [
     1,
     3,
