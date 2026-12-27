@@ -302,7 +302,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 18,
    "noms": {
     "1": "OLLI BOKO",
@@ -1987,7 +1987,7 @@
    "heure": "14:50",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "WESTMINSTER COYOTE",
@@ -2006,7 +2006,13 @@
     "14": "NAIDEE",
     "15": "CHARMEUR COOL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    1,
+    10,
+    8
+   ],
    "ordre": [
     9,
     6,
@@ -3306,7 +3312,7 @@
    "heure": "15:00",
    "distance": 2425,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "LORD DU GILET",
