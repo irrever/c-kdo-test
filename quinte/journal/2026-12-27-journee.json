@@ -502,7 +502,7 @@
    "heure": "16:25",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "BIG LITTLE MAN",
@@ -517,7 +517,13 @@
     "10": "KARNA DES BAULTS",
     "11": "JACK DES MALBERAUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    2,
+    7,
+    3
+   ],
    "ordre": [
     9,
     5,
@@ -2200,7 +2206,7 @@
    "heure": "16:07",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NIGHT FASHION",
@@ -2217,7 +2223,13 @@
     "12": "NORGAFLORE",
     "13": "NACRE DE MOUTIERS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    1,
+    9,
+    11
+   ],
    "ordre": [
     13,
     1,
@@ -2292,7 +2304,7 @@
    "heure": "16:42",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "NARCISSO BELLO",
@@ -3630,7 +3642,7 @@
    "heure": "16:30",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "KAMELINE",
