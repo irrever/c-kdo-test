@@ -267,7 +267,7 @@
    "heure": "13:10",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NANJAYA",
@@ -282,7 +282,13 @@
     "10": "SOLESSENCE",
     "11": "FOUR CARDS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    4,
+    1,
+    6,
+    8
+   ],
    "ordre": [
     3,
     1,
@@ -1118,7 +1124,7 @@
    "heure": "13:27",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "METSUYANE ERA",
@@ -1135,7 +1141,13 @@
     "12": "MILLE MERCIS",
     "13": "MAVERICK ELLIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    4,
+    3,
+    11
+   ],
    "ordre": [
     4,
     3,
