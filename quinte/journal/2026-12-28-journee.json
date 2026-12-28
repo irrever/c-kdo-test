@@ -363,7 +363,7 @@
    "heure": "13:55",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "BRULON DE MIX",
@@ -385,7 +385,13 @@
     "17": "EMSILORD",
     "18": "MARQUIS MARINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    8,
+    17,
+    16,
+    1
+   ],
    "ordre": [
     6,
     13,
@@ -1222,7 +1228,7 @@
    "heure": "14:12",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "INCA DE MONE",
