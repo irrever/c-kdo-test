@@ -466,7 +466,7 @@
    "heure": "14:30",
    "distance": 4700,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "JAGUAR DU BERLAIS",
@@ -480,7 +480,13 @@
     "9": "KIND LOVELY",
     "10": "JUMPING CHARLIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    1,
+    4,
+    10
+   ],
    "ordre": [
     5,
     2,
@@ -555,7 +561,7 @@
    "heure": "15:05",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "MAJOR DU LARGE",
@@ -1324,7 +1330,7 @@
    "heure": "14:47",
    "distance": 2650,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "HOLLYWOOD TRICK",
@@ -1341,7 +1347,13 @@
     "12": "IDEAL DE BANNES",
     "13": "HARLEY DELTO"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    9,
+    10,
+    7,
+    8
+   ],
    "ordre": [
     8,
     3,
