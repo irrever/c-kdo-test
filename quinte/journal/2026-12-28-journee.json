@@ -2136,7 +2136,7 @@
    "heure": "19:27",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NOTRE STAR DELO",
@@ -2150,7 +2150,13 @@
     "9": "NANTAISE",
     "10": "NAPLES DU CHATELET"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    4,
+    5,
+    8
+   ],
    "ordre": [
     1,
     5,
@@ -2810,7 +2816,7 @@
    "heure": "19:11",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "YZYA",
@@ -2826,7 +2832,13 @@
     "11": "CIRCION CHOP",
     "12": "FAZAYAH"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    2,
+    3,
+    4,
+    1
+   ],
    "ordre": [
     4,
     5,
@@ -2901,7 +2913,7 @@
    "heure": "19:43",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 11,
    "noms": {
     "1": "LADY PATRICK",
