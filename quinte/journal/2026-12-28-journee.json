@@ -2327,7 +2327,7 @@
    "heure": "20:31",
    "distance": 2900,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KAPTAIN DE CRISTAL",
@@ -2343,7 +2343,13 @@
     "11": "IDEAL D'AUCHY",
     "12": "IBRA DE LOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    11,
+    9,
+    1
+   ],
    "ordre": [
     4,
     10,
@@ -3108,7 +3114,7 @@
    "heure": "20:47",
    "distance": 3100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "AROWN",
@@ -3128,7 +3134,13 @@
     "15": "MONA LISA GREY",
     "16": "BLACK DU MORVAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    11,
+    9,
+    14
+   ],
    "ordre": [
     10,
     13,
@@ -3274,7 +3286,7 @@
    "heure": "21:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "ESTA LA GANO",
@@ -3293,7 +3305,13 @@
     "14": "SUBI",
     "15": "PERFECTA ACTITUD"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    9,
+    1,
+    10,
+    13
+   ],
    "ordre": [
     1,
     12,
