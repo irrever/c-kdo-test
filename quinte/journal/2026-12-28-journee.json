@@ -1837,7 +1837,7 @@
    "heure": "17:44",
    "distance": 2900,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JAG DE ROZEVIC",
@@ -1857,7 +1857,13 @@
     "15": "ICI PARIS EFJI",
     "16": "JYTRACE DE HOUELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    5,
+    4,
+    9,
+    6
+   ],
    "ordre": [
     5,
     10,
@@ -2590,7 +2596,7 @@
    "heure": "18:02",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "KINGORI",
