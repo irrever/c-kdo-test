@@ -561,7 +561,7 @@
    "heure": "15:05",
    "distance": 3700,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MAJOR DU LARGE",
@@ -578,7 +578,13 @@
     "12": "MIKARITON",
     "13": "CANDI OR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    1,
+    2,
+    8
+   ],
    "ordre": [
     3,
     2,
@@ -1428,7 +1434,7 @@
    "heure": "15:22",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "L'INDIEN PEARL",
@@ -1444,7 +1450,13 @@
     "11": "LE MIRACLE",
     "12": "LOUISON"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    10,
+    8,
+    3,
+    9
+   ],
    "ordre": [
     8,
     3,
