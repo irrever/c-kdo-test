@@ -759,7 +759,7 @@
    "heure": "16:15",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ZAOCHEN ENKI",
@@ -775,7 +775,13 @@
     "11": "SOL AND RIVER",
     "12": "LOUP DU LARGE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    7,
+    4,
+    10
+   ],
    "ordre": [
     7,
     3,
@@ -1537,7 +1543,7 @@
    "heure": "15:57",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KAVALEUR D'ENFER",
@@ -1552,7 +1558,13 @@
     "10": "JEANNETTE PRIORY",
     "11": "KANTO AVIS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    6,
+    10,
+    7,
+    8
+   ],
    "ordre": [
     7,
     10,
@@ -1627,7 +1639,7 @@
    "heure": "16:34",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "LEGENDE DEL PHEDO",
