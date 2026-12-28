@@ -1639,7 +1639,7 @@
    "heure": "16:34",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LEGENDE DEL PHEDO",
@@ -1657,7 +1657,13 @@
     "13": "LUTECE RINGEAT",
     "14": "LOZA"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    14,
+    5,
+    10
+   ],
    "ordre": [
     6,
     12,
@@ -1732,7 +1738,7 @@
    "heure": "17:09",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "IVAJALE",
@@ -2376,7 +2382,7 @@
    "heure": "16:52",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "RAYO DE LUZ",
@@ -2396,7 +2402,13 @@
     "15": "BRAMANTE",
     "16": "MR GOODNIGHT"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    12,
+    8,
+    2,
+    16
+   ],
    "ordre": [
     4,
     2,
