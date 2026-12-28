@@ -3786,7 +3786,7 @@
    "heure": "23:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "ROSY L'AMORE",
@@ -4147,7 +4147,7 @@
    "heure": "22:45",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "THOR MEDINA",
@@ -4157,7 +4157,13 @@
     "5": "AMUNI",
     "6": "NASSAU"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    4,
+    2,
+    5
+   ],
    "ordre": [
     4,
     2,
@@ -4218,7 +4224,7 @@
    "heure": "23:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "PRINCIPE SONADO",
