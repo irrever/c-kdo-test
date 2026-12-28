@@ -2327,7 +2327,7 @@
    "heure": "20:31",
    "distance": 2900,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "KAPTAIN DE CRISTAL",
@@ -3015,7 +3015,7 @@
    "heure": "20:15",
    "distance": 1700,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "LE TRIOMPHANT",
@@ -3027,7 +3027,13 @@
     "7": "SACRED SONG",
     "8": "FLINTSH DU GROHO"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    4,
+    2,
+    1,
+    6
+   ],
    "ordre": [
     3,
     6,
