@@ -466,7 +466,7 @@
    "heure": "14:30",
    "distance": 4700,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "JAGUAR DU BERLAIS",
@@ -1228,7 +1228,7 @@
    "heure": "14:12",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "INCA DE MONE",
@@ -1243,7 +1243,13 @@
     "10": "IRON D'ESPOIR",
     "11": "KOTKIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    9,
+    10,
+    1,
+    2
+   ],
    "ordre": [
     9,
     11,
