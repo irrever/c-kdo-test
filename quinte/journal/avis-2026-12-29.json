@@ -1,0 +1,156 @@
+{
+  "box": [
+    5,
+    2,
+    9,
+    11,
+    1,
+    4
+  ],
+  "top5": [
+    5,
+    2,
+    9,
+    11,
+    1
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 5,
+      "nom": "FASHION MONGER",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.7604,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "EL DORADO BAR",
+      "rang": 2,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.6033,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "PANTOCRATOR",
+      "rang": 3,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.5082,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "COMPETIVO",
+      "rang": 4,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4936,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "PATTON (SWE)",
+      "rang": 5,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.4845,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "KISS ME AGAIN",
+      "rang": 6,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.473,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "KOMPANY VINCENT",
+      "rang": 7,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.4324,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 6,
+      "nom": "EVERY TIME WINNER",
+      "rang": 8,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.4337,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 12,
+      "nom": "JIBI DU FRUITIER",
+      "rang": 9,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.3021,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "CAVIAR FROM MINE",
+      "rang": 10,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.2146,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "HELIOS SOMOLLI",
+      "rang": 11,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1494,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "HERAKLION DESBOIS",
+      "rang": 12,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.078,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "MATEO DI QUATTRO",
+      "rang": 13,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.067,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-29",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-28T22:09:10+00:00"
+}

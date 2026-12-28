@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-29",
+ "retroactif": false,
+ "fige_le": "2026-12-28T22:09:12",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 5,
+   "nom": "FASHION MONGER",
+   "score": 0.8155458582509464,
+   "p_victoire": 0.1997,
+   "p_top3": 0.527235,
+   "p_top5": 0.76039
+  },
+  {
+   "numero": 2,
+   "nom": "EL DORADO BAR",
+   "score": 0.7195210243578578,
+   "p_victoire": 0.128665,
+   "p_top3": 0.375815,
+   "p_top5": 0.60329
+  },
+  {
+   "numero": 9,
+   "nom": "PANTOCRATOR",
+   "score": 0.6646591794203258,
+   "p_victoire": 0.099895,
+   "p_top3": 0.30333,
+   "p_top5": 0.508225
+  },
+  {
+   "numero": 11,
+   "nom": "COMPETIVO",
+   "score": 0.655698062497695,
+   "p_victoire": 0.094515,
+   "p_top3": 0.291555,
+   "p_top5": 0.493575
+  },
+  {
+   "numero": 1,
+   "nom": "PATTON (SWE)",
+   "score": 0.6502897509598848,
+   "p_victoire": 0.092915,
+   "p_top3": 0.28503,
+   "p_top5": 0.484505
+  },
+  {
+   "numero": 4,
+   "nom": "KISS ME AGAIN",
+   "score": 0.6440940289436188,
+   "p_victoire": 0.090965,
+   "p_top3": 0.279985,
+   "p_top5": 0.47296
+  },
+  {
+   "numero": 10,
+   "nom": "KOMPANY VINCENT",
+   "score": 0.6177070689275808,
+   "p_victoire": 0.08045,
+   "p_top3": 0.25029,
+   "p_top5": 0.432355
+  },
+  {
+   "numero": 6,
+   "nom": "EVERY TIME WINNER",
+   "score": 0.6169704937658819,
+   "p_victoire": 0.08053,
+   "p_top3": 0.25077,
+   "p_top5": 0.43371
+  },
+  {
+   "numero": 12,
+   "nom": "JIBI DU FRUITIER",
+   "score": 0.5225160691606735,
+   "p_victoire": 0.051765,
+   "p_top3": 0.16726,
+   "p_top5": 0.30208
+  },
+  {
+   "numero": 8,
+   "nom": "CAVIAR FROM MINE",
+   "score": 0.44217977066523656,
+   "p_victoire": 0.03473,
+   "p_top3": 0.1151,
+   "p_top5": 0.214585
+  },
+  {
+   "numero": 13,
+   "nom": "HELIOS SOMOLLI",
+   "score": 0.35548781519205985,
+   "p_victoire": 0.023355,
+   "p_top3": 0.07832,
+   "p_top5": 0.14939
+  },
+  {
+   "numero": 3,
+   "nom": "HERAKLION DESBOIS",
+   "score": 0.2107018044771893,
+   "p_victoire": 0.01207,
+   "p_top3": 0.04043,
+   "p_top5": 0.07797
+  },
+  {
+   "numero": 7,
+   "nom": "MATEO DI QUATTRO",
+   "score": 0.1751580502781781,
+   "p_victoire": 0.010445,
+   "p_top3": 0.03488,
+   "p_top5": 0.066965
+  }
+ ],
+ "ordre_predit": [
+  5,
+  2,
+  9,
+  11,
+  1
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     5,
+     2,
+     9
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.025275,
+    "par_combinaison": 0.025275
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.07822,
+    "par_combinaison": 0.019555
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.16238,
+    "par_combinaison": 0.016238
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.283175,
+    "par_combinaison": 0.014158750000000001
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01538,
+    "par_combinaison": 0.01538
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.060275,
+    "par_combinaison": 0.012055
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.14972,
+    "par_combinaison": 0.009981333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4,
+     10
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.282785,
+    "par_combinaison": 0.008079571428571429
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.013415,
+    "par_combinaison": 0.013415
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.06245,
+    "par_combinaison": 0.010408333333333334
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4,
+     10
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.167055,
+    "par_combinaison": 0.007955
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4,
+     10,
+     6
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.361165,
+    "par_combinaison": 0.006449375
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     5,
+     2,
+     9,
+     11,
+     1,
+     4,
+     10,
+     6,
+     12
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.55503,
+    "par_combinaison": 0.004405
+   }
+  ]
+ }
+}

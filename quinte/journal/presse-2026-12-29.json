@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-29",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-29/R1/C1",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-28T22:09:09+00:00",
+  "presse": {
+    "parier": [
+      5,
+      2,
+      4,
+      9,
+      11,
+      10,
+      8,
+      1
+    ],
+    "cinq": null,
+    "bases": [
+      5
+    ],
+    "outsiders": [
+      6,
+      13,
+      12,
+      7,
+      3
+    ],
+    "belles": [
+      2,
+      4,
+      9,
+      11,
+      10,
+      8,
+      1
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 5,
+      "nom": "FASHION MONGER",
+      "score": 0.8155,
+      "rang": 1,
+      "p_victoire": 0.1997,
+      "p_top5": 0.7604
+    },
+    {
+      "numero": 2,
+      "nom": "EL DORADO BAR",
+      "score": 0.7195,
+      "rang": 2,
+      "p_victoire": 0.1287,
+      "p_top5": 0.6033
+    },
+    {
+      "numero": 9,
+      "nom": "PANTOCRATOR",
+      "score": 0.6647,
+      "rang": 3,
+      "p_victoire": 0.0999,
+      "p_top5": 0.5082
+    },
+    {
+      "numero": 11,
+      "nom": "COMPETIVO",
+      "score": 0.6557,
+      "rang": 4,
+      "p_victoire": 0.0945,
+      "p_top5": 0.4936
+    },
+    {
+      "numero": 1,
+      "nom": "PATTON (SWE)",
+      "score": 0.6503,
+      "rang": 5,
+      "p_victoire": 0.0929,
+      "p_top5": 0.4845
+    },
+    {
+      "numero": 4,
+      "nom": "KISS ME AGAIN",
+      "score": 0.6441,
+      "rang": 6,
+      "p_victoire": 0.091,
+      "p_top5": 0.473
+    },
+    {
+      "numero": 10,
+      "nom": "KOMPANY VINCENT",
+      "score": 0.6177,
+      "rang": 7,
+      "p_victoire": 0.0804,
+      "p_top5": 0.4324
+    },
+    {
+      "numero": 6,
+      "nom": "EVERY TIME WINNER",
+      "score": 0.617,
+      "rang": 8,
+      "p_victoire": 0.0805,
+      "p_top5": 0.4337
+    },
+    {
+      "numero": 12,
+      "nom": "JIBI DU FRUITIER",
+      "score": 0.5225,
+      "rang": 9,
+      "p_victoire": 0.0518,
+      "p_top5": 0.3021
+    },
+    {
+      "numero": 8,
+      "nom": "CAVIAR FROM MINE",
+      "score": 0.4422,
+      "rang": 10,
+      "p_victoire": 0.0347,
+      "p_top5": 0.2146
+    },
+    {
+      "numero": 13,
+      "nom": "HELIOS SOMOLLI",
+      "score": 0.3555,
+      "rang": 11,
+      "p_victoire": 0.0234,
+      "p_top5": 0.1494
+    },
+    {
+      "numero": 3,
+      "nom": "HERAKLION DESBOIS",
+      "score": 0.2107,
+      "rang": 12,
+      "p_victoire": 0.0121,
+      "p_top5": 0.078
+    },
+    {
+      "numero": 7,
+      "nom": "MATEO DI QUATTRO",
+      "score": 0.1752,
+      "rang": 13,
+      "p_victoire": 0.0104,
+      "p_top5": 0.067
+    }
+  ]
+}
