@@ -2037,7 +2037,7 @@
    "heure": "18:54",
    "distance": 2400,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MANHATTAN BEAT",
@@ -2055,7 +2055,13 @@
     "13": "MARCELLO DOLUCIO",
     "14": "MACCHIATO ABSOLUTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    3,
+    1,
+    7,
+    9
+   ],
    "ordre": [
     13,
     3,
@@ -2703,7 +2709,7 @@
    "heure": "18:37",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NEVADA D'AUBRELLE",
@@ -2723,7 +2729,13 @@
     "15": "ROSES ALL THE WAY",
     "16": "FYNGALL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    14,
+    8,
+    5
+   ],
    "ordre": [
     10,
     14,
@@ -2798,7 +2810,7 @@
    "heure": "19:11",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 12,
    "noms": {
     "1": "YZYA",
