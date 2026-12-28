@@ -79,7 +79,7 @@
    "heure": "12:00",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KAHID DE FREGANDE",
@@ -91,7 +91,13 @@
     "7": "KING D'ALENE",
     "8": "PAIN BENIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    6,
+    1,
+    8
+   ],
    "ordre": [
     3,
     2,
@@ -808,7 +814,7 @@
    "heure": "11:42",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KAMARO DU DONJON",
@@ -828,7 +834,13 @@
     "15": "JOYEUSE D'ATOUT",
     "16": "IGOR DE BOITRON"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    10,
+    13,
+    16,
+    1
+   ],
    "ordre": [
     11,
     16,
