@@ -172,7 +172,7 @@
    "heure": "12:35",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NUIQARAKSTAR",
@@ -186,7 +186,13 @@
     "9": "NEPHALION",
     "10": "ROSES NIRVANA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    10,
+    8,
+    2
+   ],
    "ordre": [
     2,
     4,
@@ -261,7 +267,7 @@
    "heure": "13:10",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "NANJAYA",
@@ -1013,7 +1019,7 @@
    "heure": "12:52",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NAGRADO GOLD",
@@ -1031,7 +1037,13 @@
     "13": "NASMANIA",
     "14": "NIARKOS DU CEBE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    7,
+    9,
+    1,
+    5
+   ],
    "ordre": [
     7,
     1,
