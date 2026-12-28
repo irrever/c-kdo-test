@@ -10,7 +10,7 @@
    "heure": "11:26",
    "distance": 3800,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 5,
    "noms": {
     "1": "AL FONCE",
@@ -19,7 +19,13 @@
     "4": "KING PINEAU",
     "5": "LORD RAFFLES"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    4,
+    5,
+    2
+   ],
    "ordre": [
     5,
     1,
@@ -802,7 +808,7 @@
    "heure": "11:42",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "KAMARO DU DONJON",
