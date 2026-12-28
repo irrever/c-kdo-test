@@ -3215,7 +3215,7 @@
    "heure": "21:17",
    "distance": 2400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "NEMO KALEO",
@@ -3225,7 +3225,13 @@
     "5": "NOSTALGIE GAUGAIN",
     "6": "NATURALLY DORRELLS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    6,
+    2,
+    5
+   ],
    "ordre": [
     4,
     1,
@@ -3386,7 +3392,7 @@
    "heure": "21:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "ANITA LA RATITA",
