@@ -3686,7 +3686,7 @@
    "heure": "23:00",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "OBRA DE ARTE",
@@ -3705,7 +3705,13 @@
     "14": "OH QUE NOCHE",
     "15": "HARLAN'S SOUL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    12,
+    7,
+    5
+   ],
    "ordre": [
     10,
     7,
@@ -4056,7 +4062,7 @@
    "heure": "22:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "LADY GAMUZA",
@@ -4067,7 +4073,13 @@
     "6": "GUIBELA",
     "7": "LADY MACALLAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    3,
+    2,
+    5
+   ],
    "ordre": [
     3,
     7,
@@ -4135,7 +4147,7 @@
    "heure": "22:45",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 6,
    "noms": {
     "1": "THOR MEDINA",
