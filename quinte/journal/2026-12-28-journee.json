@@ -659,7 +659,7 @@
    "heure": "15:40",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MUSISTAR",
@@ -678,7 +678,13 @@
     "14": "MALINE DE GRISSAY",
     "15": "BRYVIDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    5,
+    12,
+    4
+   ],
    "ordre": [
     9,
     5,
@@ -1531,7 +1537,7 @@
    "heure": "15:57",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "KAVALEUR D'ENFER",
