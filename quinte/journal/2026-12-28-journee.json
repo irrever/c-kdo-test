@@ -3586,7 +3586,7 @@
    "heure": "22:30",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "RUBIO LINDO",
@@ -3605,7 +3605,13 @@
     "14": "TANGERINE TANGO",
     "15": "FRENCH FASHION"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    2,
+    12,
+    14
+   ],
    "ordre": [
     12,
     8,
@@ -3953,7 +3959,7 @@
    "heure": "21:45",
    "distance": 900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "THE GREAT CURSI",
@@ -3969,7 +3975,13 @@
     "11": "TONTAS CARTAS",
     "12": "PRINCESA DE GALES"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    1,
+    7,
+    3,
+    5
+   ],
    "ordre": [
     10,
     5,
