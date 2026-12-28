@@ -172,7 +172,7 @@
    "heure": "12:35",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "NUIQARAKSTAR",
@@ -915,7 +915,7 @@
    "heure": "12:17",
    "distance": 2550,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "IGLIANO DES IRIS",
@@ -932,7 +932,13 @@
     "12": "ILLICO PRESTO FAC",
     "13": "KALINKA DU GRENAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    2,
+    13,
+    4
+   ],
    "ordre": [
     12,
     9,
