@@ -1139,7 +1139,7 @@
    "heure": "13:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "LEONA JELMA",
@@ -1159,7 +1159,13 @@
     "15": "HORNADO BELLO",
     "16": "INDIGO"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    16,
+    9,
+    3,
+    13
+   ],
    "ordre": [
     15,
     9,
@@ -1514,7 +1520,7 @@
    "heure": "13:27",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "PASCIALELLA",
@@ -3567,7 +3573,7 @@
    "heure": "13:10",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GRIT SPIRIT",
@@ -3583,7 +3589,13 @@
     "11": "SPICY BONUS",
     "12": "PERFECT TRIUMPH"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    4,
+    12,
+    9
+   ],
    "ordre": [
     4,
     8,
@@ -3658,7 +3670,7 @@
    "heure": "13:40",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "JEDI SPURS",
