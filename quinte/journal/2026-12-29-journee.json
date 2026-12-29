@@ -310,7 +310,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MAXOU DIGEO",
@@ -323,7 +323,13 @@
     "8": "MAITRE PAJELO",
     "9": "MUST D'HERMES"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    4,
+    9,
+    2
+   ],
    "ordre": [
     6,
     8,
@@ -1921,7 +1927,7 @@
    "heure": "15:57",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "2": "LEMUSICIEN",
@@ -1938,7 +1944,13 @@
     "13": "ESPELUY",
     "14": "GARDI GUEDJ"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    6,
+    9,
+    4
+   ],
    "ordre": [
     4,
     3,
@@ -4100,7 +4112,7 @@
    "heure": "15:50",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CALIFORNIA BLITZ",
@@ -4116,7 +4128,13 @@
     "11": "ELEGANT LIFE",
     "12": "DYNAMIC BROSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    5,
+    6,
+    3
+   ],
    "ordre": [
     2,
     1,
