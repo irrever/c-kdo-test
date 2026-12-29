@@ -108,7 +108,7 @@
    "heure": "14:30",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "OBILABAMA",
@@ -128,7 +128,13 @@
     "15": "OLYANNA",
     "16": "ORNIKA DE MORGANE"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    16,
+    9,
+    5,
+    14
+   ],
    "ordre": [
     16,
     9,
@@ -1621,7 +1627,7 @@
    "heure": "14:12",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LASTARANO",
@@ -1638,7 +1644,13 @@
     "13": "DIRECTEUR",
     "14": "NEW ROQUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    14,
+    5,
+    11,
+    7
+   ],
    "ordre": [
     2,
     14,
@@ -3779,7 +3791,7 @@
    "heure": "14:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KING LOTUS",
@@ -3795,7 +3807,13 @@
     "11": "NEXT FORTUNE",
     "12": "KING OBERON"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    12,
+    6,
+    1
+   ],
    "ordre": [
     2,
     8,
