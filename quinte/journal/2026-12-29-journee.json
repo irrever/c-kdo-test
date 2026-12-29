@@ -3288,7 +3288,7 @@
    "heure": "21:45",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "MAN POWER",
@@ -3298,7 +3298,11 @@
     "5": "SICERO",
     "6": "RISING WILKES"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    2
+   ],
    "ordre": [
     6,
     3,
