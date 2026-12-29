@@ -702,7 +702,7 @@
    "heure": "18:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MILADY OF PARIS",
@@ -718,7 +718,13 @@
     "11": "MONZA SEMILLY",
     "12": "MARVELOUS PIYA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    10,
+    4,
+    9,
+    2
+   ],
    "ordre": [
     8,
     3,
@@ -2240,7 +2246,7 @@
    "heure": "17:42",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "CERVARO",
@@ -2256,7 +2262,13 @@
     "11": "THE CHARM",
     "12": "SENECHALE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    4,
+    7,
+    1
+   ],
    "ordre": [
     10,
     1,
