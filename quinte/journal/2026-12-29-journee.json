@@ -1043,7 +1043,7 @@
    "heure": "12:39",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "KAISER DE LADIL",
@@ -1058,7 +1058,13 @@
     "11": "JUANA DE FONT",
     "12": "JAGERMEISTER CO"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    11,
+    4,
+    2,
+    9
+   ],
    "ordre": [
     2,
     9,
@@ -1133,7 +1139,7 @@
    "heure": "13:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 16,
    "noms": {
     "1": "LEONA JELMA",
@@ -1414,7 +1420,7 @@
    "heure": "12:55",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "NATUNA",
@@ -1427,7 +1433,13 @@
     "9": "TORINO DES ISLES",
     "10": "SAY HAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    5,
+    4,
+    1
+   ],
    "ordre": [
     1,
     7,
@@ -3458,7 +3470,7 @@
    "heure": "12:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "DRAGON FOUR SEAS",
@@ -3474,7 +3486,13 @@
     "11": "MEGA AWESOME",
     "12": "GENIUS BABY"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    7,
+    9,
+    8,
+    12
+   ],
    "ordre": [
     8,
     6,
@@ -3549,7 +3567,7 @@
    "heure": "13:10",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "GRIT SPIRIT",
