@@ -2636,7 +2636,7 @@
    "heure": "19:59",
    "distance": 3400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "MOONEY VISION",
@@ -2912,7 +2912,7 @@
    "heure": "19:43",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MISTER DE LAHAYE",
@@ -2927,7 +2927,13 @@
     "10": "MURAT",
     "11": "UCARDO"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    9,
+    6,
+    10
+   ],
    "ordre": [
     6,
     7,
