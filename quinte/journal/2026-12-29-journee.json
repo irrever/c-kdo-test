@@ -751,7 +751,7 @@
    "heure": "11:10",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NAM NAM CROWN",
@@ -767,7 +767,13 @@
     "11": "NO PAIN NO GAIN",
     "12": "KOCKTAIL LOVE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    4,
+    1,
+    8
+   ],
    "ordre": [
     9,
     3,
@@ -3234,7 +3240,7 @@
    "heure": "11:40",
    "distance": 1650,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "GOOD LUCK BABE",
