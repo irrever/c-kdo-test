@@ -10,7 +10,7 @@
    "heure": "13:55",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "PATTON (SWE)",
@@ -27,7 +27,13 @@
     "12": "JIBI DU FRUITIER",
     "13": "HELIOS SOMOLLI"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    2,
+    11,
+    1,
+    9
+   ],
    "ordre": [
     5,
     2,
@@ -1520,7 +1526,7 @@
    "heure": "13:27",
    "distance": 3800,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "PASCIALELLA",
@@ -1534,7 +1540,13 @@
     "9": "CAMPO GRANDE",
     "10": "MAGIC DANCER"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    4,
+    5,
+    2
+   ],
    "ordre": [
     1,
     3,
@@ -1609,7 +1621,7 @@
    "heure": "14:12",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "LASTARANO",
@@ -3670,7 +3682,7 @@
    "heure": "13:40",
    "distance": 1000,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "JEDI SPURS",
@@ -3686,7 +3698,13 @@
     "11": "MAPOGO",
     "12": "GIANT SPIRIT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    8,
+    6,
+    7,
+    4
+   ],
    "ordre": [
     2,
     1,
