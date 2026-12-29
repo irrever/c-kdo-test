@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-30",
+ "retroactif": false,
+ "fige_le": "2026-12-29T22:08:31",
+ "hippodrome": "DEAUVILLE",
+ "course": "R1C1",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 12,
+   "nom": "HER CHRISTOPHER",
+   "score": 0.601309472279637,
+   "p_victoire": 0.117295,
+   "p_top3": 0.333105,
+   "p_top5": 0.522045
+  },
+  {
+   "numero": 8,
+   "nom": "LAVENDIN",
+   "score": 0.5565525927535263,
+   "p_victoire": 0.094065,
+   "p_top3": 0.27612,
+   "p_top5": 0.447925
+  },
+  {
+   "numero": 7,
+   "nom": "JUST JIM",
+   "score": 0.5511646147401057,
+   "p_victoire": 0.09298,
+   "p_top3": 0.27059,
+   "p_top5": 0.438825
+  },
+  {
+   "numero": 1,
+   "nom": "STAR OF ARTABAN",
+   "score": 0.5307271884425829,
+   "p_victoire": 0.08462,
+   "p_top3": 0.250775,
+   "p_top5": 0.409705
+  },
+  {
+   "numero": 13,
+   "nom": "ALMAROMY",
+   "score": 0.5183250827286124,
+   "p_victoire": 0.07969,
+   "p_top3": 0.235905,
+   "p_top5": 0.38985
+  },
+  {
+   "numero": 14,
+   "nom": "HERMES WOOD",
+   "score": 0.5038319125528304,
+   "p_victoire": 0.073235,
+   "p_top3": 0.222585,
+   "p_top5": 0.37066
+  },
+  {
+   "numero": 2,
+   "nom": "BOTICELLI",
+   "score": 0.47764845683252793,
+   "p_victoire": 0.06607,
+   "p_top3": 0.19936,
+   "p_top5": 0.333765
+  },
+  {
+   "numero": 16,
+   "nom": "ROCKY RUN",
+   "score": 0.45494866492595754,
+   "p_victoire": 0.059495,
+   "p_top3": 0.18072,
+   "p_top5": 0.305565
+  },
+  {
+   "numero": 5,
+   "nom": "FEVE",
+   "score": 0.4512830660471872,
+   "p_victoire": 0.058365,
+   "p_top3": 0.178815,
+   "p_top5": 0.30236
+  },
+  {
+   "numero": 6,
+   "nom": "TASHANKA",
+   "score": 0.4065336703784757,
+   "p_victoire": 0.047725,
+   "p_top3": 0.14651,
+   "p_top5": 0.252505
+  },
+  {
+   "numero": 10,
+   "nom": "PIQUOISEAU",
+   "score": 0.4051715189640352,
+   "p_victoire": 0.047405,
+   "p_top3": 0.146595,
+   "p_top5": 0.252415
+  },
+  {
+   "numero": 9,
+   "nom": "ABIAT",
+   "score": 0.40115954617055266,
+   "p_victoire": 0.046975,
+   "p_top3": 0.14478,
+   "p_top5": 0.247545
+  },
+  {
+   "numero": 11,
+   "nom": "GUILLERETTE",
+   "score": 0.375662101907784,
+   "p_victoire": 0.041485,
+   "p_top3": 0.128225,
+   "p_top5": 0.222525
+  },
+  {
+   "numero": 15,
+   "nom": "MEMPHIS TENNESSEE",
+   "score": 0.3508143781136573,
+   "p_victoire": 0.03581,
+   "p_top3": 0.113245,
+   "p_top5": 0.198815
+  },
+  {
+   "numero": 3,
+   "nom": "OLYMPIC GOAL",
+   "score": 0.35020747094155624,
+   "p_victoire": 0.035985,
+   "p_top3": 0.11322,
+   "p_top5": 0.19891
+  },
+  {
+   "numero": 4,
+   "nom": "FAST RAAJ",
+   "score": 0.20429382836781532,
+   "p_victoire": 0.0188,
+   "p_top3": 0.05945,
+   "p_top5": 0.106585
+  }
+ ],
+ "ordre_predit": [
+  12,
+  8,
+  7,
+  1,
+  13
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     12,
+     8,
+     7
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00857,
+    "par_combinaison": 0.00857
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.02999,
+    "par_combinaison": 0.0074975
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.06663,
+    "par_combinaison": 0.006663
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.11865,
+    "par_combinaison": 0.0059325
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004095,
+    "par_combinaison": 0.004095
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.017115,
+    "par_combinaison": 0.003423
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.043525,
+    "par_combinaison": 0.0029016666666666665
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14,
+     2
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.084865,
+    "par_combinaison": 0.0024247142857142857
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00265,
+    "par_combinaison": 0.00265
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.012235,
+    "par_combinaison": 0.0020391666666666666
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14,
+     2
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.033005,
+    "par_combinaison": 0.0015716666666666667
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14,
+     2,
+     16
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.06881,
+    "par_combinaison": 0.00122875
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     12,
+     8,
+     7,
+     1,
+     13,
+     14,
+     2,
+     16,
+     5
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.127335,
+    "par_combinaison": 0.0010105952380952382
+   }
+  ]
+ }
+}

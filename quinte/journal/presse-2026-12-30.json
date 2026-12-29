@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-30",
+  "r": 1,
+  "c": 1,
+  "url": "https://www.equidia.fr/courses/2026-12-30/R1/C1",
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-29T22:08:25+00:00",
+  "presse": {
+    "parier": [
+      3,
+      12,
+      7,
+      15,
+      16,
+      10,
+      13,
+      14
+    ],
+    "cinq": null,
+    "bases": [
+      3,
+      12,
+      7
+    ],
+    "outsiders": [
+      4,
+      8,
+      5,
+      9,
+      6,
+      2,
+      11,
+      1
+    ],
+    "belles": [
+      15,
+      16,
+      10,
+      13,
+      14
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 12,
+      "nom": "HER CHRISTOPHER",
+      "score": 0.6013,
+      "rang": 1,
+      "p_victoire": 0.1173,
+      "p_top5": 0.522
+    },
+    {
+      "numero": 8,
+      "nom": "LAVENDIN",
+      "score": 0.5566,
+      "rang": 2,
+      "p_victoire": 0.0941,
+      "p_top5": 0.4479
+    },
+    {
+      "numero": 7,
+      "nom": "JUST JIM",
+      "score": 0.5512,
+      "rang": 3,
+      "p_victoire": 0.093,
+      "p_top5": 0.4388
+    },
+    {
+      "numero": 1,
+      "nom": "STAR OF ARTABAN",
+      "score": 0.5307,
+      "rang": 4,
+      "p_victoire": 0.0846,
+      "p_top5": 0.4097
+    },
+    {
+      "numero": 13,
+      "nom": "ALMAROMY",
+      "score": 0.5183,
+      "rang": 5,
+      "p_victoire": 0.0797,
+      "p_top5": 0.3898
+    },
+    {
+      "numero": 14,
+      "nom": "HERMES WOOD",
+      "score": 0.5038,
+      "rang": 6,
+      "p_victoire": 0.0732,
+      "p_top5": 0.3707
+    },
+    {
+      "numero": 2,
+      "nom": "BOTICELLI",
+      "score": 0.4776,
+      "rang": 7,
+      "p_victoire": 0.0661,
+      "p_top5": 0.3338
+    },
+    {
+      "numero": 16,
+      "nom": "ROCKY RUN",
+      "score": 0.4549,
+      "rang": 8,
+      "p_victoire": 0.0595,
+      "p_top5": 0.3056
+    },
+    {
+      "numero": 5,
+      "nom": "FEVE",
+      "score": 0.4513,
+      "rang": 9,
+      "p_victoire": 0.0584,
+      "p_top5": 0.3024
+    },
+    {
+      "numero": 6,
+      "nom": "TASHANKA",
+      "score": 0.4065,
+      "rang": 10,
+      "p_victoire": 0.0477,
+      "p_top5": 0.2525
+    },
+    {
+      "numero": 10,
+      "nom": "PIQUOISEAU",
+      "score": 0.4052,
+      "rang": 11,
+      "p_victoire": 0.0474,
+      "p_top5": 0.2524
+    },
+    {
+      "numero": 9,
+      "nom": "ABIAT",
+      "score": 0.4012,
+      "rang": 12,
+      "p_victoire": 0.047,
+      "p_top5": 0.2475
+    },
+    {
+      "numero": 11,
+      "nom": "GUILLERETTE",
+      "score": 0.3757,
+      "rang": 13,
+      "p_victoire": 0.0415,
+      "p_top5": 0.2225
+    },
+    {
+      "numero": 15,
+      "nom": "MEMPHIS TENNESSEE",
+      "score": 0.3508,
+      "rang": 14,
+      "p_victoire": 0.0358,
+      "p_top5": 0.1988
+    },
+    {
+      "numero": 3,
+      "nom": "OLYMPIC GOAL",
+      "score": 0.3502,
+      "rang": 15,
+      "p_victoire": 0.036,
+      "p_top5": 0.1989
+    },
+    {
+      "numero": 4,
+      "nom": "FAST RAAJ",
+      "score": 0.2043,
+      "rang": 16,
+      "p_victoire": 0.0188,
+      "p_top5": 0.1066
+    }
+  ]
+}

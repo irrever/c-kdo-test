@@ -1,0 +1,186 @@
+{
+  "box": [
+    12,
+    8,
+    7,
+    1,
+    13,
+    14
+  ],
+  "top5": [
+    12,
+    8,
+    7,
+    1,
+    13
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 12,
+      "nom": "HER CHRISTOPHER",
+      "rang": 1,
+      "pos": 4,
+      "excusee": false,
+      "top5": 0.522,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "LAVENDIN",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4479,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "JUST JIM",
+      "rang": 3,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4388,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "STAR OF ARTABAN",
+      "rang": 4,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.4097,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "ALMAROMY",
+      "rang": 5,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.3898,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "HERMES WOOD",
+      "rang": 6,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.3707,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "BOTICELLI",
+      "rang": 7,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.3338,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 16,
+      "nom": "ROCKY RUN",
+      "rang": 8,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3056,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 5,
+      "nom": "FEVE",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3024,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "TASHANKA",
+      "rang": 10,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2525,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 10,
+      "nom": "PIQUOISEAU",
+      "rang": 11,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.2524,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "ABIAT",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.2475,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "GUILLERETTE",
+      "rang": 13,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.2225,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "MEMPHIS TENNESSEE",
+      "rang": 14,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.1988,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "OLYMPIC GOAL",
+      "rang": 15,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.1989,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "FAST RAAJ",
+      "rang": 16,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1066,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-30",
+  "r": 1,
+  "c": 1,
+  "hippodrome": "DEAUVILLE",
+  "heure_depart": "13:55",
+  "fige_le_utc": "2026-12-29T22:08:28+00:00"
+}
