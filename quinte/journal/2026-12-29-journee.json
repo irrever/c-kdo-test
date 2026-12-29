@@ -2343,7 +2343,7 @@
    "heure": "18:20",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "SPRING HEART",
@@ -2360,7 +2360,13 @@
     "12": "PAINT IT BLACK",
     "13": "HIGH VIOLET"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    3,
+    13,
+    9,
+    1
+   ],
    "ordre": [
     8,
     7,
@@ -2697,7 +2703,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 15,
    "noms": {
     "1": "LILI DU SOLEIL",
