@@ -2441,7 +2441,7 @@
    "heure": "18:55",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "PINYA",
@@ -2457,7 +2457,13 @@
     "11": "CAP SKIRRING",
     "12": "MADRAS"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    10,
+    8,
+    3,
+    7
+   ],
    "ordre": [
     3,
     6,
@@ -2703,7 +2709,7 @@
    "heure": "18:37",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "LILI DU SOLEIL",
@@ -2722,7 +2728,13 @@
     "14": "LADY PURPLE",
     "15": "MERRY STAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    12,
+    7,
+    13
+   ],
    "ordre": [
     6,
     7,
@@ -2797,7 +2809,7 @@
    "heure": "19:11",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "MISTER MEDLEY",
