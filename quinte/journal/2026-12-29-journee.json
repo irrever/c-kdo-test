@@ -209,7 +209,7 @@
    "heure": "15:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "MASSILIO BLOND",
@@ -229,7 +229,13 @@
     "15": "MILLENIUM JOSSELYN",
     "16": "MIMI D'AMBRI"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    13,
+    16,
+    8
+   ],
    "ordre": [
     2,
     15,
@@ -304,7 +310,7 @@
    "heure": "15:40",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "MAXOU DIGEO",
@@ -1820,7 +1826,7 @@
    "heure": "15:22",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "LILETTE",
@@ -1834,7 +1840,13 @@
     "9": "LOU FAST",
     "10": "THE MUST"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    2,
+    7,
+    6
+   ],
    "ordre": [
     2,
     1,
@@ -3991,7 +4003,7 @@
    "heure": "15:15",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SIGHT HERMOSO",
@@ -4007,7 +4019,13 @@
     "11": "GOLDEN CHAMP",
     "12": "RUN RUN SMART"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    1,
+    10,
+    2,
+    4
+   ],
    "ordre": [
     4,
     10,
