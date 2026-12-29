@@ -3363,7 +3363,7 @@
    "heure": "22:15",
    "distance": 2275,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "MARTIN SOMOLLI",
@@ -3374,7 +3374,13 @@
     "6": "MISTER VALENTINE",
     "7": "LALY DE CELLES"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    6,
+    4,
+    5
+   ],
    "ordre": [
     2,
     6,
