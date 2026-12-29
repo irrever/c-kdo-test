@@ -3192,7 +3192,7 @@
    "heure": "21:15",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "TOP FOR SALE",
@@ -3207,7 +3207,13 @@
     "10": "SHADOW WILKES",
     "11": "URIO HOUBLONNIER"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    1,
+    4,
+    7
+   ],
    "ordre": [
     10,
     5,
