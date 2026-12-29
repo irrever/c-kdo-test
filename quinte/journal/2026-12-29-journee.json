@@ -3107,7 +3107,7 @@
    "heure": "20:40",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "ULLYSSE DE FOSSES",
@@ -3118,7 +3118,13 @@
     "6": "ULRIK DE VIKING",
     "7": "UNTOUCHABLE BS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    7,
+    2,
+    4,
+    1
+   ],
    "ordre": [
     7,
     4,
