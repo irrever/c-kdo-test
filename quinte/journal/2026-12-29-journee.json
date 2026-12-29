@@ -945,7 +945,7 @@
    "heure": "12:07",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "LAURIONOV",
@@ -962,7 +962,13 @@
     "12": "KYOSHIRO",
     "13": "LEO BLAI"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    11,
+    13,
+    6
+   ],
    "ordre": [
     11,
     7,
@@ -1037,7 +1043,7 @@
    "heure": "12:39",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 11,
    "noms": {
     "1": "KAISER DE LADIL",
@@ -1315,7 +1321,7 @@
    "heure": "12:23",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "GOOD ORPEN",
@@ -1327,7 +1333,13 @@
     "7": "SOIREE BRESILIENNE",
     "8": "MIGHTYWOOD"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    1,
+    3,
+    7
+   ],
    "ordre": [
     5,
     4,
@@ -3349,7 +3361,7 @@
    "heure": "12:10",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "PODIUM",
@@ -3365,7 +3377,13 @@
     "11": "DASH",
     "12": "YEE CHEONG RAIDER"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    2,
+    12,
+    1,
+    7
+   ],
    "ordre": [
     9,
     5,
@@ -3440,7 +3458,7 @@
    "heure": "12:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 12,
    "noms": {
     "1": "DRAGON FOUR SEAS",
