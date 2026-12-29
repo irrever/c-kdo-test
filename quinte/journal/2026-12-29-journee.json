@@ -2538,7 +2538,7 @@
    "heure": "19:27",
    "distance": 3400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "FIRST CREATION",
@@ -2555,7 +2555,13 @@
     "12": "VALIABAD",
     "13": "KIROZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    3,
+    2,
+    1,
+    5
+   ],
    "ordre": [
     6,
     8,
@@ -2809,7 +2815,7 @@
    "heure": "19:11",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MISTER MEDLEY",
@@ -2825,7 +2831,13 @@
     "11": "LUCKY PARC",
     "12": "LARS DE LUJO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    10,
+    6,
+    9
+   ],
    "ordre": [
     6,
     12,
