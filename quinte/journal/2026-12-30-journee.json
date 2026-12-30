@@ -2791,7 +2791,7 @@
    "heure": "19:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HANHIN",
@@ -2807,7 +2807,13 @@
     "11": "G.G. HA PENNY",
     "12": "PAPA CHILD"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    9,
+    10,
+    1
+   ],
    "ordre": [
     2,
     11,
@@ -2882,7 +2888,7 @@
    "heure": "19:30",
    "distance": 2140,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ØYGARD ANNA",
@@ -2898,7 +2904,13 @@
     "11": "MAI SOLA",
     "12": "B.G. TAYCAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    6,
+    5,
+    11,
+    4
+   ],
    "ordre": [
     10,
     5,
