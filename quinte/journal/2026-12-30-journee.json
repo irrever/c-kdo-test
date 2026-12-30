@@ -619,7 +619,7 @@
    "heure": "11:03",
    "distance": 2300,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "LUCERO",
@@ -632,7 +632,13 @@
     "9": "WINGS OF FIRE",
     "10": "PUERTA DEL SOL"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    1,
+    9,
+    3,
+    10
+   ],
    "ordre": [
     4,
     3,
