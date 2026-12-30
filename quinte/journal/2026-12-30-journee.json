@@ -569,7 +569,7 @@
    "heure": "18:00",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "EFFIRA",
@@ -586,7 +586,13 @@
     "13": "MOHYRA",
     "14": "PRINCESSE BLONDE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    7,
+    9,
+    6,
+    10
+   ],
    "ordre": [
     7,
     3,
@@ -2501,7 +2507,7 @@
    "heure": "17:42",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "OCTAVE QUARTO",
@@ -2514,7 +2520,13 @@
     "8": "ONE TIME BOURBON",
     "9": "OTTO D'IQUAINE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    8,
+    9,
+    5
+   ],
    "ordre": [
     8,
     3,
