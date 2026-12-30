@@ -1002,7 +1002,7 @@
    "heure": "13:11",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "ROYAL EMERTHER",
@@ -1020,7 +1020,13 @@
     "13": "NUGHAYA FAL",
     "14": "TICKET TO ALASKA"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    3,
+    10,
+    14
+   ],
    "ordre": [
     12,
     14,
@@ -1571,7 +1577,7 @@
    "heure": "13:27",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 17,
    "noms": {
     "1": "IPANO STAR",
@@ -1592,7 +1598,13 @@
     "16": "JAZZ JENILOU",
     "17": "HANACK DE VIVOIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    16,
+    6,
+    2,
+    8,
+    17
+   ],
    "ordre": [
     16,
     13,
@@ -3385,7 +3397,7 @@
    "heure": "13:35",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "MONTJEU DES FORGES",
