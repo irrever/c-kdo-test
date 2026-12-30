@@ -276,7 +276,7 @@
    "heure": "16:15",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "DIVO TWO TIMES",
@@ -293,7 +293,13 @@
     "13": "HERMES DU HAUT",
     "14": "ILOVEYOUMIAMOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    5,
+    10,
+    14
+   ],
    "ordre": [
     2,
     1,
@@ -2289,7 +2295,7 @@
    "heure": "16:32",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "MALAGA TURGOT",
@@ -2302,7 +2308,13 @@
     "8": "MALICA MADRIK",
     "9": "MOMINETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    2,
+    3,
+    4
+   ],
    "ordre": [
     2,
     5,
@@ -3950,7 +3962,7 @@
    "heure": "16:05",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MILADY D'AS",
@@ -3968,7 +3980,13 @@
     "13": "MAYA DES BAUX",
     "14": "MONNAIE DE VIETTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    10,
+    1,
+    8,
+    13
+   ],
    "ordre": [
     9,
     12,
@@ -4043,7 +4061,7 @@
    "heure": "16:35",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "INO PURPLE",
