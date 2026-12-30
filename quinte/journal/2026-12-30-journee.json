@@ -209,7 +209,7 @@
    "heure": "15:05",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "NO MERCY",
@@ -1791,7 +1791,7 @@
    "heure": "14:31",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "HYAK DES FONTAINES",
@@ -1809,7 +1809,13 @@
     "13": "JULIA DE MARZY",
     "14": "HEZA DE L'ERDRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    13,
+    12,
+    6,
+    8
+   ],
    "ordre": [
     3,
     12,
@@ -1981,7 +1987,7 @@
    "heure": "14:47",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LYRA POTERIE",
@@ -1997,7 +2003,13 @@
     "12": "LIGHTNING JIEL",
     "13": "LORIE DE LA PRADE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    9,
+    5,
+    11,
+    13
+   ],
    "ordre": [
     7,
     1,
@@ -3619,7 +3631,7 @@
    "heure": "14:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "KEOPS DU CHATAULT",
@@ -3639,7 +3651,13 @@
     "15": "JOYEUX D'OUXY",
     "16": "KHERMES D'URZY"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    1,
+    7,
+    9
+   ],
    "ordre": [
     5,
     1,
@@ -3714,7 +3732,7 @@
    "heure": "15:05",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "NAHINA DE LA COUR",
