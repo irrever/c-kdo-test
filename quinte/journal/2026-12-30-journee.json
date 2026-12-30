@@ -713,7 +713,7 @@
    "heure": "11:35",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "SANKA CHOP",
@@ -729,7 +729,13 @@
     "11": "SOHO VICKY",
     "12": "VIOLA"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    8,
+    9,
+    10
+   ],
    "ordre": [
     1,
     2,
@@ -804,7 +810,7 @@
    "heure": "12:07",
    "distance": 2100,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "TAUSENDSCHON",
@@ -1251,7 +1257,7 @@
    "heure": "11:51",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "LA VITA VEETA",
@@ -1273,7 +1279,13 @@
     "17": "L'AMIRAL DIGEO",
     "18": "LARA DE CHENU"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    5,
+    8,
+    17,
+    12
+   ],
    "ordre": [
     13,
     12,
