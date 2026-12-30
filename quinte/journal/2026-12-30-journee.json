@@ -470,7 +470,7 @@
    "heure": "17:25",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "COSMO BEAU",
@@ -488,7 +488,13 @@
     "13": "BRAMANS",
     "14": "SEPTIMUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    6,
+    10,
+    2
+   ],
    "ordre": [
     2,
     1,
@@ -2395,7 +2401,7 @@
    "heure": "17:07",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NIMOSA",
@@ -2414,7 +2420,13 @@
     "14": "NAMBALADA",
     "15": "NAGOYA DE LOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    4,
+    7,
+    2
+   ],
    "ordre": [
     4,
     6,
@@ -2489,7 +2501,7 @@
    "heure": "17:42",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "OCTAVE QUARTO",
