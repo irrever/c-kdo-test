@@ -111,7 +111,7 @@
    "heure": "14:30",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MICHEL",
@@ -128,7 +128,13 @@
     "12": "LORD GORDON",
     "13": "TEO'S VENUS CEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    7,
+    1,
+    6,
+    5
+   ],
    "ordre": [
     8,
     7,
@@ -1685,7 +1691,7 @@
    "heure": "13:59",
    "distance": 2800,
    "discipline": "Monté",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "JOKER VANCEEN",
@@ -1704,7 +1710,13 @@
     "15": "KALIMERO JASMA",
     "16": "IAGO DE SENOVILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    13,
+    11,
+    16,
+    14
+   ],
    "ordre": [
     13,
     9,
@@ -1779,7 +1791,7 @@
    "heure": "14:31",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "HYAK DES FONTAINES",
@@ -1872,7 +1884,7 @@
    "heure": "14:12",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KAISER STAR",
@@ -1888,7 +1900,13 @@
     "11": "JUSTIN BOLD",
     "12": "HANNIBAL TUILERIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    1,
+    8,
+    12
+   ],
    "ordre": [
     7,
     10,
@@ -3501,7 +3519,7 @@
    "heure": "14:05",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "KAICHA",
@@ -3520,7 +3538,13 @@
     "14": "KARMA TEJY",
     "15": "KALIE TEJY"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    4,
+    5,
+    13,
+    3
+   ],
    "ordre": [
     3,
     12,
@@ -3595,7 +3619,7 @@
    "heure": "14:35",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 16,
    "noms": {
     "1": "KEOPS DU CHATAULT",
