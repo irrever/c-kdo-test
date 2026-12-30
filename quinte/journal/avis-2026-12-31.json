@@ -1,0 +1,176 @@
+{
+  "box": [
+    10,
+    14,
+    4,
+    9,
+    8,
+    5
+  ],
+  "top5": [
+    10,
+    14,
+    4,
+    9,
+    8
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 10,
+      "nom": "NILLA LANE",
+      "rang": 1,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.7889,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 14,
+      "nom": "KOUREAS D'ELA",
+      "rang": 2,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.5873,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "KASSYA",
+      "rang": 3,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.491,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "JUST A LADY (DEN)",
+      "rang": 4,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.4196,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 8,
+      "nom": "KOUFRA IRIS'EYES",
+      "rang": 5,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.4089,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "KEY LADY",
+      "rang": 6,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.391,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "ESPERIA FONT",
+      "rang": 7,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.3911,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 13,
+      "nom": "JOIE DE LA COTE",
+      "rang": 8,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.2768,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 6,
+      "nom": "JAFLOSA GIRL",
+      "rang": 9,
+      "pos": 1,
+      "excusee": false,
+      "top5": 0.2735,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "CORAL COGER",
+      "rang": 10,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.2309,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 3,
+      "nom": "DADA DEL RONCO",
+      "rang": 11,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.2074,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 11,
+      "nom": "IENA D'ORGERES",
+      "rang": 12,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.189,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 1,
+      "nom": "TOSCANA SOUTHWIND",
+      "rang": 13,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.1454,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "IDOLE DE MEAT",
+      "rang": 14,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.1161,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "JESTA BUISSONAY",
+      "rang": 15,
+      "pos": 8,
+      "excusee": false,
+      "top5": 0.0831,
+      "categorie": "outsider",
+      "retenu": false
+    }
+  ],
+  "date": "2026-12-31",
+  "r": 1,
+  "c": 6,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-30T22:08:06+00:00"
+}

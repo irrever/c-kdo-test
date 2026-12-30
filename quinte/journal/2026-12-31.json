@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-31",
+ "retroactif": false,
+ "fige_le": "2026-12-30T22:08:08",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C6",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 10,
+   "nom": "NILLA LANE",
+   "score": 0.8377252602649783,
+   "p_victoire": 0.224545,
+   "p_top3": 0.568145,
+   "p_top5": 0.78888
+  },
+  {
+   "numero": 14,
+   "nom": "KOUREAS D'ELA",
+   "score": 0.7117497731992963,
+   "p_victoire": 0.12597,
+   "p_top3": 0.36822,
+   "p_top5": 0.587285
+  },
+  {
+   "numero": 4,
+   "nom": "KASSYA",
+   "score": 0.6556351393575743,
+   "p_victoire": 0.097095,
+   "p_top3": 0.294985,
+   "p_top5": 0.491
+  },
+  {
+   "numero": 9,
+   "nom": "JUST A LADY (DEN)",
+   "score": 0.6103099996435478,
+   "p_victoire": 0.077865,
+   "p_top3": 0.244615,
+   "p_top5": 0.419605
+  },
+  {
+   "numero": 8,
+   "nom": "KOUFRA IRIS'EYES",
+   "score": 0.6033021032628074,
+   "p_victoire": 0.07595,
+   "p_top3": 0.23806,
+   "p_top5": 0.40894
+  },
+  {
+   "numero": 5,
+   "nom": "KEY LADY",
+   "score": 0.5917957161596126,
+   "p_victoire": 0.072155,
+   "p_top3": 0.22626,
+   "p_top5": 0.39099
+  },
+  {
+   "numero": 12,
+   "nom": "ESPERIA FONT",
+   "score": 0.5917511882954207,
+   "p_victoire": 0.07219,
+   "p_top3": 0.22715,
+   "p_top5": 0.391115
+  },
+  {
+   "numero": 13,
+   "nom": "JOIE DE LA COTE",
+   "score": 0.5019700629639527,
+   "p_victoire": 0.047645,
+   "p_top3": 0.154155,
+   "p_top5": 0.276815
+  },
+  {
+   "numero": 6,
+   "nom": "JAFLOSA GIRL",
+   "score": 0.49890571770436265,
+   "p_victoire": 0.04722,
+   "p_top3": 0.15208,
+   "p_top5": 0.27349
+  },
+  {
+   "numero": 7,
+   "nom": "CORAL COGER",
+   "score": 0.4564159156365723,
+   "p_victoire": 0.039005,
+   "p_top3": 0.12752,
+   "p_top5": 0.230905
+  },
+  {
+   "numero": 3,
+   "nom": "DADA DEL RONCO",
+   "score": 0.43259159532244346,
+   "p_victoire": 0.034975,
+   "p_top3": 0.1137,
+   "p_top5": 0.20743
+  },
+  {
+   "numero": 11,
+   "nom": "IENA D'ORGERES",
+   "score": 0.4135615967304337,
+   "p_victoire": 0.03064,
+   "p_top3": 0.102125,
+   "p_top5": 0.18901
+  },
+  {
+   "numero": 1,
+   "nom": "TOSCANA SOUTHWIND",
+   "score": 0.34808208538767293,
+   "p_victoire": 0.02335,
+   "p_top3": 0.07756,
+   "p_top5": 0.14538
+  },
+  {
+   "numero": 15,
+   "nom": "IDOLE DE MEAT",
+   "score": 0.30092145073755017,
+   "p_victoire": 0.018195,
+   "p_top3": 0.06161,
+   "p_top5": 0.11607
+  },
+  {
+   "numero": 2,
+   "nom": "JESTA BUISSONAY",
+   "score": 0.22324768106273274,
+   "p_victoire": 0.0132,
+   "p_top3": 0.043815,
+   "p_top5": 0.083085
+  }
+ ],
+ "ordre_predit": [
+  10,
+  14,
+  4,
+  9,
+  8
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     10,
+     14,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.027875,
+    "par_combinaison": 0.027875
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.07473,
+    "par_combinaison": 0.0186825
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.142805,
+    "par_combinaison": 0.014280499999999998
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.231125,
+    "par_combinaison": 0.01155625
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01387,
+    "par_combinaison": 0.01387
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.04843,
+    "par_combinaison": 0.009686
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.10914,
+    "par_combinaison": 0.007276
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5,
+     12
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.20707,
+    "par_combinaison": 0.005916285714285714
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00968,
+    "par_combinaison": 0.00968
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.039245,
+    "par_combinaison": 0.006540833333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5,
+     12
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.1064,
+    "par_combinaison": 0.005066666666666666
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5,
+     12,
+     13
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.183495,
+    "par_combinaison": 0.0032766964285714283
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     10,
+     14,
+     4,
+     9,
+     8,
+     5,
+     12,
+     13,
+     6
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.291075,
+    "par_combinaison": 0.0023101190476190474
+   }
+  ]
+ }
+}

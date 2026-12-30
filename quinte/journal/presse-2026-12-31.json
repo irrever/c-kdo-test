@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-31",
+  "r": 1,
+  "c": 6,
+  "url": "https://www.equidia.fr/courses/2026-12-31/R1/C6",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-30T22:08:04+00:00",
+  "presse": {
+    "parier": [
+      9,
+      10,
+      12,
+      14,
+      3,
+      5,
+      4,
+      15
+    ],
+    "cinq": null,
+    "bases": [
+      9,
+      10
+    ],
+    "outsiders": [
+      6,
+      8,
+      7,
+      13,
+      2,
+      11,
+      1
+    ],
+    "belles": [
+      12,
+      14,
+      3,
+      5,
+      4,
+      15
+    ],
+    "delaisses": []
+  },
+  "notre": [
+    {
+      "numero": 10,
+      "nom": "NILLA LANE",
+      "score": 0.8377,
+      "rang": 1,
+      "p_victoire": 0.2245,
+      "p_top5": 0.7889
+    },
+    {
+      "numero": 14,
+      "nom": "KOUREAS D'ELA",
+      "score": 0.7117,
+      "rang": 2,
+      "p_victoire": 0.126,
+      "p_top5": 0.5873
+    },
+    {
+      "numero": 4,
+      "nom": "KASSYA",
+      "score": 0.6556,
+      "rang": 3,
+      "p_victoire": 0.0971,
+      "p_top5": 0.491
+    },
+    {
+      "numero": 9,
+      "nom": "JUST A LADY (DEN)",
+      "score": 0.6103,
+      "rang": 4,
+      "p_victoire": 0.0779,
+      "p_top5": 0.4196
+    },
+    {
+      "numero": 8,
+      "nom": "KOUFRA IRIS'EYES",
+      "score": 0.6033,
+      "rang": 5,
+      "p_victoire": 0.076,
+      "p_top5": 0.4089
+    },
+    {
+      "numero": 5,
+      "nom": "KEY LADY",
+      "score": 0.5918,
+      "rang": 6,
+      "p_victoire": 0.0722,
+      "p_top5": 0.391
+    },
+    {
+      "numero": 12,
+      "nom": "ESPERIA FONT",
+      "score": 0.5918,
+      "rang": 7,
+      "p_victoire": 0.0722,
+      "p_top5": 0.3911
+    },
+    {
+      "numero": 13,
+      "nom": "JOIE DE LA COTE",
+      "score": 0.502,
+      "rang": 8,
+      "p_victoire": 0.0476,
+      "p_top5": 0.2768
+    },
+    {
+      "numero": 6,
+      "nom": "JAFLOSA GIRL",
+      "score": 0.4989,
+      "rang": 9,
+      "p_victoire": 0.0472,
+      "p_top5": 0.2735
+    },
+    {
+      "numero": 7,
+      "nom": "CORAL COGER",
+      "score": 0.4564,
+      "rang": 10,
+      "p_victoire": 0.039,
+      "p_top5": 0.2309
+    },
+    {
+      "numero": 3,
+      "nom": "DADA DEL RONCO",
+      "score": 0.4326,
+      "rang": 11,
+      "p_victoire": 0.035,
+      "p_top5": 0.2074
+    },
+    {
+      "numero": 11,
+      "nom": "IENA D'ORGERES",
+      "score": 0.4136,
+      "rang": 12,
+      "p_victoire": 0.0306,
+      "p_top5": 0.189
+    },
+    {
+      "numero": 1,
+      "nom": "TOSCANA SOUTHWIND",
+      "score": 0.3481,
+      "rang": 13,
+      "p_victoire": 0.0233,
+      "p_top5": 0.1454
+    },
+    {
+      "numero": 15,
+      "nom": "IDOLE DE MEAT",
+      "score": 0.3009,
+      "rang": 14,
+      "p_victoire": 0.0182,
+      "p_top5": 0.1161
+    },
+    {
+      "numero": 2,
+      "nom": "JESTA BUISSONAY",
+      "score": 0.2232,
+      "rang": 15,
+      "p_victoire": 0.0132,
+      "p_top5": 0.0831
+    }
+  ]
+}
