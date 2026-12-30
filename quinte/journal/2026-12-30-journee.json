@@ -241,7 +241,7 @@
    "heure": "15:40",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "DURGA",
@@ -256,7 +256,13 @@
     "10": "LOONA",
     "11": "TUTTO BENE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    5,
+    6,
+    8,
+    4
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -270,7 +276,7 @@
    "heure": "16:15",
    "distance": 1500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "DIVO TWO TIMES",
@@ -2183,7 +2189,7 @@
    "heure": "15:57",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NUAGE DE JAFRAN",
@@ -2202,7 +2208,13 @@
     "14": "NOUVEAU PRINCE",
     "15": "NERON DE BEAULIEU"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    13,
+    5,
+    9,
+    6
+   ],
    "ordre": [
     14,
     12,
@@ -3839,7 +3851,7 @@
    "heure": "15:35",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "LAURIER D'AIROU",
@@ -3857,7 +3869,13 @@
     "14": "L'ECU DALAMEDA",
     "15": "LUNDU DE LOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    11,
+    15,
+    3,
+    5
+   ],
    "ordre": [
     11,
     7,
@@ -3932,7 +3950,7 @@
    "heure": "16:05",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MILADY D'AS",
