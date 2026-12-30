@@ -2601,7 +2601,7 @@
    "heure": "18:20",
    "distance": 2850,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "LUCAS DE TOURNAI",
@@ -2616,7 +2616,13 @@
     "10": "LORD DE LOIRON",
     "11": "KATLINE MOUROTAISE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    9,
+    10,
+    11,
+    4
+   ],
    "ordre": [
     9,
     6,
@@ -2691,7 +2697,7 @@
    "heure": "18:40",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "PALLY TULLA",
