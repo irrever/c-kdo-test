@@ -3292,7 +3292,7 @@
    "heure": "21:24",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GLOBAL FEATHER",
@@ -3308,7 +3308,13 @@
     "11": "TASTY TILE",
     "12": "VICTORYS MAXIMUS"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    4,
+    7,
+    11,
+    8
+   ],
    "ordre": [
     7,
     4,
