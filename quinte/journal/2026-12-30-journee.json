@@ -209,7 +209,7 @@
    "heure": "15:05",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NO MERCY",
@@ -221,7 +221,13 @@
     "7": "KIMAWAY",
     "8": "INVINCIBLE SPEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    4,
+    8,
+    5
+   ],
    "ordre": [],
    "top": [],
    "sans_donnees": true,
@@ -235,7 +241,7 @@
    "heure": "15:40",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 11,
    "noms": {
     "1": "DURGA",
@@ -2084,7 +2090,7 @@
    "heure": "15:22",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "NEEALAUBE SAMCOF",
@@ -2096,7 +2102,13 @@
     "7": "NORIA DU GUELIER",
     "8": "NOUBA CASTELETS"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    3,
+    7,
+    4
+   ],
    "ordre": [
     4,
     6,
@@ -3732,7 +3744,7 @@
    "heure": "15:05",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "NAHINA DE LA COUR",
@@ -3746,7 +3758,13 @@
     "9": "NAPOLITA DE LOU",
     "10": "NADJA TEJY"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    9,
+    5,
+    10,
+    6
+   ],
    "ordre": [
     8,
     6,
@@ -3821,7 +3839,7 @@
    "heure": "15:35",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "LAURIER D'AIROU",
