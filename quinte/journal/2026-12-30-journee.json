@@ -3111,7 +3111,7 @@
    "heure": "20:38",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "VOJE HERO",
@@ -3122,7 +3122,13 @@
     "6": "FREKKE FRIDA",
     "7": "ALF MARTIN"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    6,
+    2,
+    1,
+    4
+   ],
    "ordre": [
     5,
     1,
@@ -3190,7 +3196,7 @@
    "heure": "21:00",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "GO GO KNICK",
@@ -3205,7 +3211,13 @@
     "10": "TRIXIE LADY",
     "11": "GENTLEMAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    9,
+    8,
+    2,
+    1
+   ],
    "ordre": [
     3,
     5,
