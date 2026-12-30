@@ -374,7 +374,7 @@
    "heure": "16:50",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "MOON RIDER",
@@ -389,7 +389,13 @@
     "11": "GREAT CHARLIE",
     "12": "VITESSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    11,
+    4,
+    5,
+    3
+   ],
    "ordre": [
     6,
     5,
@@ -2389,7 +2395,7 @@
    "heure": "17:07",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 15,
    "noms": {
     "1": "NIMOSA",
@@ -4061,7 +4067,7 @@
    "heure": "16:35",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "INO PURPLE",
@@ -4077,7 +4083,13 @@
     "11": "KOBALT APPLE",
     "12": "KALINA VENDEENNE"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    11,
+    12,
+    2,
+    5
+   ],
    "ordre": [
     1,
     2,
