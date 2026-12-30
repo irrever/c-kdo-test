@@ -3062,14 +3062,18 @@
    "heure": "20:16",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 3,
    "noms": {
     "3": "ECU DE MIELOUI",
     "4": "LIPPI",
     "6": "MAHARASHA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    3
+   ],
    "ordre": [
     4,
     6,
@@ -3107,7 +3111,7 @@
    "heure": "20:38",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 7,
    "noms": {
     "1": "VOJE HERO",
