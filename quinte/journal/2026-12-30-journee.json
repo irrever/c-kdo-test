@@ -3389,7 +3389,7 @@
    "heure": "21:46",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "GARGO SPRITZ",
@@ -3405,7 +3405,13 @@
     "11": "KIWI BOBCAT",
     "12": "ESCOBAR FACE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    3,
+    2,
+    6,
+    11
+   ],
    "ordre": [
     12,
     2,
@@ -3480,7 +3486,7 @@
    "heure": "22:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "NEVER MIND'EM",
@@ -3490,7 +3496,13 @@
     "5": "JOYEUX DU CYGNE",
     "6": "CUSTOM CHRONO"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    1,
+    5,
+    3,
+    4
+   ],
    "ordre": [
     2,
     1,
