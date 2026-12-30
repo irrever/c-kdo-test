@@ -2697,7 +2697,7 @@
    "heure": "18:40",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "PALLY TULLA",
@@ -2710,7 +2710,13 @@
     "8": "HOMME ALCOR",
     "9": "ØYGARD STJERNA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    4,
+    6,
+    8,
+    1
+   ],
    "ordre": [
     3,
     2,
@@ -2785,7 +2791,7 @@
    "heure": "19:05",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 12,
    "noms": {
     "1": "HANHIN",
