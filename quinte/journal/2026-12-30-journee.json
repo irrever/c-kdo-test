@@ -2985,7 +2985,7 @@
    "heure": "19:52",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "KONG AMOK",
@@ -2995,7 +2995,13 @@
     "5": "G.G. EGRI",
     "7": "TRUE BLUE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    3,
+    5,
+    4
+   ],
    "ordre": [
     3,
     2,
