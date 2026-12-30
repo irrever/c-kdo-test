@@ -904,7 +904,7 @@
    "heure": "12:39",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "PRINCE GEORGE",
@@ -921,7 +921,13 @@
     "13": "LAHOMI",
     "14": "MADDOX"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    11,
+    2,
+    3,
+    12
+   ],
    "ordre": [
     6,
     10,
@@ -996,7 +1002,7 @@
    "heure": "13:11",
    "distance": 1550,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 14,
    "noms": {
     "1": "ROYAL EMERTHER",
@@ -1467,7 +1473,7 @@
    "heure": "12:55",
    "distance": 2800,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NANA DE PLOMB",
@@ -1484,7 +1490,13 @@
     "12": "NEVER EVER",
     "13": "NETTOYEUSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    10,
+    8,
+    5,
+    2
+   ],
    "ordre": [
     6,
     7,
