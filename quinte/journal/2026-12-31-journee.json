@@ -692,7 +692,7 @@
    "heure": "16:25",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "KELAS",
@@ -709,7 +709,13 @@
     "12": "KANKAN",
     "13": "KEEPSAKE MOSSA"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    6,
+    10,
+    9,
+    1
+   ],
    "ordre": [
     2,
     7,
@@ -1326,7 +1332,7 @@
    "heure": "16:07",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "REGISTER",
@@ -1341,7 +1347,13 @@
     "10": "TALGAT",
     "11": "MARIE DES OBEAUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    6,
+    9,
+    7,
+    2
+   ],
    "ordre": [
     5,
     10,
@@ -1416,7 +1428,7 @@
    "heure": "16:42",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 9,
    "noms": {
     "1": "PAKMEMAR",
@@ -1836,7 +1848,7 @@
    "heure": "16:10",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "RATINA HOUBLONNIER",
@@ -1846,7 +1858,13 @@
     "5": "PATTON SB",
     "6": "PALMA BASE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    5,
+    1,
+    6,
+    3
+   ],
    "ordre": [
     2,
     6,
@@ -1907,7 +1925,7 @@
    "heure": "16:40",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 6,
    "noms": {
     "1": "NACHO VRIJTHOUT",
