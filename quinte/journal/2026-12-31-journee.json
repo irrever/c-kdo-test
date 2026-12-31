@@ -790,7 +790,7 @@
    "heure": "17:02",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 13,
    "noms": {
     "1": "JACQUES MEARAS",
@@ -1428,7 +1428,7 @@
    "heure": "16:42",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "PAKMEMAR",
@@ -1441,7 +1441,13 @@
     "8": "ORENDA PETNIC",
     "9": "POPPY SCHERMER"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    4,
+    1,
+    3,
+    7
+   ],
    "ordre": [
     6,
     1,
@@ -1925,7 +1931,7 @@
    "heure": "16:40",
    "distance": 1750,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "NACHO VRIJTHOUT",
@@ -1935,7 +1941,13 @@
     "5": "MYSTERY S",
     "6": "SILVER JACK"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    3,
+    4,
+    5,
+    2
+   ],
    "ordre": [
     6,
     4,
@@ -1996,7 +2008,7 @@
    "heure": "17:10",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "VIKING DK",
