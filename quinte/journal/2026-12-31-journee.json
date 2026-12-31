@@ -495,7 +495,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "TOSCANA SOUTHWIND",
@@ -514,7 +514,13 @@
     "14": "KOUREAS D'ELA",
     "15": "IDOLE DE MEAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    12,
+    9,
+    4,
+    8
+   ],
    "ordre": [
     10,
     14,
@@ -1218,7 +1224,7 @@
    "heure": "15:32",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "DECISIF",
@@ -1233,7 +1239,13 @@
     "10": "MELODIE DU DOUBS",
     "11": "RYGIA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    3,
+    6,
+    11
+   ],
    "ordre": [
     4,
     5,
