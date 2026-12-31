@@ -10,7 +10,7 @@
    "heure": "12:13",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "OLADYLADYLAY",
@@ -24,7 +24,13 @@
     "9": "OLA VALLIERE",
     "10": "ON THE BEACH"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    4,
+    5,
+    2,
+    1
+   ],
    "ordre": [
     7,
     2,
