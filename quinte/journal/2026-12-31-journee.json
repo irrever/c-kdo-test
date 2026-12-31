@@ -495,7 +495,7 @@
    "heure": "15:15",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 15,
    "noms": {
     "1": "TOSCANA SOUTHWIND",
@@ -1124,7 +1124,7 @@
    "heure": "14:50",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "ROCK AND ROLL",
@@ -1137,7 +1137,13 @@
     "8": "GOLDEN BEACH",
     "9": "CHASUBLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    7,
+    3,
+    6,
+    5
+   ],
    "ordre": [
     7,
     1,
