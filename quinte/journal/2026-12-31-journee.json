@@ -2318,7 +2318,7 @@
    "heure": "19:20",
    "distance": 2840,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "DIGITAL INDY",
@@ -2329,7 +2329,13 @@
     "6": "POLIEN DE LILLE",
     "7": "MIX CASH"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    1,
+    7,
+    4
+   ],
    "ordre": [
     5,
     1,
