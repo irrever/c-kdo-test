@@ -1714,7 +1714,7 @@
    "heure": "18:27",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MAESTRO DF",
@@ -1726,7 +1726,13 @@
     "7": "PACO BIANCO",
     "8": "ROXY HAZELAAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    5,
+    4,
+    2,
+    6
+   ],
    "ordre": [
     8,
     5,
@@ -2120,7 +2126,7 @@
    "heure": "18:10",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "FUSAIN",
@@ -2133,7 +2139,13 @@
     "8": "KING OF L'AUMANCE",
     "9": "MIRTHE DE REUX"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    2,
+    7,
+    6,
+    4
+   ],
    "ordre": [
     5,
     2,
@@ -2208,7 +2220,7 @@
    "heure": "18:45",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 8,
    "noms": {
     "1": "TECH NICKIE",
