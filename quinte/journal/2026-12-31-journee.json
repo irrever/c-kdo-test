@@ -398,7 +398,7 @@
    "heure": "14:33",
    "distance": 2700,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "KOKA DE MALAC",
@@ -414,7 +414,13 @@
     "11": "KAISER DE MORTREE",
     "12": "KRACKSMAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    10,
+    9,
+    4,
+    6
+   ],
    "ordre": [
     4,
     10,
@@ -1033,7 +1039,7 @@
    "heure": "14:15",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "REVE DE PRINCE",
@@ -1044,7 +1050,13 @@
     "6": "LADY DI LA COLMINE",
     "7": "WALKS LIKE THE MAN"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    2,
+    3,
+    7
+   ],
    "ordre": [
     3,
     1,
