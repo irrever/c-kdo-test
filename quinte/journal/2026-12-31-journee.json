@@ -203,7 +203,7 @@
    "heure": "13:23",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NOBLESSE DELA COUR",
@@ -219,7 +219,13 @@
     "11": "NOUR STARDUST",
     "12": "NAYA QUEEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    8,
+    3,
+    4,
+    7
+   ],
    "ordre": [
     9,
     10,
@@ -846,7 +852,7 @@
    "heure": "13:05",
    "distance": 4000,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "STEADY SUCCESS",
@@ -856,7 +862,13 @@
     "5": "SUPER QUARTZ",
     "6": "KAP TAILLAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    3,
+    1,
+    5,
+    4
+   ],
    "ordre": [
     3,
     1,
@@ -917,7 +929,7 @@
    "heure": "13:40",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "PHEBUS DU MESNIL",
