@@ -790,7 +790,7 @@
    "heure": "17:02",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "JACQUES MEARAS",
@@ -807,7 +807,13 @@
     "12": "JOFESCA BUISSONAY",
     "13": "JONQUILLE DE MEAT"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    13,
+    10,
+    2,
+    1
+   ],
    "ordre": [
     7,
     6,
@@ -1522,7 +1528,7 @@
    "heure": "17:17",
    "distance": 2600,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "KENTUCKY ROYAL",
@@ -1534,7 +1540,13 @@
     "7": "JUST BETWEEN US",
     "8": "HORSE WOOD PASS"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    6,
+    5,
+    1,
+    7
+   ],
    "ordre": [
     3,
     4,
@@ -2008,7 +2020,7 @@
    "heure": "17:10",
    "distance": 2300,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "VIKING DK",
@@ -2021,7 +2033,13 @@
     "8": "OBELIX CARE ELJI",
     "9": "VELBERT VANHALBEEK"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    9,
+    3,
+    5,
+    4
+   ],
    "ordre": [
     7,
     3,
