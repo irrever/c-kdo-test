@@ -300,7 +300,7 @@
    "heure": "13:58",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MURO",
@@ -317,7 +317,13 @@
     "12": "MAKIAVEL DE BUSSET",
     "13": "MAN ON THE MOON"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    8,
+    7,
+    11,
+    12
+   ],
    "ordre": [
     6,
     9,
@@ -929,7 +935,7 @@
    "heure": "13:40",
    "distance": 3400,
    "discipline": "Haies",
-   "statut": "live",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "PHEBUS DU MESNIL",
@@ -946,7 +952,13 @@
     "12": "DAME ST ELOI",
     "13": "INTESA DEI GRIF"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    2,
+    13,
+    11,
+    3
+   ],
    "ordre": [
     4,
     11,
@@ -1021,7 +1033,7 @@
    "heure": "14:15",
    "distance": 4200,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 7,
    "noms": {
     "1": "REVE DE PRINCE",
