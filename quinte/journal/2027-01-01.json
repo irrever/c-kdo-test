@@ -1,0 +1,345 @@
+{
+ "date": "2027-01-01",
+ "retroactif": false,
+ "fige_le": "2026-12-31T22:08:15",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C6",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 6,
+   "nom": "MANHATTAN EMGE",
+   "score": 0.6906061889985681,
+   "p_victoire": 0.130695,
+   "p_top3": 0.369355,
+   "p_top5": 0.572365
+  },
+  {
+   "numero": 12,
+   "nom": "PREACHERMAN",
+   "score": 0.6517582764478903,
+   "p_victoire": 0.108315,
+   "p_top3": 0.31418,
+   "p_top5": 0.50448
+  },
+  {
+   "numero": 4,
+   "nom": "LOUIS VITTON MIJO",
+   "score": 0.6508403857178588,
+   "p_victoire": 0.10902,
+   "p_top3": 0.314065,
+   "p_top5": 0.503615
+  },
+  {
+   "numero": 16,
+   "nom": "GOGGIA",
+   "score": 0.6046206478383829,
+   "p_victoire": 0.08835,
+   "p_top3": 0.262075,
+   "p_top5": 0.430785
+  },
+  {
+   "numero": 1,
+   "nom": "MIDWAY LADY",
+   "score": 0.5925872998812726,
+   "p_victoire": 0.08185,
+   "p_top3": 0.248415,
+   "p_top5": 0.412275
+  },
+  {
+   "numero": 3,
+   "nom": "MONZON NORMAND",
+   "score": 0.5921302955438775,
+   "p_victoire": 0.082845,
+   "p_top3": 0.24786,
+   "p_top5": 0.41156
+  },
+  {
+   "numero": 10,
+   "nom": "MAGICO DE LOU",
+   "score": 0.534709780240325,
+   "p_victoire": 0.06342,
+   "p_top3": 0.19411,
+   "p_top5": 0.32965
+  },
+  {
+   "numero": 14,
+   "nom": "GUARDAMI",
+   "score": 0.5332637635821771,
+   "p_victoire": 0.063235,
+   "p_top3": 0.194235,
+   "p_top5": 0.329305
+  },
+  {
+   "numero": 9,
+   "nom": "LIZZANO D'ALOUETTE",
+   "score": 0.49028048145677056,
+   "p_victoire": 0.051865,
+   "p_top3": 0.160545,
+   "p_top5": 0.27859
+  },
+  {
+   "numero": 7,
+   "nom": "MAGNUM DU CHOQUEL",
+   "score": 0.4812009952561486,
+   "p_victoire": 0.049915,
+   "p_top3": 0.15498,
+   "p_top5": 0.26963
+  },
+  {
+   "numero": 8,
+   "nom": "IZOD ZET",
+   "score": 0.46654637401961874,
+   "p_victoire": 0.046825,
+   "p_top3": 0.146105,
+   "p_top5": 0.25315
+  },
+  {
+   "numero": 11,
+   "nom": "AUGUST ZONETT",
+   "score": 0.46393314938569924,
+   "p_victoire": 0.045875,
+   "p_top3": 0.143525,
+   "p_top5": 0.25024
+  },
+  {
+   "numero": 5,
+   "nom": "L'AMOURPOURBLANCA",
+   "score": 0.37987329854435115,
+   "p_victoire": 0.030415,
+   "p_top3": 0.097215,
+   "p_top5": 0.1744
+  },
+  {
+   "numero": 2,
+   "nom": "LOOPING DAY",
+   "score": 0.28203398361428406,
+   "p_victoire": 0.01947,
+   "p_top3": 0.063035,
+   "p_top5": 0.115075
+  },
+  {
+   "numero": 13,
+   "nom": "MAKE YOUR DAY",
+   "score": 0.21597024421000025,
+   "p_victoire": 0.014065,
+   "p_top3": 0.04607,
+   "p_top5": 0.08385
+  },
+  {
+   "numero": 15,
+   "nom": "MELODY DE VIVOIN",
+   "score": 0.20302420245812558,
+   "p_victoire": 0.01384,
+   "p_top3": 0.04423,
+   "p_top5": 0.08103
+  }
+ ],
+ "ordre_predit": [
+  6,
+  12,
+  4,
+  16,
+  1
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     6,
+     12,
+     4
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01376,
+    "par_combinaison": 0.01376
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.04392,
+    "par_combinaison": 0.01098
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.093735,
+    "par_combinaison": 0.0093735
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.16647,
+    "par_combinaison": 0.008323500000000001
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.007185,
+    "par_combinaison": 0.007185
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.027775,
+    "par_combinaison": 0.005555
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.07071,
+    "par_combinaison": 0.0047139999999999994
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3,
+     10
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.12725,
+    "par_combinaison": 0.003635714285714286
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.00483,
+    "par_combinaison": 0.00483
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.023175,
+    "par_combinaison": 0.0038625
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3,
+     10
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.056805,
+    "par_combinaison": 0.002705
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3,
+     10,
+     14
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.11684,
+    "par_combinaison": 0.0020864285714285715
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     6,
+     12,
+     4,
+     16,
+     1,
+     3,
+     10,
+     14,
+     9
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.19462,
+    "par_combinaison": 0.0015446031746031744
+   }
+  ]
+ }
+}

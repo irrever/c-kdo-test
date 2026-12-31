@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-01",
+  "r": 1,
+  "c": 6,
+  "url": "https://www.equidia.fr/courses/2027-01-01/R1/C6",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2026-12-31T22:08:05+00:00",
+  "presse": {
+    "parier": [
+      4,
+      1,
+      5,
+      12,
+      6,
+      14,
+      16,
+      3
+    ],
+    "cinq": null,
+    "bases": [
+      4,
+      1
+    ],
+    "outsiders": [
+      11,
+      10,
+      8,
+      9,
+      7
+    ],
+    "belles": [
+      5,
+      12,
+      6,
+      14,
+      16,
+      3
+    ],
+    "delaisses": [
+      13,
+      15,
+      2
+    ]
+  },
+  "notre": [
+    {
+      "numero": 6,
+      "nom": "MANHATTAN EMGE",
+      "score": 0.6906,
+      "rang": 1,
+      "p_victoire": 0.1307,
+      "p_top5": 0.5724
+    },
+    {
+      "numero": 12,
+      "nom": "PREACHERMAN",
+      "score": 0.6518,
+      "rang": 2,
+      "p_victoire": 0.1083,
+      "p_top5": 0.5045
+    },
+    {
+      "numero": 4,
+      "nom": "LOUIS VITTON MIJO",
+      "score": 0.6508,
+      "rang": 3,
+      "p_victoire": 0.109,
+      "p_top5": 0.5036
+    },
+    {
+      "numero": 16,
+      "nom": "GOGGIA",
+      "score": 0.6046,
+      "rang": 4,
+      "p_victoire": 0.0883,
+      "p_top5": 0.4308
+    },
+    {
+      "numero": 1,
+      "nom": "MIDWAY LADY",
+      "score": 0.5926,
+      "rang": 5,
+      "p_victoire": 0.0819,
+      "p_top5": 0.4123
+    },
+    {
+      "numero": 3,
+      "nom": "MONZON NORMAND",
+      "score": 0.5921,
+      "rang": 6,
+      "p_victoire": 0.0828,
+      "p_top5": 0.4116
+    },
+    {
+      "numero": 10,
+      "nom": "MAGICO DE LOU",
+      "score": 0.5347,
+      "rang": 7,
+      "p_victoire": 0.0634,
+      "p_top5": 0.3296
+    },
+    {
+      "numero": 14,
+      "nom": "GUARDAMI",
+      "score": 0.5333,
+      "rang": 8,
+      "p_victoire": 0.0632,
+      "p_top5": 0.3293
+    },
+    {
+      "numero": 9,
+      "nom": "LIZZANO D'ALOUETTE",
+      "score": 0.4903,
+      "rang": 9,
+      "p_victoire": 0.0519,
+      "p_top5": 0.2786
+    },
+    {
+      "numero": 7,
+      "nom": "MAGNUM DU CHOQUEL",
+      "score": 0.4812,
+      "rang": 10,
+      "p_victoire": 0.0499,
+      "p_top5": 0.2696
+    },
+    {
+      "numero": 8,
+      "nom": "IZOD ZET",
+      "score": 0.4665,
+      "rang": 11,
+      "p_victoire": 0.0468,
+      "p_top5": 0.2531
+    },
+    {
+      "numero": 11,
+      "nom": "AUGUST ZONETT",
+      "score": 0.4639,
+      "rang": 12,
+      "p_victoire": 0.0459,
+      "p_top5": 0.2502
+    },
+    {
+      "numero": 5,
+      "nom": "L'AMOURPOURBLANCA",
+      "score": 0.3799,
+      "rang": 13,
+      "p_victoire": 0.0304,
+      "p_top5": 0.1744
+    },
+    {
+      "numero": 2,
+      "nom": "LOOPING DAY",
+      "score": 0.282,
+      "rang": 14,
+      "p_victoire": 0.0195,
+      "p_top5": 0.1151
+    },
+    {
+      "numero": 13,
+      "nom": "MAKE YOUR DAY",
+      "score": 0.216,
+      "rang": 15,
+      "p_victoire": 0.0141,
+      "p_top5": 0.0838
+    },
+    {
+      "numero": 15,
+      "nom": "MELODY DE VIVOIN",
+      "score": 0.203,
+      "rang": 16,
+      "p_victoire": 0.0138,
+      "p_top5": 0.081
+    }
+  ]
+}

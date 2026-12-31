@@ -1,0 +1,186 @@
+{
+  "box": [
+    6,
+    12,
+    4,
+    16,
+    1,
+    3
+  ],
+  "top5": [
+    6,
+    12,
+    4,
+    16,
+    1
+  ],
+  "presse_disponible": true,
+  "lignes": [
+    {
+      "numero": 6,
+      "nom": "MANHATTAN EMGE",
+      "rang": 1,
+      "pos": 5,
+      "excusee": false,
+      "top5": 0.5724,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 12,
+      "nom": "PREACHERMAN",
+      "rang": 2,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.5045,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 4,
+      "nom": "LOUIS VITTON MIJO",
+      "rang": 3,
+      "pos": 3,
+      "excusee": false,
+      "top5": 0.5036,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 16,
+      "nom": "GOGGIA",
+      "rang": 4,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.4308,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 1,
+      "nom": "MIDWAY LADY",
+      "rang": 5,
+      "pos": 2,
+      "excusee": false,
+      "top5": 0.4123,
+      "categorie": "base",
+      "retenu": true
+    },
+    {
+      "numero": 3,
+      "nom": "MONZON NORMAND",
+      "rang": 6,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.4116,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 10,
+      "nom": "MAGICO DE LOU",
+      "rang": 7,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.3296,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 14,
+      "nom": "GUARDAMI",
+      "rang": 8,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.3293,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 9,
+      "nom": "LIZZANO D'ALOUETTE",
+      "rang": 9,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.2786,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 7,
+      "nom": "MAGNUM DU CHOQUEL",
+      "rang": 10,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2696,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 8,
+      "nom": "IZOD ZET",
+      "rang": 11,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.2531,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 11,
+      "nom": "AUGUST ZONETT",
+      "rang": 12,
+      "pos": 7,
+      "excusee": false,
+      "top5": 0.2502,
+      "categorie": "outsider",
+      "retenu": false
+    },
+    {
+      "numero": 5,
+      "nom": "L'AMOURPOURBLANCA",
+      "rang": 13,
+      "pos": null,
+      "excusee": true,
+      "top5": 0.1744,
+      "categorie": "belle",
+      "retenu": true
+    },
+    {
+      "numero": 2,
+      "nom": "LOOPING DAY",
+      "rang": 14,
+      "pos": 6,
+      "excusee": false,
+      "top5": 0.1151,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 13,
+      "nom": "MAKE YOUR DAY",
+      "rang": 15,
+      "pos": 0,
+      "excusee": false,
+      "top5": 0.0838,
+      "categorie": "délaissé",
+      "retenu": false
+    },
+    {
+      "numero": 15,
+      "nom": "MELODY DE VIVOIN",
+      "rang": 16,
+      "pos": 9,
+      "excusee": false,
+      "top5": 0.081,
+      "categorie": "délaissé",
+      "retenu": false
+    }
+  ],
+  "date": "2027-01-01",
+  "r": 1,
+  "c": 6,
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "fige_le_utc": "2026-12-31T22:08:10+00:00"
+}
