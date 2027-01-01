@@ -2280,7 +2280,7 @@
    "heure": "17:25",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 20,
    "noms": {
     "1": "ARAMRAM",
@@ -2304,7 +2304,13 @@
     "19": "POWER MODE",
     "20": "MARCHOGION"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    10,
+    12,
+    15,
+    5
+   ],
    "ordre": [
     16,
     3,
@@ -2733,7 +2739,7 @@
    "heure": "17:08",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "HELA BR",
@@ -2749,7 +2755,13 @@
     "11": "NACHTWIND",
     "12": "VIVA LOS TIOZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    10,
+    12,
+    8
+   ],
    "ordre": [
     9,
     10,
@@ -2824,7 +2836,7 @@
    "heure": "17:43",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 10,
    "noms": {
     "1": "UNE DE ZEUN",
