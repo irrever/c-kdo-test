@@ -1,0 +1,361 @@
+{
+ "date": "2027-01-02",
+ "retroactif": false,
+ "fige_le": "2027-01-01T22:08:22",
+ "hippodrome": "PARIS-VINCENNES",
+ "course": "R1C4",
+ "modele": {
+  "version": "v2",
+  "sensibilite_K": 4.6383,
+  "poids": {
+   "musique": 0.616497423625035,
+   "aptitudes": 0.021451825022098615,
+   "forme_cheval": 2.1559623137787553e-05,
+   "chronos": 0.09729857922083521,
+   "tandem": 0.07147015070176574,
+   "conditions": 0.1932604618071276,
+   "bruits_ecuries": 0.0
+  },
+  "simulations": 200000
+ },
+ "chevaux": [
+  {
+   "numero": 15,
+   "nom": "IMPERATUR AM",
+   "score": 0.6448359356959374,
+   "p_victoire": 0.14244,
+   "p_top3": 0.39121,
+   "p_top5": 0.589895
+  },
+  {
+   "numero": 18,
+   "nom": "IN LOVE D'ECAJEUL",
+   "score": 0.569151458535455,
+   "p_victoire": 0.099715,
+   "p_top3": 0.28844,
+   "p_top5": 0.46295
+  },
+  {
+   "numero": 10,
+   "nom": "INDY DE MAI",
+   "score": 0.5543761803444346,
+   "p_victoire": 0.094175,
+   "p_top3": 0.272865,
+   "p_top5": 0.439865
+  },
+  {
+   "numero": 8,
+   "nom": "ITALICA",
+   "score": 0.4676403213986587,
+   "p_victoire": 0.06318,
+   "p_top3": 0.19101,
+   "p_top5": 0.319215
+  },
+  {
+   "numero": 2,
+   "nom": "ORLANDO YOUNG",
+   "score": 0.4555429478469314,
+   "p_victoire": 0.058985,
+   "p_top3": 0.179135,
+   "p_top5": 0.302635
+  },
+  {
+   "numero": 5,
+   "nom": "ISSI TOP",
+   "score": 0.45294487008998213,
+   "p_victoire": 0.057905,
+   "p_top3": 0.178355,
+   "p_top5": 0.302125
+  },
+  {
+   "numero": 4,
+   "nom": "ZENATO",
+   "score": 0.429002883551882,
+   "p_victoire": 0.052475,
+   "p_top3": 0.1607,
+   "p_top5": 0.273555
+  },
+  {
+   "numero": 3,
+   "nom": "ISEA DU QUENNE",
+   "score": 0.4156585032471031,
+   "p_victoire": 0.04896,
+   "p_top3": 0.150685,
+   "p_top5": 0.25663
+  },
+  {
+   "numero": 12,
+   "nom": "IDEFIX DHELPA",
+   "score": 0.4154149482244353,
+   "p_victoire": 0.04948,
+   "p_top3": 0.151685,
+   "p_top5": 0.257655
+  },
+  {
+   "numero": 7,
+   "nom": "HOPE YOU CAN",
+   "score": 0.40887398094245847,
+   "p_victoire": 0.047775,
+   "p_top3": 0.1477,
+   "p_top5": 0.25138
+  },
+  {
+   "numero": 11,
+   "nom": "ROSSI GARLINE",
+   "score": 0.39691224881694553,
+   "p_victoire": 0.045395,
+   "p_top3": 0.139665,
+   "p_top5": 0.240565
+  },
+  {
+   "numero": 1,
+   "nom": "HOKITOLOVE",
+   "score": 0.39154787541849223,
+   "p_victoire": 0.0444,
+   "p_top3": 0.13749,
+   "p_top5": 0.23598
+  },
+  {
+   "numero": 13,
+   "nom": "ADAMO DIPA",
+   "score": 0.33764138993926224,
+   "p_victoire": 0.034455,
+   "p_top3": 0.107595,
+   "p_top5": 0.18696
+  },
+  {
+   "numero": 9,
+   "nom": "HORSERIS",
+   "score": 0.33710699753056905,
+   "p_victoire": 0.034935,
+   "p_top3": 0.108615,
+   "p_top5": 0.18773
+  },
+  {
+   "numero": 17,
+   "nom": "ISOLEE DU BOUILLON",
+   "score": 0.3339358010162965,
+   "p_victoire": 0.034085,
+   "p_top3": 0.105765,
+   "p_top5": 0.183895
+  },
+  {
+   "numero": 14,
+   "nom": "HELALI DE MONTCEAU",
+   "score": 0.3204662806757797,
+   "p_victoire": 0.03086,
+   "p_top3": 0.097795,
+   "p_top5": 0.172615
+  },
+  {
+   "numero": 6,
+   "nom": "IDEAL MOSSA",
+   "score": 0.3175589027110511,
+   "p_victoire": 0.031205,
+   "p_top3": 0.09848,
+   "p_top5": 0.17338
+  },
+  {
+   "numero": 16,
+   "nom": "INSTINCTIF",
+   "score": 0.3073215890018905,
+   "p_victoire": 0.029575,
+   "p_top3": 0.09281,
+   "p_top5": 0.16297
+  }
+ ],
+ "ordre_predit": [
+  15,
+  18,
+  10,
+  8,
+  2
+ ],
+ "combinaisons": {
+  "Tiercé": [
+   {
+    "box": 3,
+    "chevaux": [
+     15,
+     18,
+     10
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.01174,
+    "par_combinaison": 0.01174
+   },
+   {
+    "box": 4,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8
+    ],
+    "combinaisons": 4,
+    "probabilite": 0.031055,
+    "par_combinaison": 0.00776375
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2
+    ],
+    "combinaisons": 10,
+    "probabilite": 0.05883,
+    "par_combinaison": 0.005883
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5
+    ],
+    "combinaisons": 20,
+    "probabilite": 0.097185,
+    "par_combinaison": 0.00485925
+   }
+  ],
+  "Quarté": [
+   {
+    "box": 4,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.004235,
+    "par_combinaison": 0.004235
+   },
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2
+    ],
+    "combinaisons": 5,
+    "probabilite": 0.01376,
+    "par_combinaison": 0.002752
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5
+    ],
+    "combinaisons": 15,
+    "probabilite": 0.031985,
+    "par_combinaison": 0.0021323333333333333
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5,
+     4
+    ],
+    "combinaisons": 35,
+    "probabilite": 0.05798,
+    "par_combinaison": 0.0016565714285714285
+   }
+  ],
+  "Quinté": [
+   {
+    "box": 5,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2
+    ],
+    "combinaisons": 1,
+    "probabilite": 0.001895,
+    "par_combinaison": 0.001895
+   },
+   {
+    "box": 6,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5
+    ],
+    "combinaisons": 6,
+    "probabilite": 0.007765,
+    "par_combinaison": 0.0012941666666666668
+   },
+   {
+    "box": 7,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5,
+     4
+    ],
+    "combinaisons": 21,
+    "probabilite": 0.019425,
+    "par_combinaison": 0.000925
+   },
+   {
+    "box": 8,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5,
+     4,
+     3
+    ],
+    "combinaisons": 56,
+    "probabilite": 0.03899,
+    "par_combinaison": 0.0006962499999999999
+   },
+   {
+    "box": 9,
+    "chevaux": [
+     15,
+     18,
+     10,
+     8,
+     2,
+     5,
+     4,
+     3,
+     12
+    ],
+    "combinaisons": 126,
+    "probabilite": 0.07073,
+    "par_combinaison": 0.0005613492063492063
+   }
+  ]
+ }
+}

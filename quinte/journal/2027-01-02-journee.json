@@ -1,0 +1,4003 @@
+{
+ "date": "2027-01-02",
+ "calcule_le": "2027-01-01T22:12:15",
+ "courses": [
+  {
+   "r": 1,
+   "c": 1,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "MEYSSAC",
+   "heure": "13:23",
+   "distance": 2175,
+   "discipline": "Monté",
+   "statut": "before",
+   "partants": 11,
+   "noms": {
+    "1": "NYSKA",
+    "2": "NINIA FOREVER",
+    "3": "NEPTUNE CHANTE",
+    "4": "NIKITA DU BOUFFEY",
+    "5": "NIKALY D'EOLE",
+    "6": "NIGHT FOR YOU",
+    "7": "NEBULEUSE FLIGNY",
+    "8": "NINA FOX",
+    "9": "NESTINA",
+    "10": "NANIKA DU PONT",
+    "11": "NEMESIS DU METZ"
+   },
+   "arrivee": [],
+   "ordre": [
+    2,
+    5,
+    9,
+    4,
+    8
+   ],
+   "top": [
+    {
+     "numero": 2,
+     "nom": "NINIA FOREVER",
+     "note": 65,
+     "p_victoire": 0.1517,
+     "p_top3": 0.4195
+    },
+    {
+     "numero": 5,
+     "nom": "NIKALY D'EOLE",
+     "note": 65,
+     "p_victoire": 0.1439,
+     "p_top3": 0.4124
+    },
+    {
+     "numero": 9,
+     "nom": "NESTINA",
+     "note": 63,
+     "p_victoire": 0.1302,
+     "p_top3": 0.3802
+    },
+    {
+     "numero": 4,
+     "nom": "NIKITA DU BOUFFEY",
+     "note": 57,
+     "p_victoire": 0.1006,
+     "p_top3": 0.3067
+    },
+    {
+     "numero": 8,
+     "nom": "NINA FOX",
+     "note": 55,
+     "p_victoire": 0.0926,
+     "p_top3": 0.2777
+    },
+    {
+     "numero": 11,
+     "nom": "NEMESIS DU METZ",
+     "note": 54,
+     "p_victoire": 0.0866,
+     "p_top3": 0.2651
+    },
+    {
+     "numero": 6,
+     "nom": "NIGHT FOR YOU",
+     "note": 51,
+     "p_victoire": 0.076,
+     "p_top3": 0.2397
+    },
+    {
+     "numero": 7,
+     "nom": "NEBULEUSE FLIGNY",
+     "note": 50,
+     "p_victoire": 0.0712,
+     "p_top3": 0.2198
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "FOUGERES",
+   "heure": "13:58",
+   "distance": 2100,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "NOCE ROYALE",
+    "2": "NEPTUNE D'AVE",
+    "3": "NUIT MYSTIC",
+    "4": "NASHVILLE BLUE",
+    "5": "NATHALINA D'ARGENT",
+    "6": "NUANCE CASTELETS",
+    "7": "NEW YORK CITY",
+    "8": "NAHIA DIBAH",
+    "9": "NALA FAB",
+    "10": "NEW FAIRY",
+    "11": "NEUILLY",
+    "12": "NACHYMA BERRY",
+    "13": "NELLY DE CLARAFLOR"
+   },
+   "arrivee": [],
+   "ordre": [
+    5,
+    8,
+    9,
+    2,
+    1
+   ],
+   "top": [
+    {
+     "numero": 5,
+     "nom": "NATHALINA D'ARGENT",
+     "note": 76,
+     "p_victoire": 0.2181,
+     "p_top3": 0.5484
+    },
+    {
+     "numero": 8,
+     "nom": "NAHIA DIBAH",
+     "note": 62,
+     "p_victoire": 0.1091,
+     "p_top3": 0.3342
+    },
+    {
+     "numero": 9,
+     "nom": "NALA FAB",
+     "note": 58,
+     "p_victoire": 0.0944,
+     "p_top3": 0.2858
+    },
+    {
+     "numero": 2,
+     "nom": "NEPTUNE D'AVE",
+     "note": 56,
+     "p_victoire": 0.0853,
+     "p_top3": 0.266
+    },
+    {
+     "numero": 1,
+     "nom": "NOCE ROYALE",
+     "note": 56,
+     "p_victoire": 0.0873,
+     "p_top3": 0.2659
+    },
+    {
+     "numero": 4,
+     "nom": "NASHVILLE BLUE",
+     "note": 53,
+     "p_victoire": 0.0743,
+     "p_top3": 0.231
+    },
+    {
+     "numero": 10,
+     "nom": "NEW FAIRY",
+     "note": 52,
+     "p_victoire": 0.0702,
+     "p_top3": 0.2238
+    },
+    {
+     "numero": 6,
+     "nom": "NUANCE CASTELETS",
+     "note": 49,
+     "p_victoire": 0.0629,
+     "p_top3": 0.1984
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "LIMERMONT",
+   "heure": "14:33",
+   "distance": 2175,
+   "discipline": "Monté",
+   "statut": "before",
+   "partants": 9,
+   "noms": {
+    "1": "GREENDAY I.T.",
+    "2": "MAORI NUEVO",
+    "3": "MADAME CHENU",
+    "4": "MEMPHIS ELLIS",
+    "5": "MAGNOLIADARCHE",
+    "6": "MISSY DE JIEL",
+    "7": "MARIO DE LA VALLEE",
+    "8": "MAINTENANTOUJAMAIS",
+    "9": "MARINELLA VRIE"
+   },
+   "arrivee": [],
+   "ordre": [
+    8,
+    2,
+    1,
+    4,
+    6
+   ],
+   "top": [
+    {
+     "numero": 8,
+     "nom": "MAINTENANTOUJAMAIS",
+     "note": 58,
+     "p_victoire": 0.1855,
+     "p_top3": 0.5001
+    },
+    {
+     "numero": 2,
+     "nom": "MAORI NUEVO",
+     "note": 52,
+     "p_victoire": 0.1341,
+     "p_top3": 0.4031
+    },
+    {
+     "numero": 1,
+     "nom": "GREENDAY I.T.",
+     "note": 51,
+     "p_victoire": 0.1354,
+     "p_top3": 0.3987
+    },
+    {
+     "numero": 4,
+     "nom": "MEMPHIS ELLIS",
+     "note": 47,
+     "p_victoire": 0.1143,
+     "p_top3": 0.3479
+    },
+    {
+     "numero": 6,
+     "nom": "MISSY DE JIEL",
+     "note": 46,
+     "p_victoire": 0.1045,
+     "p_top3": 0.3216
+    },
+    {
+     "numero": 7,
+     "nom": "MARIO DE LA VALLEE",
+     "note": 45,
+     "p_victoire": 0.1046,
+     "p_top3": 0.3185
+    },
+    {
+     "numero": 9,
+     "nom": "MARINELLA VRIE",
+     "note": 45,
+     "p_victoire": 0.1013,
+     "p_top3": 0.3114
+    },
+    {
+     "numero": 3,
+     "nom": "MADAME CHENU",
+     "note": 37,
+     "p_victoire": 0.0714,
+     "p_top3": 0.2333
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "NOZAY",
+   "heure": "15:15",
+   "distance": 2700,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 18,
+   "noms": {
+    "1": "HOKITOLOVE",
+    "2": "ORLANDO YOUNG",
+    "3": "ISEA DU QUENNE",
+    "4": "ZENATO",
+    "5": "ISSI TOP",
+    "6": "IDEAL MOSSA",
+    "7": "HOPE YOU CAN",
+    "8": "ITALICA",
+    "9": "HORSERIS",
+    "10": "INDY DE MAI",
+    "11": "ROSSI GARLINE",
+    "12": "IDEFIX DHELPA",
+    "13": "ADAMO DIPA",
+    "14": "HELALI DE MONTCEAU",
+    "15": "IMPERATUR AM",
+    "16": "INSTINCTIF",
+    "17": "ISOLEE DU BOUILLON",
+    "18": "IN LOVE D'ECAJEUL"
+   },
+   "arrivee": [],
+   "ordre": [
+    15,
+    18,
+    10,
+    8,
+    2
+   ],
+   "top": [
+    {
+     "numero": 15,
+     "nom": "IMPERATUR AM",
+     "note": 64,
+     "p_victoire": 0.1424,
+     "p_top3": 0.3912
+    },
+    {
+     "numero": 18,
+     "nom": "IN LOVE D'ECAJEUL",
+     "note": 57,
+     "p_victoire": 0.0997,
+     "p_top3": 0.2884
+    },
+    {
+     "numero": 10,
+     "nom": "INDY DE MAI",
+     "note": 55,
+     "p_victoire": 0.0942,
+     "p_top3": 0.2729
+    },
+    {
+     "numero": 8,
+     "nom": "ITALICA",
+     "note": 47,
+     "p_victoire": 0.0632,
+     "p_top3": 0.191
+    },
+    {
+     "numero": 2,
+     "nom": "ORLANDO YOUNG",
+     "note": 46,
+     "p_victoire": 0.059,
+     "p_top3": 0.1791
+    },
+    {
+     "numero": 5,
+     "nom": "ISSI TOP",
+     "note": 45,
+     "p_victoire": 0.0579,
+     "p_top3": 0.1784
+    },
+    {
+     "numero": 4,
+     "nom": "ZENATO",
+     "note": 43,
+     "p_victoire": 0.0525,
+     "p_top3": 0.1607
+    },
+    {
+     "numero": 3,
+     "nom": "ISEA DU QUENNE",
+     "note": 42,
+     "p_victoire": 0.049,
+     "p_top3": 0.1507
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "TENCE",
+   "heure": "15:51",
+   "distance": 2700,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 15,
+   "noms": {
+    "1": "MASTERS DUNDERBEDA",
+    "2": "JOELYNN",
+    "3": "FOTOFINISH GIOVI",
+    "4": "FUNNY GIRL (ITY)",
+    "5": "FEDORA KEY COL",
+    "6": "FAHARAJAH ONE",
+    "7": "OFFICIAL SOX",
+    "8": "LAREDO BAY",
+    "9": "LOUNA DU LOCHEUR",
+    "10": "LOU DU DONJON",
+    "11": "LIBERTINE DJOB",
+    "12": "LOUISA D'ATOUT",
+    "13": "FLORIDA BI",
+    "14": "LITTLE STAR FLEURY",
+    "15": "LOUVE DE DAIDOU"
+   },
+   "arrivee": [],
+   "ordre": [
+    13,
+    6,
+    7,
+    5,
+    1
+   ],
+   "top": [
+    {
+     "numero": 13,
+     "nom": "FLORIDA BI",
+     "note": 62,
+     "p_victoire": 0.1372,
+     "p_top3": 0.3779
+    },
+    {
+     "numero": 6,
+     "nom": "FAHARAJAH ONE",
+     "note": 55,
+     "p_victoire": 0.0958,
+     "p_top3": 0.2751
+    },
+    {
+     "numero": 7,
+     "nom": "OFFICIAL SOX",
+     "note": 54,
+     "p_victoire": 0.0897,
+     "p_top3": 0.2698
+    },
+    {
+     "numero": 5,
+     "nom": "FEDORA KEY COL",
+     "note": 49,
+     "p_victoire": 0.0754,
+     "p_top3": 0.2268
+    },
+    {
+     "numero": 1,
+     "nom": "MASTERS DUNDERBEDA",
+     "note": 48,
+     "p_victoire": 0.0678,
+     "p_top3": 0.2082
+    },
+    {
+     "numero": 11,
+     "nom": "LIBERTINE DJOB",
+     "note": 48,
+     "p_victoire": 0.0688,
+     "p_top3": 0.2072
+    },
+    {
+     "numero": 9,
+     "nom": "LOUNA DU LOCHEUR",
+     "note": 47,
+     "p_victoire": 0.0673,
+     "p_top3": 0.2011
+    },
+    {
+     "numero": 15,
+     "nom": "LOUVE DE DAIDOU",
+     "note": 46,
+     "p_victoire": 0.0634,
+     "p_top3": 0.1906
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "YVONNICK BODIN",
+   "heure": "16:27",
+   "distance": 2700,
+   "discipline": "Monté",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "JEZABELLE BIE",
+    "2": "KATCHINA FOR CLARA",
+    "3": "JOKER DE FROULAY",
+    "4": "JANE AIMEE",
+    "5": "IMPERATOR D'ELA",
+    "6": "ILTON ROYAL",
+    "7": "JUPITER DE PLAY",
+    "8": "JONGLEUSE DE LUNE",
+    "9": "JE REVE DU BOIS",
+    "10": "GO OR NOT",
+    "11": "HEDEN CRUZ",
+    "12": "GRANIT MESLOIS",
+    "13": "HIDALGO DES NOES",
+    "14": "KELLY DE BANVILLE"
+   },
+   "arrivee": [],
+   "ordre": [
+    3,
+    2,
+    4,
+    7,
+    14
+   ],
+   "top": [
+    {
+     "numero": 3,
+     "nom": "JOKER DE FROULAY",
+     "note": 59,
+     "p_victoire": 0.1598,
+     "p_top3": 0.4274
+    },
+    {
+     "numero": 2,
+     "nom": "KATCHINA FOR CLARA",
+     "note": 54,
+     "p_victoire": 0.1227,
+     "p_top3": 0.3574
+    },
+    {
+     "numero": 4,
+     "nom": "JANE AIMEE",
+     "note": 47,
+     "p_victoire": 0.092,
+     "p_top3": 0.272
+    },
+    {
+     "numero": 7,
+     "nom": "JUPITER DE PLAY",
+     "note": 47,
+     "p_victoire": 0.0874,
+     "p_top3": 0.268
+    },
+    {
+     "numero": 14,
+     "nom": "KELLY DE BANVILLE",
+     "note": 46,
+     "p_victoire": 0.0863,
+     "p_top3": 0.2575
+    },
+    {
+     "numero": 11,
+     "nom": "HEDEN CRUZ",
+     "note": 41,
+     "p_victoire": 0.0672,
+     "p_top3": 0.2037
+    },
+    {
+     "numero": 5,
+     "nom": "IMPERATOR D'ELA",
+     "note": 40,
+     "p_victoire": 0.0628,
+     "p_top3": 0.1943
+    },
+    {
+     "numero": 8,
+     "nom": "JONGLEUSE DE LUNE",
+     "note": 36,
+     "p_victoire": 0.0551,
+     "p_top3": 0.1746
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 7,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "CHATEAUPONSAC",
+   "heure": "17:03",
+   "distance": 2100,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "KISS ME DE MADKER",
+    "2": "KRONA VIKING",
+    "3": "KARA DE PIERREPONT",
+    "4": "KELLISIA GIRL",
+    "5": "KAROLENE D'ETANG",
+    "6": "KALAMITY DE CHENU",
+    "7": "KATE DU RIL",
+    "8": "KATINKA COTON",
+    "9": "KELOMA DREAM",
+    "10": "KATYLAND",
+    "11": "KOTKITA GIRL",
+    "12": "KATELINE DE BRY",
+    "13": "KAMTCHATKA",
+    "14": "KELOWA STARDUST"
+   },
+   "arrivee": [],
+   "ordre": [
+    7,
+    10,
+    2,
+    3,
+    1
+   ],
+   "top": [
+    {
+     "numero": 7,
+     "nom": "KATE DU RIL",
+     "note": 53,
+     "p_victoire": 0.1021,
+     "p_top3": 0.2969
+    },
+    {
+     "numero": 10,
+     "nom": "KATYLAND",
+     "note": 52,
+     "p_victoire": 0.0999,
+     "p_top3": 0.2854
+    },
+    {
+     "numero": 2,
+     "nom": "KRONA VIKING",
+     "note": 51,
+     "p_victoire": 0.0935,
+     "p_top3": 0.2737
+    },
+    {
+     "numero": 3,
+     "nom": "KARA DE PIERREPONT",
+     "note": 51,
+     "p_victoire": 0.0936,
+     "p_top3": 0.2801
+    },
+    {
+     "numero": 1,
+     "nom": "KISS ME DE MADKER",
+     "note": 49,
+     "p_victoire": 0.0832,
+     "p_top3": 0.2478
+    },
+    {
+     "numero": 9,
+     "nom": "KELOMA DREAM",
+     "note": 47,
+     "p_victoire": 0.0785,
+     "p_top3": 0.2338
+    },
+    {
+     "numero": 12,
+     "nom": "KATELINE DE BRY",
+     "note": 44,
+     "p_victoire": 0.0687,
+     "p_top3": 0.2052
+    },
+    {
+     "numero": 4,
+     "nom": "KELLISIA GIRL",
+     "note": 44,
+     "p_victoire": 0.0644,
+     "p_top3": 0.1974
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 8,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "BAR-LE-DUC",
+   "heure": "17:39",
+   "distance": 2850,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 10,
+   "noms": {
+    "1": "HUMANITY PELLINI",
+    "2": "LAREDO BOKO",
+    "3": "LORD DELO",
+    "4": "EDIBEAR",
+    "5": "LAROZE DU GERS",
+    "6": "KELLE BEAUTE",
+    "7": "LUCIANO MENUET",
+    "8": "L'ECRIN D'OR",
+    "9": "IBISCUS MAN",
+    "10": "IDEAL DU ROCHER"
+   },
+   "arrivee": [],
+   "ordre": [
+    5,
+    1,
+    9,
+    10,
+    3
+   ],
+   "top": [
+    {
+     "numero": 5,
+     "nom": "LAROZE DU GERS",
+     "note": 62,
+     "p_victoire": 0.1915,
+     "p_top3": 0.5118
+    },
+    {
+     "numero": 1,
+     "nom": "HUMANITY PELLINI",
+     "note": 59,
+     "p_victoire": 0.1638,
+     "p_top3": 0.4689
+    },
+    {
+     "numero": 9,
+     "nom": "IBISCUS MAN",
+     "note": 53,
+     "p_victoire": 0.1265,
+     "p_top3": 0.3731
+    },
+    {
+     "numero": 10,
+     "nom": "IDEAL DU ROCHER",
+     "note": 49,
+     "p_victoire": 0.1044,
+     "p_top3": 0.3222
+    },
+    {
+     "numero": 3,
+     "nom": "LORD DELO",
+     "note": 47,
+     "p_victoire": 0.0968,
+     "p_top3": 0.2997
+    },
+    {
+     "numero": 8,
+     "nom": "L'ECRIN D'OR",
+     "note": 43,
+     "p_victoire": 0.0832,
+     "p_top3": 0.2578
+    },
+    {
+     "numero": 4,
+     "nom": "EDIBEAR",
+     "note": 40,
+     "p_victoire": 0.0679,
+     "p_top3": 0.2202
+    },
+    {
+     "numero": 6,
+     "nom": "KELLE BEAUTE",
+     "note": 39,
+     "p_victoire": 0.0698,
+     "p_top3": 0.2203
+    }
+   ]
+  },
+  {
+   "r": 1,
+   "c": 9,
+   "hippodrome": "PARIS-VINCENNES",
+   "libelle": "TOURAINE",
+   "heure": "18:15",
+   "distance": 2700,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 17,
+   "noms": {
+    "2": "GOLD (ITY)",
+    "3": "ORLANDO PALADINO",
+    "4": "SECRET VENUS",
+    "5": "IDLE SEABROOK",
+    "6": "GIFT GIO",
+    "7": "MYKONOS",
+    "8": "MYAGO CAYENNAIS",
+    "9": "MIGHTY DREAM",
+    "10": "MAMBO DRY",
+    "11": "GOELICHER ST",
+    "12": "MISTER SMARTFACE",
+    "13": "MON PRESTIGE NEMO",
+    "14": "MALABAR MAGO",
+    "15": "MAVERICK (SWE)",
+    "16": "PAPILLON BOKO",
+    "17": "MAGELLANO SUN",
+    "18": "MOZART SAUTONNE"
+   },
+   "arrivee": [],
+   "ordre": [
+    4,
+    13,
+    16,
+    3,
+    8
+   ],
+   "top": [
+    {
+     "numero": 4,
+     "nom": "SECRET VENUS",
+     "note": 71,
+     "p_victoire": 0.147,
+     "p_top3": 0.3948
+    },
+    {
+     "numero": 13,
+     "nom": "MON PRESTIGE NEMO",
+     "note": 60,
+     "p_victoire": 0.0862,
+     "p_top3": 0.2521
+    },
+    {
+     "numero": 16,
+     "nom": "PAPILLON BOKO",
+     "note": 57,
+     "p_victoire": 0.0767,
+     "p_top3": 0.2319
+    },
+    {
+     "numero": 3,
+     "nom": "ORLANDO PALADINO",
+     "note": 55,
+     "p_victoire": 0.0722,
+     "p_top3": 0.2172
+    },
+    {
+     "numero": 8,
+     "nom": "MYAGO CAYENNAIS",
+     "note": 55,
+     "p_victoire": 0.0677,
+     "p_top3": 0.2066
+    },
+    {
+     "numero": 7,
+     "nom": "MYKONOS",
+     "note": 54,
+     "p_victoire": 0.0665,
+     "p_top3": 0.203
+    },
+    {
+     "numero": 2,
+     "nom": "GOLD (ITY)",
+     "note": 53,
+     "p_victoire": 0.063,
+     "p_top3": 0.1876
+    },
+    {
+     "numero": 15,
+     "nom": "MAVERICK (SWE)",
+     "note": 52,
+     "p_victoire": 0.0611,
+     "p_top3": 0.1835
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "hippodrome": "SON PARDO",
+   "libelle": "PREMI CESAR DE SAINT POL ESPAGNE",
+   "heure": "10:39",
+   "distance": 2650,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 6,
+   "noms": {
+    "1": "ILLENC DES BOSC",
+    "2": "FALCON D'ESPACE",
+    "3": "GAMIN DE MAHEY",
+    "4": "FOUDRE DAIRPET",
+    "5": "GREEN DE LARRE",
+    "6": "KAN DURAN"
+   },
+   "arrivee": [],
+   "ordre": [
+    3,
+    5,
+    6,
+    4,
+    1
+   ],
+   "top": [
+    {
+     "numero": 3,
+     "nom": "GAMIN DE MAHEY",
+     "note": 56,
+     "p_victoire": 0.2347,
+     "p_top3": 0.6342
+    },
+    {
+     "numero": 5,
+     "nom": "GREEN DE LARRE",
+     "note": 55,
+     "p_victoire": 0.2195,
+     "p_top3": 0.62
+    },
+    {
+     "numero": 6,
+     "nom": "KAN DURAN",
+     "note": 51,
+     "p_victoire": 0.1883,
+     "p_top3": 0.565
+    },
+    {
+     "numero": 4,
+     "nom": "FOUDRE DAIRPET",
+     "note": 44,
+     "p_victoire": 0.1335,
+     "p_top3": 0.4288
+    },
+    {
+     "numero": 1,
+     "nom": "ILLENC DES BOSC",
+     "note": 40,
+     "p_victoire": 0.1137,
+     "p_top3": 0.373
+    },
+    {
+     "numero": 2,
+     "nom": "FALCON D'ESPACE",
+     "note": 40,
+     "p_victoire": 0.1104,
+     "p_top3": 0.379
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "hippodrome": "SON PARDO",
+   "libelle": "PREMI CHATEAUBRIANT ESPAGNE",
+   "heure": "11:11",
+   "distance": 2650,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 8,
+   "noms": {
+    "1": "JACK FOULONIERE",
+    "2": "HIT MONEY",
+    "3": "INSTINCT DE VETRE",
+    "4": "JAFAR DE FAEL",
+    "5": "HENAO DE VICTHI",
+    "6": "INDIGO JULRY",
+    "7": "KULTA",
+    "8": "JEROMINUS TURGOT"
+   },
+   "arrivee": [],
+   "ordre": [
+    1,
+    5,
+    8,
+    7,
+    3
+   ],
+   "top": [
+    {
+     "numero": 1,
+     "nom": "JACK FOULONIERE",
+     "note": 56,
+     "p_victoire": 0.2117,
+     "p_top3": 0.5651
+    },
+    {
+     "numero": 5,
+     "nom": "HENAO DE VICTHI",
+     "note": 52,
+     "p_victoire": 0.1734,
+     "p_top3": 0.502
+    },
+    {
+     "numero": 8,
+     "nom": "JEROMINUS TURGOT",
+     "note": 48,
+     "p_victoire": 0.1434,
+     "p_top3": 0.4388
+    },
+    {
+     "numero": 7,
+     "nom": "KULTA",
+     "note": 47,
+     "p_victoire": 0.1369,
+     "p_top3": 0.4115
+    },
+    {
+     "numero": 3,
+     "nom": "INSTINCT DE VETRE",
+     "note": 45,
+     "p_victoire": 0.1275,
+     "p_top3": 0.3913
+    },
+    {
+     "numero": 2,
+     "nom": "HIT MONEY",
+     "note": 32,
+     "p_victoire": 0.0707,
+     "p_top3": 0.2308
+    },
+    {
+     "numero": 4,
+     "nom": "JAFAR DE FAEL",
+     "note": 32,
+     "p_victoire": 0.0707,
+     "p_top3": 0.2349
+    },
+    {
+     "numero": 6,
+     "nom": "INDIGO JULRY",
+     "note": 32,
+     "p_victoire": 0.0655,
+     "p_top3": 0.2255
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "hippodrome": "SON PARDO",
+   "libelle": "PREMI QUINTA ESPAGNE",
+   "heure": "11:43",
+   "distance": 2150,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "NOURS D'AMOUR",
+    "2": "NINA DE CRU",
+    "3": "NINFA DE NIT",
+    "4": "NESPLA HALL",
+    "5": "NO HO SABEM",
+    "6": "LEONESA POWER",
+    "7": "L'ENAMORA VIC",
+    "8": "NICO ATAC",
+    "9": "NORAI",
+    "10": "NURANUS LOVER",
+    "11": "MISS VADO",
+    "12": "MAXIMO ABAT",
+    "13": "MILORD COKTAIL GS"
+   },
+   "arrivee": [],
+   "ordre": [
+    10,
+    9,
+    5,
+    2,
+    13
+   ],
+   "top": [
+    {
+     "numero": 10,
+     "nom": "NURANUS LOVER",
+     "note": 55,
+     "p_victoire": 0.1513,
+     "p_top3": 0.4091
+    },
+    {
+     "numero": 9,
+     "nom": "NORAI",
+     "note": 46,
+     "p_victoire": 0.1003,
+     "p_top3": 0.2955
+    },
+    {
+     "numero": 5,
+     "nom": "NO HO SABEM",
+     "note": 46,
+     "p_victoire": 0.0958,
+     "p_top3": 0.2899
+    },
+    {
+     "numero": 2,
+     "nom": "NINA DE CRU",
+     "note": 42,
+     "p_victoire": 0.0839,
+     "p_top3": 0.252
+    },
+    {
+     "numero": 13,
+     "nom": "MILORD COKTAIL GS",
+     "note": 42,
+     "p_victoire": 0.0795,
+     "p_top3": 0.2455
+    },
+    {
+     "numero": 12,
+     "nom": "MAXIMO ABAT",
+     "note": 39,
+     "p_victoire": 0.0738,
+     "p_top3": 0.219
+    },
+    {
+     "numero": 8,
+     "nom": "NICO ATAC",
+     "note": 38,
+     "p_victoire": 0.0679,
+     "p_top3": 0.2051
+    },
+    {
+     "numero": 4,
+     "nom": "NESPLA HALL",
+     "note": 37,
+     "p_victoire": 0.0659,
+     "p_top3": 0.2064
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "hippodrome": "SON PARDO",
+   "libelle": "PREMI HEIDI WEST ESPAGNE",
+   "heure": "12:15",
+   "distance": 2650,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 11,
+   "noms": {
+    "1": "NOMURITA",
+    "2": "NIALA DURAN",
+    "3": "NICK D'ALICANTI",
+    "4": "LODYSEAS",
+    "5": "MARCTIC VIC",
+    "6": "LUCKY DES LLORER",
+    "7": "MARTA DES NELLS",
+    "8": "ILLA DE FLO",
+    "9": "LLUNA DE NIT",
+    "10": "MAGGIE DURAN",
+    "11": "NUVOL KINTON"
+   },
+   "arrivee": [],
+   "ordre": [
+    3,
+    7,
+    5,
+    6,
+    11
+   ],
+   "top": [
+    {
+     "numero": 3,
+     "nom": "NICK D'ALICANTI",
+     "note": 75,
+     "p_victoire": 0.3064,
+     "p_top3": 0.6982
+    },
+    {
+     "numero": 7,
+     "nom": "MARTA DES NELLS",
+     "note": 52,
+     "p_victoire": 0.105,
+     "p_top3": 0.3389
+    },
+    {
+     "numero": 5,
+     "nom": "MARCTIC VIC",
+     "note": 51,
+     "p_victoire": 0.0999,
+     "p_top3": 0.3246
+    },
+    {
+     "numero": 6,
+     "nom": "LUCKY DES LLORER",
+     "note": 47,
+     "p_victoire": 0.0881,
+     "p_top3": 0.2853
+    },
+    {
+     "numero": 11,
+     "nom": "NUVOL KINTON",
+     "note": 45,
+     "p_victoire": 0.0758,
+     "p_top3": 0.2494
+    },
+    {
+     "numero": 2,
+     "nom": "NIALA DURAN",
+     "note": 45,
+     "p_victoire": 0.078,
+     "p_top3": 0.2552
+    },
+    {
+     "numero": 4,
+     "nom": "LODYSEAS",
+     "note": 38,
+     "p_victoire": 0.0549,
+     "p_top3": 0.1861
+    },
+    {
+     "numero": 8,
+     "nom": "ILLA DE FLO",
+     "note": 37,
+     "p_victoire": 0.0539,
+     "p_top3": 0.18
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "hippodrome": "SON PARDO",
+   "libelle": "PREMI ASTRO MORA ESPAGNE",
+   "heure": "12:47",
+   "distance": 2650,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 16,
+   "noms": {
+    "1": "NEW BOMBER MAR",
+    "2": "JOSSELINE",
+    "3": "MUSSOLINI ABAT",
+    "4": "NUAMBBA",
+    "5": "LUCANA D'ESCAFI",
+    "6": "MOONLIGHT GOM",
+    "7": "NUREDDUNA DES BOSC",
+    "8": "MAHARANI VX",
+    "9": "NEU DE LADIL",
+    "10": "MOET DE FONT",
+    "11": "MOLINERA D'HEROINA",
+    "12": "LIORNA",
+    "13": "JOLI OS",
+    "14": "MELOS DE LLEVANT",
+    "15": "LOVE TWIST",
+    "16": "MON AMI"
+   },
+   "arrivee": [],
+   "ordre": [
+    4,
+    11,
+    6,
+    16,
+    3
+   ],
+   "top": [
+    {
+     "numero": 4,
+     "nom": "NUAMBBA",
+     "note": 64,
+     "p_victoire": 0.13,
+     "p_top3": 0.3624
+    },
+    {
+     "numero": 11,
+     "nom": "MOLINERA D'HEROINA",
+     "note": 60,
+     "p_victoire": 0.1077,
+     "p_top3": 0.3047
+    },
+    {
+     "numero": 6,
+     "nom": "MOONLIGHT GOM",
+     "note": 55,
+     "p_victoire": 0.0808,
+     "p_top3": 0.2443
+    },
+    {
+     "numero": 16,
+     "nom": "MON AMI",
+     "note": 53,
+     "p_victoire": 0.0789,
+     "p_top3": 0.2371
+    },
+    {
+     "numero": 3,
+     "nom": "MUSSOLINI ABAT",
+     "note": 52,
+     "p_victoire": 0.0725,
+     "p_top3": 0.2195
+    },
+    {
+     "numero": 5,
+     "nom": "LUCANA D'ESCAFI",
+     "note": 52,
+     "p_victoire": 0.0733,
+     "p_top3": 0.2172
+    },
+    {
+     "numero": 7,
+     "nom": "NUREDDUNA DES BOSC",
+     "note": 51,
+     "p_victoire": 0.0701,
+     "p_top3": 0.2103
+    },
+    {
+     "numero": 10,
+     "nom": "MOET DE FONT",
+     "note": 50,
+     "p_victoire": 0.0663,
+     "p_top3": 0.2003
+    }
+   ]
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "hippodrome": "SON PARDO",
+   "libelle": "PREMI PERFIL ESPAGNE",
+   "heure": "13:15",
+   "distance": 2150,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "OH AR MAR",
+    "2": "ONE LA ISLA",
+    "3": "OH LA LA",
+    "4": "OLINDA DE FONT",
+    "5": "OR DE LADIL",
+    "6": "OHQUINA BRANCH",
+    "7": "ORNELA DE IVAN",
+    "8": "O'CONNELL",
+    "9": "ONYX SC",
+    "10": "OLIMPIA RAPIDE",
+    "11": "OCEAN'S WHO",
+    "12": "OPAYASO CN",
+    "13": "OLEADA MAR"
+   },
+   "arrivee": [],
+   "ordre": [
+    11,
+    13,
+    8,
+    12,
+    1
+   ],
+   "top": [
+    {
+     "numero": 11,
+     "nom": "OCEAN'S WHO",
+     "note": 59,
+     "p_victoire": 0.1511,
+     "p_top3": 0.4093
+    },
+    {
+     "numero": 13,
+     "nom": "OLEADA MAR",
+     "note": 53,
+     "p_victoire": 0.1095,
+     "p_top3": 0.3215
+    },
+    {
+     "numero": 8,
+     "nom": "O'CONNELL",
+     "note": 48,
+     "p_victoire": 0.0868,
+     "p_top3": 0.2637
+    },
+    {
+     "numero": 12,
+     "nom": "OPAYASO CN",
+     "note": 46,
+     "p_victoire": 0.0818,
+     "p_top3": 0.247
+    },
+    {
+     "numero": 1,
+     "nom": "OH AR MAR",
+     "note": 44,
+     "p_victoire": 0.0727,
+     "p_top3": 0.2221
+    },
+    {
+     "numero": 2,
+     "nom": "ONE LA ISLA",
+     "note": 44,
+     "p_victoire": 0.0736,
+     "p_top3": 0.2207
+    },
+    {
+     "numero": 3,
+     "nom": "OH LA LA",
+     "note": 44,
+     "p_victoire": 0.0722,
+     "p_top3": 0.221
+    },
+    {
+     "numero": 4,
+     "nom": "OLINDA DE FONT",
+     "note": 44,
+     "p_victoire": 0.0734,
+     "p_top3": 0.2261
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "NOUVEL AN",
+   "heure": "10:55",
+   "distance": 2825,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "JALOUSY DU RABUTIN",
+    "2": "KENNEDY TOUCH",
+    "3": "KILL THE BLUES",
+    "4": "JOSS D'ATTAQUE",
+    "5": "JUMP WITH ME",
+    "6": "ICK DU VIVIER",
+    "7": "JAGUAR DE MONE",
+    "8": "JABALLA",
+    "9": "JACOMO DANICA",
+    "10": "JAIN DE JANVILLE",
+    "11": "ISCO DE CORDAY",
+    "12": "HIGOUEN",
+    "13": "JOYAU DU GRESSY",
+    "14": "GINO DOLUCIO"
+   },
+   "arrivee": [],
+   "ordre": [
+    8,
+    3,
+    2,
+    5,
+    10
+   ],
+   "top": [
+    {
+     "numero": 8,
+     "nom": "JABALLA",
+     "note": 57,
+     "p_victoire": 0.1616,
+     "p_top3": 0.4296
+    },
+    {
+     "numero": 3,
+     "nom": "KILL THE BLUES",
+     "note": 46,
+     "p_victoire": 0.0942,
+     "p_top3": 0.2828
+    },
+    {
+     "numero": 2,
+     "nom": "KENNEDY TOUCH",
+     "note": 46,
+     "p_victoire": 0.0922,
+     "p_top3": 0.2764
+    },
+    {
+     "numero": 5,
+     "nom": "JUMP WITH ME",
+     "note": 42,
+     "p_victoire": 0.0783,
+     "p_top3": 0.2371
+    },
+    {
+     "numero": 10,
+     "nom": "JAIN DE JANVILLE",
+     "note": 39,
+     "p_victoire": 0.0692,
+     "p_top3": 0.2088
+    },
+    {
+     "numero": 11,
+     "nom": "ISCO DE CORDAY",
+     "note": 38,
+     "p_victoire": 0.0672,
+     "p_top3": 0.2027
+    },
+    {
+     "numero": 6,
+     "nom": "ICK DU VIVIER",
+     "note": 38,
+     "p_victoire": 0.0634,
+     "p_top3": 0.1971
+    },
+    {
+     "numero": 13,
+     "nom": "JOYAU DU GRESSY",
+     "note": 37,
+     "p_victoire": 0.0635,
+     "p_top3": 0.1953
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "FACE TIME BOURBON",
+   "heure": "11:27",
+   "distance": 2825,
+   "discipline": "Monté",
+   "statut": "before",
+   "partants": 15,
+   "noms": {
+    "1": "NEW ORLEANS",
+    "2": "NOTRE COSSE",
+    "3": "NAOMI SNOB",
+    "4": "NEBULEUSE DARLING",
+    "5": "NELSON QUICK",
+    "6": "NEPAL DES COTEAUX",
+    "7": "NORA ANGEL",
+    "8": "NARCISO D'EVA",
+    "9": "NANOU VISTA",
+    "10": "NYMPHE BLUE",
+    "11": "NELYRIA NEMO",
+    "12": "NOLDWIN DE GUEZ",
+    "13": "NOUMEA DE TILLARD",
+    "14": "NANA MIL",
+    "15": "NAGOYA DES MONGES"
+   },
+   "arrivee": [],
+   "ordre": [
+    13,
+    11,
+    4,
+    5,
+    6
+   ],
+   "top": [
+    {
+     "numero": 13,
+     "nom": "NOUMEA DE TILLARD",
+     "note": 51,
+     "p_victoire": 0.1134,
+     "p_top3": 0.3225
+    },
+    {
+     "numero": 11,
+     "nom": "NELYRIA NEMO",
+     "note": 45,
+     "p_victoire": 0.0853,
+     "p_top3": 0.2442
+    },
+    {
+     "numero": 4,
+     "nom": "NEBULEUSE DARLING",
+     "note": 41,
+     "p_victoire": 0.0682,
+     "p_top3": 0.2066
+    },
+    {
+     "numero": 5,
+     "nom": "NELSON QUICK",
+     "note": 41,
+     "p_victoire": 0.0665,
+     "p_top3": 0.2061
+    },
+    {
+     "numero": 6,
+     "nom": "NEPAL DES COTEAUX",
+     "note": 41,
+     "p_victoire": 0.072,
+     "p_top3": 0.2126
+    },
+    {
+     "numero": 14,
+     "nom": "NANA MIL",
+     "note": 40,
+     "p_victoire": 0.0644,
+     "p_top3": 0.1966
+    },
+    {
+     "numero": 1,
+     "nom": "NEW ORLEANS",
+     "note": 39,
+     "p_victoire": 0.0658,
+     "p_top3": 0.1974
+    },
+    {
+     "numero": 2,
+     "nom": "NOTRE COSSE",
+     "note": 39,
+     "p_victoire": 0.0662,
+     "p_top3": 0.1967
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "OURASI",
+   "heure": "11:59",
+   "distance": 2825,
+   "discipline": "Monté",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "MIA SAINT BAR",
+    "2": "MY WAY LEBEL",
+    "3": "MYSTIC FISH",
+    "4": "MELODIE DES ARCS",
+    "5": "MAKITA D'OCCAGNES",
+    "6": "MADONETTE",
+    "7": "MERAPI",
+    "8": "MANIFESTO",
+    "9": "MAKAO DAIRPET",
+    "10": "MISTER COMMANDERIE",
+    "11": "MUSICA D'OMBLAIS",
+    "12": "MIRAMAR",
+    "13": "MISS LUDOISE"
+   },
+   "arrivee": [],
+   "ordre": [
+    10,
+    5,
+    12,
+    11,
+    2
+   ],
+   "top": [
+    {
+     "numero": 10,
+     "nom": "MISTER COMMANDERIE",
+     "note": 53,
+     "p_victoire": 0.1343,
+     "p_top3": 0.376
+    },
+    {
+     "numero": 5,
+     "nom": "MAKITA D'OCCAGNES",
+     "note": 51,
+     "p_victoire": 0.1179,
+     "p_top3": 0.3356
+    },
+    {
+     "numero": 12,
+     "nom": "MIRAMAR",
+     "note": 49,
+     "p_victoire": 0.1056,
+     "p_top3": 0.3129
+    },
+    {
+     "numero": 11,
+     "nom": "MUSICA D'OMBLAIS",
+     "note": 47,
+     "p_victoire": 0.099,
+     "p_top3": 0.2935
+    },
+    {
+     "numero": 2,
+     "nom": "MY WAY LEBEL",
+     "note": 42,
+     "p_victoire": 0.0779,
+     "p_top3": 0.236
+    },
+    {
+     "numero": 3,
+     "nom": "MYSTIC FISH",
+     "note": 39,
+     "p_victoire": 0.0673,
+     "p_top3": 0.2044
+    },
+    {
+     "numero": 9,
+     "nom": "MAKAO DAIRPET",
+     "note": 38,
+     "p_victoire": 0.064,
+     "p_top3": 0.1951
+    },
+    {
+     "numero": 6,
+     "nom": "MADONETTE",
+     "note": 38,
+     "p_victoire": 0.0639,
+     "p_top3": 0.2025
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "PMU +",
+   "heure": "12:31",
+   "distance": 2825,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "OCTOPUSSY WIND",
+    "2": "ODAWARA TUILERIE",
+    "3": "OKAY DANICA",
+    "4": "OLYMPIQUE ATHLETE",
+    "5": "OMAHA ANGOT",
+    "6": "OSCAR NIGHT",
+    "7": "OTHER DREAM",
+    "8": "ORYZA DE FELLIERE",
+    "9": "OPALE DELKARLITO",
+    "10": "ODACE DESBOIS",
+    "11": "ORCHESTRA HEMCASH",
+    "12": "ORCHESTRA DI PAO",
+    "13": "ORYZA",
+    "14": "ONE TEJY"
+   },
+   "arrivee": [],
+   "ordre": [
+    14,
+    13,
+    1,
+    2,
+    3
+   ],
+   "top": [
+    {
+     "numero": 14,
+     "nom": "ONE TEJY",
+     "note": 53,
+     "p_victoire": 0.1143,
+     "p_top3": 0.3257
+    },
+    {
+     "numero": 13,
+     "nom": "ORYZA",
+     "note": 44,
+     "p_victoire": 0.0755,
+     "p_top3": 0.218
+    },
+    {
+     "numero": 1,
+     "nom": "OCTOPUSSY WIND",
+     "note": 43,
+     "p_victoire": 0.0703,
+     "p_top3": 0.2139
+    },
+    {
+     "numero": 2,
+     "nom": "ODAWARA TUILERIE",
+     "note": 43,
+     "p_victoire": 0.0683,
+     "p_top3": 0.2102
+    },
+    {
+     "numero": 3,
+     "nom": "OKAY DANICA",
+     "note": 43,
+     "p_victoire": 0.0722,
+     "p_top3": 0.2154
+    },
+    {
+     "numero": 4,
+     "nom": "OLYMPIQUE ATHLETE",
+     "note": 43,
+     "p_victoire": 0.069,
+     "p_top3": 0.2097
+    },
+    {
+     "numero": 5,
+     "nom": "OMAHA ANGOT",
+     "note": 43,
+     "p_victoire": 0.0713,
+     "p_top3": 0.2125
+    },
+    {
+     "numero": 6,
+     "nom": "OSCAR NIGHT",
+     "note": 43,
+     "p_victoire": 0.0715,
+     "p_top3": 0.2139
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "SOCIETE ORS TRAITEUR",
+   "heure": "13:03",
+   "distance": 2825,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "NAGOYA PIYA",
+    "2": "NINA DES APRES",
+    "3": "NEUTRON DE BRION",
+    "4": "NEPTUNE DE L'OUEST",
+    "5": "NEVERLAND",
+    "6": "NUANCE DES APRES",
+    "7": "NANATOSSA",
+    "8": "NOSTRA VIA PHEDO",
+    "9": "NANILLE DES APRES",
+    "10": "NECTAR DE JANZE",
+    "11": "NEW LOOK BOSS",
+    "12": "NIKITA PERRINE",
+    "13": "NIRVANA GEMA",
+    "14": "NOBLE DE LA COUDRE"
+   },
+   "arrivee": [],
+   "ordre": [
+    13,
+    5,
+    14,
+    4,
+    8
+   ],
+   "top": [
+    {
+     "numero": 13,
+     "nom": "NIRVANA GEMA",
+     "note": 61,
+     "p_victoire": 0.1552,
+     "p_top3": 0.4153
+    },
+    {
+     "numero": 5,
+     "nom": "NEVERLAND",
+     "note": 55,
+     "p_victoire": 0.1108,
+     "p_top3": 0.3265
+    },
+    {
+     "numero": 14,
+     "nom": "NOBLE DE LA COUDRE",
+     "note": 54,
+     "p_victoire": 0.1095,
+     "p_top3": 0.317
+    },
+    {
+     "numero": 4,
+     "nom": "NEPTUNE DE L'OUEST",
+     "note": 47,
+     "p_victoire": 0.0756,
+     "p_top3": 0.2324
+    },
+    {
+     "numero": 8,
+     "nom": "NOSTRA VIA PHEDO",
+     "note": 43,
+     "p_victoire": 0.0631,
+     "p_top3": 0.1986
+    },
+    {
+     "numero": 2,
+     "nom": "NINA DES APRES",
+     "note": 43,
+     "p_victoire": 0.0639,
+     "p_top3": 0.1918
+    },
+    {
+     "numero": 6,
+     "nom": "NUANCE DES APRES",
+     "note": 41,
+     "p_victoire": 0.0588,
+     "p_top3": 0.1821
+    },
+    {
+     "numero": 7,
+     "nom": "NANATOSSA",
+     "note": 41,
+     "p_victoire": 0.059,
+     "p_top3": 0.1822
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 6,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "SOCIETAIRES",
+   "heure": "13:40",
+   "distance": 2825,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "MY GIRL DU CEBE",
+    "2": "MOUFLETTE D'ATOUT",
+    "3": "MANHATTAN JENILOU",
+    "4": "MYRTILLE DU LUPIN",
+    "5": "MAYA DE VAU",
+    "6": "MOSTRA",
+    "7": "MASSETTA BELLA",
+    "8": "MARIE LOU DE LARRE",
+    "9": "MIYA TEJY",
+    "10": "MATINA D'ORLY",
+    "11": "MIMI RAUDIERE",
+    "12": "MARATA",
+    "13": "MIRELLA DE LOU",
+    "14": "MARQUISE DARLING"
+   },
+   "arrivee": [],
+   "ordre": [
+    6,
+    1,
+    9,
+    11,
+    4
+   ],
+   "top": [
+    {
+     "numero": 6,
+     "nom": "MOSTRA",
+     "note": 59,
+     "p_victoire": 0.1229,
+     "p_top3": 0.348
+    },
+    {
+     "numero": 1,
+     "nom": "MY GIRL DU CEBE",
+     "note": 57,
+     "p_victoire": 0.1121,
+     "p_top3": 0.3186
+    },
+    {
+     "numero": 9,
+     "nom": "MIYA TEJY",
+     "note": 53,
+     "p_victoire": 0.0914,
+     "p_top3": 0.2748
+    },
+    {
+     "numero": 11,
+     "nom": "MIMI RAUDIERE",
+     "note": 53,
+     "p_victoire": 0.0941,
+     "p_top3": 0.2773
+    },
+    {
+     "numero": 4,
+     "nom": "MYRTILLE DU LUPIN",
+     "note": 53,
+     "p_victoire": 0.0892,
+     "p_top3": 0.2692
+    },
+    {
+     "numero": 5,
+     "nom": "MAYA DE VAU",
+     "note": 48,
+     "p_victoire": 0.0774,
+     "p_top3": 0.2283
+    },
+    {
+     "numero": 3,
+     "nom": "MANHATTAN JENILOU",
+     "note": 47,
+     "p_victoire": 0.071,
+     "p_top3": 0.2124
+    },
+    {
+     "numero": 2,
+     "nom": "MOUFLETTE D'ATOUT",
+     "note": 45,
+     "p_victoire": 0.064,
+     "p_top3": 0.1997
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 7,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "PICOTIN",
+   "heure": "14:15",
+   "distance": 2825,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "KASSIOPEE",
+    "2": "KARINE DU DOLLAR",
+    "3": "KALOGERO SI",
+    "4": "INVICTUS LOVE",
+    "5": "ISA TILLAYE",
+    "6": "KILLY D'IRATY",
+    "7": "JOLIE TEJY",
+    "8": "JEKILL ROCQ",
+    "9": "HIGH MONEY D'AVRAN",
+    "10": "JOPLIN DES CROUAS",
+    "11": "IVAN DE L'ERDRE",
+    "12": "KELLY GEDE",
+    "13": "JUSTICE BRICKELL",
+    "14": "KIFF L'OSEILLE"
+   },
+   "arrivee": [],
+   "ordre": [
+    14,
+    1,
+    13,
+    4,
+    7
+   ],
+   "top": [
+    {
+     "numero": 14,
+     "nom": "KIFF L'OSEILLE",
+     "note": 58,
+     "p_victoire": 0.1568,
+     "p_top3": 0.4178
+    },
+    {
+     "numero": 1,
+     "nom": "KASSIOPEE",
+     "note": 50,
+     "p_victoire": 0.102,
+     "p_top3": 0.3036
+    },
+    {
+     "numero": 13,
+     "nom": "JUSTICE BRICKELL",
+     "note": 46,
+     "p_victoire": 0.0838,
+     "p_top3": 0.2558
+    },
+    {
+     "numero": 4,
+     "nom": "INVICTUS LOVE",
+     "note": 46,
+     "p_victoire": 0.087,
+     "p_top3": 0.2601
+    },
+    {
+     "numero": 7,
+     "nom": "JOLIE TEJY",
+     "note": 42,
+     "p_victoire": 0.072,
+     "p_top3": 0.2167
+    },
+    {
+     "numero": 8,
+     "nom": "JEKILL ROCQ",
+     "note": 40,
+     "p_victoire": 0.0674,
+     "p_top3": 0.2029
+    },
+    {
+     "numero": 2,
+     "nom": "KARINE DU DOLLAR",
+     "note": 39,
+     "p_victoire": 0.063,
+     "p_top3": 0.1951
+    },
+    {
+     "numero": 6,
+     "nom": "KILLY D'IRATY",
+     "note": 38,
+     "p_victoire": 0.0583,
+     "p_top3": 0.1805
+    }
+   ]
+  },
+  {
+   "r": 3,
+   "c": 8,
+   "hippodrome": "CORDEMAIS",
+   "libelle": "TURFISTES",
+   "heure": "14:50",
+   "distance": 2825,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "MALICIEUX A JOJO",
+    "2": "MANUREVA LOUNA",
+    "3": "MENDES DE JED",
+    "4": "MARCEL D'ANJOU",
+    "5": "MARVINO BELLO",
+    "6": "MEMORIAL",
+    "7": "MAESTRO DE FORGAN",
+    "8": "MIMOSA DE LARRE",
+    "9": "MOOGLI HEULINOIS",
+    "10": "MIKALAN FLASH",
+    "11": "MAESTRO BREKKA",
+    "12": "MAGNOLIA DES ARRIS",
+    "13": "MAXIMUS DECIMUS",
+    "14": "MANGO DU POMMEREUX"
+   },
+   "arrivee": [],
+   "ordre": [
+    5,
+    11,
+    4,
+    9,
+    10
+   ],
+   "top": [
+    {
+     "numero": 5,
+     "nom": "MARVINO BELLO",
+     "note": 57,
+     "p_victoire": 0.1113,
+     "p_top3": 0.3202
+    },
+    {
+     "numero": 11,
+     "nom": "MAESTRO BREKKA",
+     "note": 53,
+     "p_victoire": 0.096,
+     "p_top3": 0.2758
+    },
+    {
+     "numero": 4,
+     "nom": "MARCEL D'ANJOU",
+     "note": 52,
+     "p_victoire": 0.0894,
+     "p_top3": 0.2631
+    },
+    {
+     "numero": 9,
+     "nom": "MOOGLI HEULINOIS",
+     "note": 52,
+     "p_victoire": 0.0892,
+     "p_top3": 0.2688
+    },
+    {
+     "numero": 10,
+     "nom": "MIKALAN FLASH",
+     "note": 51,
+     "p_victoire": 0.0819,
+     "p_top3": 0.2444
+    },
+    {
+     "numero": 12,
+     "nom": "MAGNOLIA DES ARRIS",
+     "note": 50,
+     "p_victoire": 0.0822,
+     "p_top3": 0.244
+    },
+    {
+     "numero": 2,
+     "nom": "MANUREVA LOUNA",
+     "note": 47,
+     "p_victoire": 0.0712,
+     "p_top3": 0.2145
+    },
+    {
+     "numero": 13,
+     "nom": "MAXIMUS DECIMUS",
+     "note": 45,
+     "p_victoire": 0.0647,
+     "p_top3": 0.1968
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "CRESSONNIERES",
+   "heure": "15:33",
+   "distance": 2500,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 15,
+   "noms": {
+    "1": "SPRING WAY",
+    "2": "SUPERCLASS",
+    "3": "MURANO",
+    "4": "MORNING FIVE",
+    "5": "SECULIER",
+    "6": "STEPASIDE BELL",
+    "7": "BELLE VICTORIA",
+    "8": "DREAM IN NORMANDY",
+    "9": "CLOUD MAN",
+    "10": "ISTOUTIE",
+    "11": "MAESTRO CHOP",
+    "12": "ECLAIR DE VATI",
+    "13": "JOHNNY JANE",
+    "14": "PRINCESS LAURA",
+    "15": "TUNDRA"
+   },
+   "arrivee": [],
+   "ordre": [
+    11,
+    2,
+    5,
+    6,
+    10
+   ],
+   "top": [
+    {
+     "numero": 11,
+     "nom": "MAESTRO CHOP",
+     "note": 53,
+     "p_victoire": 0.1258,
+     "p_top3": 0.3518
+    },
+    {
+     "numero": 2,
+     "nom": "SUPERCLASS",
+     "note": 50,
+     "p_victoire": 0.1091,
+     "p_top3": 0.3089
+    },
+    {
+     "numero": 5,
+     "nom": "SECULIER",
+     "note": 45,
+     "p_victoire": 0.0838,
+     "p_top3": 0.253
+    },
+    {
+     "numero": 6,
+     "nom": "STEPASIDE BELL",
+     "note": 43,
+     "p_victoire": 0.082,
+     "p_top3": 0.2445
+    },
+    {
+     "numero": 10,
+     "nom": "ISTOUTIE",
+     "note": 42,
+     "p_victoire": 0.075,
+     "p_top3": 0.2258
+    },
+    {
+     "numero": 3,
+     "nom": "MURANO",
+     "note": 39,
+     "p_victoire": 0.0673,
+     "p_top3": 0.2025
+    },
+    {
+     "numero": 12,
+     "nom": "ECLAIR DE VATI",
+     "note": 38,
+     "p_victoire": 0.0635,
+     "p_top3": 0.1918
+    },
+    {
+     "numero": 4,
+     "nom": "MORNING FIVE",
+     "note": 36,
+     "p_victoire": 0.0567,
+     "p_top3": 0.1737
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "VEULES",
+   "heure": "16:09",
+   "distance": 2500,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 16,
+   "noms": {
+    "1": "ZARTOP",
+    "2": "CALLA FONDA",
+    "3": "KARAKOY",
+    "4": "LE GARDOLOT",
+    "5": "MISS BRESIL DELF",
+    "6": "SALMA",
+    "7": "MAHJOUBA",
+    "8": "CREEKATTEMPS",
+    "9": "ZILCOVER",
+    "10": "ALYAQUT",
+    "11": "AFTERGLOW",
+    "12": "ZAMASIYA",
+    "13": "BORN TO WIN",
+    "14": "ARGYRON",
+    "15": "VESINABA",
+    "16": "MONSIEUR GEORGE"
+   },
+   "arrivee": [],
+   "ordre": [
+    1,
+    4,
+    3,
+    11,
+    15
+   ],
+   "top": [
+    {
+     "numero": 1,
+     "nom": "ZARTOP",
+     "note": 50,
+     "p_victoire": 0.1006,
+     "p_top3": 0.2905
+    },
+    {
+     "numero": 4,
+     "nom": "LE GARDOLOT",
+     "note": 49,
+     "p_victoire": 0.0989,
+     "p_top3": 0.2785
+    },
+    {
+     "numero": 3,
+     "nom": "KARAKOY",
+     "note": 47,
+     "p_victoire": 0.0861,
+     "p_top3": 0.2532
+    },
+    {
+     "numero": 11,
+     "nom": "AFTERGLOW",
+     "note": 45,
+     "p_victoire": 0.0808,
+     "p_top3": 0.2414
+    },
+    {
+     "numero": 15,
+     "nom": "VESINABA",
+     "note": 42,
+     "p_victoire": 0.0707,
+     "p_top3": 0.2139
+    },
+    {
+     "numero": 7,
+     "nom": "MAHJOUBA",
+     "note": 40,
+     "p_victoire": 0.0646,
+     "p_top3": 0.193
+    },
+    {
+     "numero": 14,
+     "nom": "ARGYRON",
+     "note": 40,
+     "p_victoire": 0.0644,
+     "p_top3": 0.1908
+    },
+    {
+     "numero": 16,
+     "nom": "MONSIEUR GEORGE",
+     "note": 38,
+     "p_victoire": 0.0581,
+     "p_top3": 0.1778
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "AIGUILLES",
+   "heure": "16:45",
+   "distance": 2500,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "NAZGUL BLOU",
+    "2": "CODED ELEGANCE",
+    "3": "DECLA",
+    "4": "SYDNEY SUNSET",
+    "5": "FUN ON THE BAY",
+    "6": "DONNALUCATA",
+    "7": "ZANINA",
+    "8": "MARTINVAST",
+    "9": "NEBEK BLAGNY",
+    "10": "ZOLIA D'OROUX",
+    "11": "MON COEUR ALLEMAND",
+    "12": "MARYCHA",
+    "13": "ZENAYAH",
+    "14": "HELL S THREAT"
+   },
+   "arrivee": [],
+   "ordre": [
+    3,
+    10,
+    6,
+    8,
+    11
+   ],
+   "top": [
+    {
+     "numero": 3,
+     "nom": "DECLA",
+     "note": 56,
+     "p_victoire": 0.16,
+     "p_top3": 0.4245
+    },
+    {
+     "numero": 10,
+     "nom": "ZOLIA D'OROUX",
+     "note": 45,
+     "p_victoire": 0.0914,
+     "p_top3": 0.2726
+    },
+    {
+     "numero": 6,
+     "nom": "DONNALUCATA",
+     "note": 44,
+     "p_victoire": 0.0847,
+     "p_top3": 0.2608
+    },
+    {
+     "numero": 8,
+     "nom": "MARTINVAST",
+     "note": 40,
+     "p_victoire": 0.0781,
+     "p_top3": 0.2326
+    },
+    {
+     "numero": 11,
+     "nom": "MON COEUR ALLEMAND",
+     "note": 39,
+     "p_victoire": 0.0702,
+     "p_top3": 0.2158
+    },
+    {
+     "numero": 2,
+     "nom": "CODED ELEGANCE",
+     "note": 39,
+     "p_victoire": 0.0728,
+     "p_top3": 0.217
+    },
+    {
+     "numero": 4,
+     "nom": "SYDNEY SUNSET",
+     "note": 37,
+     "p_victoire": 0.0655,
+     "p_top3": 0.2016
+    },
+    {
+     "numero": 1,
+     "nom": "NAZGUL BLOU",
+     "note": 36,
+     "p_victoire": 0.0609,
+     "p_top3": 0.1878
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "VEULES-LES-ROSES",
+   "heure": "17:21",
+   "distance": 2500,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 15,
+   "noms": {
+    "1": "SOGYNT",
+    "2": "OVER THE CLOUDS",
+    "3": "QUEEN D'AUNOU",
+    "4": "LORNE",
+    "5": "LOOK OF CECCA",
+    "6": "MEDITERRANEA BLUES",
+    "7": "ATHINEOS",
+    "8": "MEXICAN DREAM",
+    "9": "NICK BOUTIQUE",
+    "10": "HERMANO",
+    "11": "COMTE NOIR",
+    "13": "KEEN APPROACH",
+    "14": "BIALYSTOK",
+    "15": "LADY ACHILLIA",
+    "16": "CATHERINE'S GIFT"
+   },
+   "arrivee": [],
+   "ordre": [
+    5,
+    9,
+    4,
+    6,
+    14
+   ],
+   "top": [
+    {
+     "numero": 5,
+     "nom": "LOOK OF CECCA",
+     "note": 49,
+     "p_victoire": 0.107,
+     "p_top3": 0.3083
+    },
+    {
+     "numero": 9,
+     "nom": "NICK BOUTIQUE",
+     "note": 47,
+     "p_victoire": 0.1003,
+     "p_top3": 0.2852
+    },
+    {
+     "numero": 4,
+     "nom": "LORNE",
+     "note": 46,
+     "p_victoire": 0.0921,
+     "p_top3": 0.2676
+    },
+    {
+     "numero": 6,
+     "nom": "MEDITERRANEA BLUES",
+     "note": 42,
+     "p_victoire": 0.0793,
+     "p_top3": 0.2391
+    },
+    {
+     "numero": 14,
+     "nom": "BIALYSTOK",
+     "note": 40,
+     "p_victoire": 0.0665,
+     "p_top3": 0.2049
+    },
+    {
+     "numero": 11,
+     "nom": "COMTE NOIR",
+     "note": 39,
+     "p_victoire": 0.0656,
+     "p_top3": 0.1996
+    },
+    {
+     "numero": 2,
+     "nom": "OVER THE CLOUDS",
+     "note": 38,
+     "p_victoire": 0.0654,
+     "p_top3": 0.1914
+    },
+    {
+     "numero": 10,
+     "nom": "HERMANO",
+     "note": 38,
+     "p_victoire": 0.0634,
+     "p_top3": 0.1923
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "FALAISES",
+   "heure": "17:57",
+   "distance": 2500,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "SAINT MONCHIK",
+    "2": "NAGIKHTAAL",
+    "3": "PACIFIC SKY",
+    "4": "NOVA MOON",
+    "5": "EXELMANS",
+    "6": "IAKOVOS",
+    "7": "BOURBON MOON",
+    "8": "BABOSHKA",
+    "9": "SORELINO",
+    "10": "EX ANIMO",
+    "11": "ARKENSTONE",
+    "12": "NELSONN",
+    "13": "GREY WOLF",
+    "14": "GOLDEN FRIEND"
+   },
+   "arrivee": [],
+   "ordre": [
+    8,
+    1,
+    3,
+    12,
+    5
+   ],
+   "top": [
+    {
+     "numero": 8,
+     "nom": "BABOSHKA",
+     "note": 69,
+     "p_victoire": 0.1699,
+     "p_top3": 0.448
+    },
+    {
+     "numero": 1,
+     "nom": "SAINT MONCHIK",
+     "note": 56,
+     "p_victoire": 0.0906,
+     "p_top3": 0.2741
+    },
+    {
+     "numero": 3,
+     "nom": "PACIFIC SKY",
+     "note": 54,
+     "p_victoire": 0.0819,
+     "p_top3": 0.2524
+    },
+    {
+     "numero": 12,
+     "nom": "NELSONN",
+     "note": 54,
+     "p_victoire": 0.0869,
+     "p_top3": 0.26
+    },
+    {
+     "numero": 5,
+     "nom": "EXELMANS",
+     "note": 52,
+     "p_victoire": 0.0776,
+     "p_top3": 0.2339
+    },
+    {
+     "numero": 11,
+     "nom": "ARKENSTONE",
+     "note": 52,
+     "p_victoire": 0.0783,
+     "p_top3": 0.2359
+    },
+    {
+     "numero": 9,
+     "nom": "SORELINO",
+     "note": 51,
+     "p_victoire": 0.0725,
+     "p_top3": 0.2173
+    },
+    {
+     "numero": 7,
+     "nom": "BOURBON MOON",
+     "note": 47,
+     "p_victoire": 0.0621,
+     "p_top3": 0.1943
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 6,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "HIEVILLE",
+   "heure": "18:33",
+   "distance": 1900,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 12,
+   "noms": {
+    "1": "GOLDEN PACO",
+    "2": "CODREA",
+    "5": "SAXEEN",
+    "6": "SKY NOVA",
+    "7": "GREAT THUNDER",
+    "8": "INVICTUS GLADIATOR",
+    "9": "CHERIMINE",
+    "10": "AUTRICHE",
+    "11": "ALMUGURA",
+    "12": "SELINUNTE",
+    "13": "GADZART",
+    "14": "LADY LUCKY CHARM"
+   },
+   "arrivee": [],
+   "ordre": [
+    1,
+    2,
+    13,
+    5,
+    14
+   ],
+   "top": [
+    {
+     "numero": 1,
+     "nom": "GOLDEN PACO",
+     "note": 54,
+     "p_victoire": 0.1459,
+     "p_top3": 0.4001
+    },
+    {
+     "numero": 2,
+     "nom": "CODREA",
+     "note": 46,
+     "p_victoire": 0.1008,
+     "p_top3": 0.2974
+    },
+    {
+     "numero": 13,
+     "nom": "GADZART",
+     "note": 46,
+     "p_victoire": 0.0956,
+     "p_top3": 0.2917
+    },
+    {
+     "numero": 5,
+     "nom": "SAXEEN",
+     "note": 46,
+     "p_victoire": 0.0992,
+     "p_top3": 0.2928
+    },
+    {
+     "numero": 14,
+     "nom": "LADY LUCKY CHARM",
+     "note": 43,
+     "p_victoire": 0.0882,
+     "p_top3": 0.2671
+    },
+    {
+     "numero": 12,
+     "nom": "SELINUNTE",
+     "note": 42,
+     "p_victoire": 0.0838,
+     "p_top3": 0.2485
+    },
+    {
+     "numero": 8,
+     "nom": "INVICTUS GLADIATOR",
+     "note": 41,
+     "p_victoire": 0.0783,
+     "p_top3": 0.2404
+    },
+    {
+     "numero": 6,
+     "nom": "SKY NOVA",
+     "note": 38,
+     "p_victoire": 0.0707,
+     "p_top3": 0.2162
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 7,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "PORT-MULBERRY",
+   "heure": "19:05",
+   "distance": 1900,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 11,
+   "noms": {
+    "1": "LIVIN",
+    "2": "HARICOT",
+    "3": "SEDANO",
+    "4": "FASTER THAN ROCKET",
+    "5": "VELOURS",
+    "6": "DRESSMAN",
+    "7": "EUPATOR",
+    "8": "CHAUMIERE DE PRE",
+    "9": "CALVADOS DUBOIS",
+    "10": "PERSIAN IMP CEN",
+    "11": "MORGANA GOLD"
+   },
+   "arrivee": [],
+   "ordre": [
+    5,
+    4,
+    11,
+    1,
+    2
+   ],
+   "top": [
+    {
+     "numero": 5,
+     "nom": "VELOURS",
+     "note": 59,
+     "p_victoire": 0.138,
+     "p_top3": 0.391
+    },
+    {
+     "numero": 4,
+     "nom": "FASTER THAN ROCKET",
+     "note": 59,
+     "p_victoire": 0.1341,
+     "p_top3": 0.3857
+    },
+    {
+     "numero": 11,
+     "nom": "MORGANA GOLD",
+     "note": 56,
+     "p_victoire": 0.1161,
+     "p_top3": 0.3415
+    },
+    {
+     "numero": 1,
+     "nom": "LIVIN",
+     "note": 53,
+     "p_victoire": 0.1015,
+     "p_top3": 0.3079
+    },
+    {
+     "numero": 2,
+     "nom": "HARICOT",
+     "note": 53,
+     "p_victoire": 0.1036,
+     "p_top3": 0.3075
+    },
+    {
+     "numero": 6,
+     "nom": "DRESSMAN",
+     "note": 52,
+     "p_victoire": 0.0976,
+     "p_top3": 0.2937
+    },
+    {
+     "numero": 3,
+     "nom": "SEDANO",
+     "note": 52,
+     "p_victoire": 0.0956,
+     "p_top3": 0.2905
+    },
+    {
+     "numero": 8,
+     "nom": "CHAUMIERE DE PRE",
+     "note": 44,
+     "p_victoire": 0.0664,
+     "p_top3": 0.2053
+    }
+   ]
+  },
+  {
+   "r": 4,
+   "c": 8,
+   "hippodrome": "DEAUVILLE",
+   "libelle": "BERVILLE",
+   "heure": "19:37",
+   "distance": 1900,
+   "discipline": "Plat",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "DAME PHEDRE",
+    "2": "GRANDE LUCKY",
+    "3": "NAVAJOE",
+    "4": "OLLA",
+    "5": "BLACK ECHO TAKE",
+    "6": "JISIR",
+    "7": "SOL INDIGES",
+    "8": "COME MAI",
+    "9": "SAINT JIMMY",
+    "10": "DICANTO",
+    "11": "ULTIMO MINUTO",
+    "12": "NINAO",
+    "13": "BLUE STAR"
+   },
+   "arrivee": [],
+   "ordre": [
+    8,
+    11,
+    6,
+    1,
+    7
+   ],
+   "top": [
+    {
+     "numero": 8,
+     "nom": "COME MAI",
+     "note": 42,
+     "p_victoire": 0.1164,
+     "p_top3": 0.3319
+    },
+    {
+     "numero": 11,
+     "nom": "ULTIMO MINUTO",
+     "note": 38,
+     "p_victoire": 0.093,
+     "p_top3": 0.2708
+    },
+    {
+     "numero": 6,
+     "nom": "JISIR",
+     "note": 37,
+     "p_victoire": 0.0875,
+     "p_top3": 0.2582
+    },
+    {
+     "numero": 1,
+     "nom": "DAME PHEDRE",
+     "note": 36,
+     "p_victoire": 0.0872,
+     "p_top3": 0.2635
+    },
+    {
+     "numero": 7,
+     "nom": "SOL INDIGES",
+     "note": 35,
+     "p_victoire": 0.08,
+     "p_top3": 0.2412
+    },
+    {
+     "numero": 9,
+     "nom": "SAINT JIMMY",
+     "note": 34,
+     "p_victoire": 0.0804,
+     "p_top3": 0.238
+    },
+    {
+     "numero": 3,
+     "nom": "NAVAJOE",
+     "note": 33,
+     "p_victoire": 0.073,
+     "p_top3": 0.2216
+    },
+    {
+     "numero": 10,
+     "nom": "DICANTO",
+     "note": 31,
+     "p_victoire": 0.0654,
+     "p_top3": 0.2005
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "hippodrome": "MONS (Belgique)",
+   "libelle": "WWW.EUROTIERCE.BE BELGIQUE",
+   "heure": "18:49",
+   "distance": 2300,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 12,
+   "noms": {
+    "1": "KANNARA DU VIVIER",
+    "2": "LOLA RONVILLAIS",
+    "3": "MY SPIRIT ERA",
+    "4": "LUST FOR KYDE",
+    "5": "JALENCIO FLAC",
+    "6": "INTREPIDE MARCEAUX",
+    "7": "L'HEMENCOURT",
+    "8": "MAX DE PEISELS",
+    "9": "JALAKITE SIVED",
+    "10": "HELLO CHARLY",
+    "11": "LADY PURPLE",
+    "12": "KONFINEMENT"
+   },
+   "arrivee": [],
+   "ordre": [
+    5,
+    8,
+    1,
+    10,
+    6
+   ],
+   "top": [
+    {
+     "numero": 5,
+     "nom": "JALENCIO FLAC",
+     "note": 56,
+     "p_victoire": 0.1931,
+     "p_top3": 0.5021
+    },
+    {
+     "numero": 8,
+     "nom": "MAX DE PEISELS",
+     "note": 50,
+     "p_victoire": 0.1399,
+     "p_top3": 0.4071
+    },
+    {
+     "numero": 1,
+     "nom": "KANNARA DU VIVIER",
+     "note": 38,
+     "p_victoire": 0.0852,
+     "p_top3": 0.2582
+    },
+    {
+     "numero": 10,
+     "nom": "HELLO CHARLY",
+     "note": 37,
+     "p_victoire": 0.0764,
+     "p_top3": 0.2379
+    },
+    {
+     "numero": 6,
+     "nom": "INTREPIDE MARCEAUX",
+     "note": 36,
+     "p_victoire": 0.0733,
+     "p_top3": 0.227
+    },
+    {
+     "numero": 9,
+     "nom": "JALAKITE SIVED",
+     "note": 34,
+     "p_victoire": 0.0685,
+     "p_top3": 0.2142
+    },
+    {
+     "numero": 12,
+     "nom": "KONFINEMENT",
+     "note": 34,
+     "p_victoire": 0.0697,
+     "p_top3": 0.2165
+    },
+    {
+     "numero": 11,
+     "nom": "LADY PURPLE",
+     "note": 33,
+     "p_victoire": 0.066,
+     "p_top3": 0.2056
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "hippodrome": "MONS (Belgique)",
+   "libelle": "ZETURF - PARIS EN LIGNE BELGIQUE",
+   "heure": "19:21",
+   "distance": 2300,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 10,
+   "noms": {
+    "1": "LELFEST DES AULNIS",
+    "2": "MOJITO DU CHATAULT",
+    "3": "MITSYBOY",
+    "4": "MOOSE BLUE",
+    "5": "JAGER OVER",
+    "6": "MYSTERE D'ERPION",
+    "7": "LEGENDE DE TALA",
+    "8": "LIZZY D'YVES",
+    "9": "MALICIO",
+    "10": "LANDO"
+   },
+   "arrivee": [],
+   "ordre": [
+    10,
+    7,
+    4,
+    6,
+    5
+   ],
+   "top": [
+    {
+     "numero": 10,
+     "nom": "LANDO",
+     "note": 56,
+     "p_victoire": 0.159,
+     "p_top3": 0.4377
+    },
+    {
+     "numero": 7,
+     "nom": "LEGENDE DE TALA",
+     "note": 55,
+     "p_victoire": 0.1447,
+     "p_top3": 0.4183
+    },
+    {
+     "numero": 4,
+     "nom": "MOOSE BLUE",
+     "note": 51,
+     "p_victoire": 0.1224,
+     "p_top3": 0.3647
+    },
+    {
+     "numero": 6,
+     "nom": "MYSTERE D'ERPION",
+     "note": 49,
+     "p_victoire": 0.1142,
+     "p_top3": 0.3433
+    },
+    {
+     "numero": 5,
+     "nom": "JAGER OVER",
+     "note": 48,
+     "p_victoire": 0.1052,
+     "p_top3": 0.3169
+    },
+    {
+     "numero": 8,
+     "nom": "LIZZY D'YVES",
+     "note": 47,
+     "p_victoire": 0.1038,
+     "p_top3": 0.3145
+    },
+    {
+     "numero": 1,
+     "nom": "LELFEST DES AULNIS",
+     "note": 40,
+     "p_victoire": 0.0721,
+     "p_top3": 0.2275
+    },
+    {
+     "numero": 2,
+     "nom": "MOJITO DU CHATAULT",
+     "note": 37,
+     "p_victoire": 0.0645,
+     "p_top3": 0.2029
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "hippodrome": "MONS (Belgique)",
+   "libelle": "NEIGE BELGIQUE",
+   "heure": "19:53",
+   "distance": 2300,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 12,
+   "noms": {
+    "1": "MAGIC CABIRAT",
+    "2": "LILIA DE NAPPES",
+    "3": "NASHVILLE SMART",
+    "4": "OPTIMUS PRIME S",
+    "5": "SWANN TEN DOORN",
+    "6": "LOZANO DE LOU",
+    "7": "SILVER DU GRE",
+    "8": "MELVA RONVILLAIS",
+    "9": "MARCUS LA",
+    "10": "MADNESS BUROISE",
+    "11": "LYS D'AVRIL",
+    "12": "NOVIGLIO DIESCHOOT"
+   },
+   "arrivee": [],
+   "ordre": [
+    4,
+    12,
+    3,
+    9,
+    1
+   ],
+   "top": [
+    {
+     "numero": 4,
+     "nom": "OPTIMUS PRIME S",
+     "note": 63,
+     "p_victoire": 0.2059,
+     "p_top3": 0.5281
+    },
+    {
+     "numero": 12,
+     "nom": "NOVIGLIO DIESCHOOT",
+     "note": 54,
+     "p_victoire": 0.1273,
+     "p_top3": 0.3804
+    },
+    {
+     "numero": 3,
+     "nom": "NASHVILLE SMART",
+     "note": 48,
+     "p_victoire": 0.1008,
+     "p_top3": 0.3014
+    },
+    {
+     "numero": 9,
+     "nom": "MARCUS LA",
+     "note": 44,
+     "p_victoire": 0.081,
+     "p_top3": 0.2536
+    },
+    {
+     "numero": 1,
+     "nom": "MAGIC CABIRAT",
+     "note": 43,
+     "p_victoire": 0.0798,
+     "p_top3": 0.243
+    },
+    {
+     "numero": 6,
+     "nom": "LOZANO DE LOU",
+     "note": 40,
+     "p_victoire": 0.0693,
+     "p_top3": 0.2165
+    },
+    {
+     "numero": 8,
+     "nom": "MELVA RONVILLAIS",
+     "note": 38,
+     "p_victoire": 0.0638,
+     "p_top3": 0.2049
+    },
+    {
+     "numero": 5,
+     "nom": "SWANN TEN DOORN",
+     "note": 38,
+     "p_victoire": 0.0617,
+     "p_top3": 0.1965
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "hippodrome": "MONS (Belgique)",
+   "libelle": "ETRENNES BELGIQUE",
+   "heure": "20:25",
+   "distance": 2300,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 10,
+   "noms": {
+    "1": "UNE DE LA FUTAIE",
+    "2": "ULTIME DE REVE",
+    "3": "UTARA DE COUPRIE",
+    "4": "UPPERSTAR",
+    "5": "UTA CHIN",
+    "6": "NICO DU HAM",
+    "7": "NAVARO DE CHANELLE",
+    "8": "NIKY D'ERPION",
+    "9": "UBILTA FLAC",
+    "10": "UN MEC DE REVE"
+   },
+   "arrivee": [],
+   "ordre": [
+    6,
+    1,
+    5,
+    8,
+    4
+   ],
+   "top": [
+    {
+     "numero": 6,
+     "nom": "NICO DU HAM",
+     "note": 65,
+     "p_victoire": 0.2546,
+     "p_top3": 0.6184
+    },
+    {
+     "numero": 1,
+     "nom": "UNE DE LA FUTAIE",
+     "note": 44,
+     "p_victoire": 0.0885,
+     "p_top3": 0.291
+    },
+    {
+     "numero": 5,
+     "nom": "UTA CHIN",
+     "note": 44,
+     "p_victoire": 0.094,
+     "p_top3": 0.2894
+    },
+    {
+     "numero": 8,
+     "nom": "NIKY D'ERPION",
+     "note": 44,
+     "p_victoire": 0.0917,
+     "p_top3": 0.2932
+    },
+    {
+     "numero": 4,
+     "nom": "UPPERSTAR",
+     "note": 43,
+     "p_victoire": 0.0898,
+     "p_top3": 0.2808
+    },
+    {
+     "numero": 10,
+     "nom": "UN MEC DE REVE",
+     "note": 43,
+     "p_victoire": 0.0882,
+     "p_top3": 0.2803
+    },
+    {
+     "numero": 2,
+     "nom": "ULTIME DE REVE",
+     "note": 41,
+     "p_victoire": 0.0795,
+     "p_top3": 0.2525
+    },
+    {
+     "numero": 3,
+     "nom": "UTARA DE COUPRIE",
+     "note": 40,
+     "p_victoire": 0.0787,
+     "p_top3": 0.2498
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "hippodrome": "MONS (Belgique)",
+   "libelle": "NOUVEL AN BELGIQUE",
+   "heure": "20:52",
+   "distance": 2300,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 7,
+   "noms": {
+    "1": "RELLINA BALDWIN",
+    "2": "SAM DE SPAGNIE",
+    "3": "MASTERCLASS",
+    "4": "FIOBINHO",
+    "5": "NOBLE NOVEMBER",
+    "6": "MISTRAL GAGNANT",
+    "7": "PRINCE CANTHIS"
+   },
+   "arrivee": [],
+   "ordre": [
+    3,
+    2,
+    4,
+    7,
+    1
+   ],
+   "top": [
+    {
+     "numero": 3,
+     "nom": "MASTERCLASS",
+     "note": 65,
+     "p_victoire": 0.2686,
+     "p_top3": 0.6783
+    },
+    {
+     "numero": 2,
+     "nom": "SAM DE SPAGNIE",
+     "note": 60,
+     "p_victoire": 0.2116,
+     "p_top3": 0.6009
+    },
+    {
+     "numero": 4,
+     "nom": "FIOBINHO",
+     "note": 54,
+     "p_victoire": 0.159,
+     "p_top3": 0.4937
+    },
+    {
+     "numero": 7,
+     "nom": "PRINCE CANTHIS",
+     "note": 45,
+     "p_victoire": 0.1064,
+     "p_top3": 0.3577
+    },
+    {
+     "numero": 1,
+     "nom": "RELLINA BALDWIN",
+     "note": 44,
+     "p_victoire": 0.0995,
+     "p_top3": 0.3294
+    },
+    {
+     "numero": 6,
+     "nom": "MISTRAL GAGNANT",
+     "note": 43,
+     "p_victoire": 0.0973,
+     "p_top3": 0.3296
+    },
+    {
+     "numero": 5,
+     "nom": "NOBLE NOVEMBER",
+     "note": 33,
+     "p_victoire": 0.0575,
+     "p_top3": 0.2104
+    }
+   ]
+  },
+  {
+   "r": 5,
+   "c": 6,
+   "hippodrome": "MONS (Belgique)",
+   "libelle": "HOLIDAY BELGIQUE",
+   "heure": "21:22",
+   "distance": 2840,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 6,
+   "noms": {
+    "1": "KOSAK PIEMONT",
+    "2": "MAGICIEN D'OZ",
+    "3": "PEBBLES STONE",
+    "4": "ORIGETTI",
+    "5": "EMAIL ADDRESS",
+    "6": "ETTORE ROSS"
+   },
+   "arrivee": [],
+   "ordre": [
+    3,
+    4,
+    5,
+    2,
+    6
+   ],
+   "top": [
+    {
+     "numero": 3,
+     "nom": "PEBBLES STONE",
+     "note": 62,
+     "p_victoire": 0.3291,
+     "p_top3": 0.7923
+    },
+    {
+     "numero": 4,
+     "nom": "ORIGETTI",
+     "note": 57,
+     "p_victoire": 0.2659,
+     "p_top3": 0.7261
+    },
+    {
+     "numero": 5,
+     "nom": "EMAIL ADDRESS",
+     "note": 43,
+     "p_victoire": 0.1382,
+     "p_top3": 0.4848
+    },
+    {
+     "numero": 2,
+     "nom": "MAGICIEN D'OZ",
+     "note": 37,
+     "p_victoire": 0.1045,
+     "p_top3": 0.3791
+    },
+    {
+     "numero": 6,
+     "nom": "ETTORE ROSS",
+     "note": 34,
+     "p_victoire": 0.0916,
+     "p_top3": 0.3345
+    },
+    {
+     "numero": 1,
+     "nom": "KOSAK PIEMONT",
+     "note": 30,
+     "p_victoire": 0.0707,
+     "p_top3": 0.2833
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "ACACIAS",
+   "heure": "13:30",
+   "distance": 2150,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 12,
+   "noms": {
+    "1": "ONLYSTAR PAGERIE",
+    "2": "ORADA D'ELCE",
+    "3": "ORAISON BLEUE",
+    "4": "OUZO DU POMMEREUX",
+    "5": "ORPHEE DE NGANDA",
+    "6": "OPTIMISTA",
+    "7": "ONA SANTMIXO",
+    "8": "OPALE DALAMEDA",
+    "9": "OLYMPIC LADY",
+    "10": "OHIO WARRIOR",
+    "11": "ONLY PRESTANCE",
+    "12": "ODIN DE CASTELLE"
+   },
+   "arrivee": [],
+   "ordre": [
+    7,
+    1,
+    6,
+    2,
+    3
+   ],
+   "top": [
+    {
+     "numero": 7,
+     "nom": "ONA SANTMIXO",
+     "note": 41,
+     "p_victoire": 0.0969,
+     "p_top3": 0.2869
+    },
+    {
+     "numero": 1,
+     "nom": "ONLYSTAR PAGERIE",
+     "note": 38,
+     "p_victoire": 0.0887,
+     "p_top3": 0.255
+    },
+    {
+     "numero": 6,
+     "nom": "OPTIMISTA",
+     "note": 38,
+     "p_victoire": 0.0834,
+     "p_top3": 0.2522
+    },
+    {
+     "numero": 2,
+     "nom": "ORADA D'ELCE",
+     "note": 38,
+     "p_victoire": 0.0804,
+     "p_top3": 0.2483
+    },
+    {
+     "numero": 3,
+     "nom": "ORAISON BLEUE",
+     "note": 38,
+     "p_victoire": 0.0846,
+     "p_top3": 0.2522
+    },
+    {
+     "numero": 5,
+     "nom": "ORPHEE DE NGANDA",
+     "note": 38,
+     "p_victoire": 0.0828,
+     "p_top3": 0.2486
+    },
+    {
+     "numero": 8,
+     "nom": "OPALE DALAMEDA",
+     "note": 38,
+     "p_victoire": 0.0844,
+     "p_top3": 0.2494
+    },
+    {
+     "numero": 9,
+     "nom": "OLYMPIC LADY",
+     "note": 38,
+     "p_victoire": 0.0823,
+     "p_top3": 0.249
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "SAINT-LAURENT-DU-VAR",
+   "heure": "14:00",
+   "distance": 2700,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 15,
+   "noms": {
+    "1": "IBRA TEJY",
+    "2": "HUGO THE BOSS",
+    "3": "JET DES PRES",
+    "4": "JORLANDO",
+    "5": "KACEY BELL",
+    "6": "JEEK D'ACADIE",
+    "7": "HARLEM DE L'ITON",
+    "8": "KRAK D'AZUR",
+    "9": "JAZZY JOSSELYN",
+    "10": "GO CHICAGO",
+    "11": "IN LOVE DE CHARDET",
+    "12": "KERNO",
+    "13": "KIROMAN",
+    "14": "KIMBA DU NOYER",
+    "16": "KAZAR"
+   },
+   "arrivee": [],
+   "ordre": [
+    14,
+    8,
+    13,
+    12,
+    2
+   ],
+   "top": [
+    {
+     "numero": 14,
+     "nom": "KIMBA DU NOYER",
+     "note": 50,
+     "p_victoire": 0.0913,
+     "p_top3": 0.2676
+    },
+    {
+     "numero": 8,
+     "nom": "KRAK D'AZUR",
+     "note": 49,
+     "p_victoire": 0.0927,
+     "p_top3": 0.2614
+    },
+    {
+     "numero": 13,
+     "nom": "KIROMAN",
+     "note": 48,
+     "p_victoire": 0.0813,
+     "p_top3": 0.2429
+    },
+    {
+     "numero": 12,
+     "nom": "KERNO",
+     "note": 45,
+     "p_victoire": 0.0717,
+     "p_top3": 0.2184
+    },
+    {
+     "numero": 2,
+     "nom": "HUGO THE BOSS",
+     "note": 45,
+     "p_victoire": 0.0766,
+     "p_top3": 0.2255
+    },
+    {
+     "numero": 7,
+     "nom": "HARLEM DE L'ITON",
+     "note": 44,
+     "p_victoire": 0.0694,
+     "p_top3": 0.2102
+    },
+    {
+     "numero": 5,
+     "nom": "KACEY BELL",
+     "note": 43,
+     "p_victoire": 0.0694,
+     "p_top3": 0.2046
+    },
+    {
+     "numero": 9,
+     "nom": "JAZZY JOSSELYN",
+     "note": 41,
+     "p_victoire": 0.0623,
+     "p_top3": 0.1888
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "RAUBA CAPEU",
+   "heure": "14:30",
+   "distance": 2150,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "MOT DOUX",
+    "2": "MAHATMA",
+    "3": "MEADOWLANDS",
+    "4": "MYSTERE DU LEARD",
+    "5": "MORDICUS",
+    "6": "MISTRAL D'URZY",
+    "7": "MAGIC SYSTEM",
+    "8": "MISTER DE L'ETOILE",
+    "9": "MISSISSIPI EMGE",
+    "10": "MYSTERE DU GERS",
+    "11": "MYSTIC QUICK",
+    "12": "MORIARTY",
+    "13": "MANECH HIGHLAND"
+   },
+   "arrivee": [],
+   "ordre": [
+    11,
+    2,
+    6,
+    7,
+    5
+   ],
+   "top": [
+    {
+     "numero": 11,
+     "nom": "MYSTIC QUICK",
+     "note": 46,
+     "p_victoire": 0.0993,
+     "p_top3": 0.2916
+    },
+    {
+     "numero": 2,
+     "nom": "MAHATMA",
+     "note": 45,
+     "p_victoire": 0.0983,
+     "p_top3": 0.2806
+    },
+    {
+     "numero": 6,
+     "nom": "MISTRAL D'URZY",
+     "note": 45,
+     "p_victoire": 0.0948,
+     "p_top3": 0.2788
+    },
+    {
+     "numero": 7,
+     "nom": "MAGIC SYSTEM",
+     "note": 44,
+     "p_victoire": 0.0893,
+     "p_top3": 0.2678
+    },
+    {
+     "numero": 5,
+     "nom": "MORDICUS",
+     "note": 43,
+     "p_victoire": 0.0824,
+     "p_top3": 0.248
+    },
+    {
+     "numero": 1,
+     "nom": "MOT DOUX",
+     "note": 39,
+     "p_victoire": 0.0734,
+     "p_top3": 0.2201
+    },
+    {
+     "numero": 8,
+     "nom": "MISTER DE L'ETOILE",
+     "note": 39,
+     "p_victoire": 0.0733,
+     "p_top3": 0.22
+    },
+    {
+     "numero": 13,
+     "nom": "MANECH HIGHLAND",
+     "note": 39,
+     "p_victoire": 0.0705,
+     "p_top3": 0.2145
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 4,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "JASMIN DE FLORE",
+   "heure": "15:00",
+   "distance": 2925,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 13,
+   "noms": {
+    "1": "LALANDE SMILE",
+    "2": "LYNX DES LOYAUX",
+    "3": "LANDEVY",
+    "4": "LEXO JELOCA",
+    "5": "LAZZARO DREAM",
+    "6": "LIONEL DU DERBY",
+    "7": "KING SIZE RENKA",
+    "8": "LEPTON",
+    "9": "LA FLEUR",
+    "10": "LUNE SMILE",
+    "11": "KOBALT",
+    "12": "LATINOS DU NOYER",
+    "13": "KEEP TIME"
+   },
+   "arrivee": [],
+   "ordre": [
+    7,
+    12,
+    8,
+    13,
+    6
+   ],
+   "top": [
+    {
+     "numero": 7,
+     "nom": "KING SIZE RENKA",
+     "note": 53,
+     "p_victoire": 0.1484,
+     "p_top3": 0.4037
+    },
+    {
+     "numero": 12,
+     "nom": "LATINOS DU NOYER",
+     "note": 50,
+     "p_victoire": 0.1206,
+     "p_top3": 0.3488
+    },
+    {
+     "numero": 8,
+     "nom": "LEPTON",
+     "note": 43,
+     "p_victoire": 0.0888,
+     "p_top3": 0.2687
+    },
+    {
+     "numero": 13,
+     "nom": "KEEP TIME",
+     "note": 40,
+     "p_victoire": 0.0773,
+     "p_top3": 0.2336
+    },
+    {
+     "numero": 6,
+     "nom": "LIONEL DU DERBY",
+     "note": 39,
+     "p_victoire": 0.0738,
+     "p_top3": 0.2293
+    },
+    {
+     "numero": 1,
+     "nom": "LALANDE SMILE",
+     "note": 38,
+     "p_victoire": 0.0745,
+     "p_top3": 0.2195
+    },
+    {
+     "numero": 11,
+     "nom": "KOBALT",
+     "note": 37,
+     "p_victoire": 0.0692,
+     "p_top3": 0.211
+    },
+    {
+     "numero": 4,
+     "nom": "LEXO JELOCA",
+     "note": 35,
+     "p_victoire": 0.0627,
+     "p_top3": 0.1962
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 5,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "ROUBION",
+   "heure": "15:30",
+   "distance": 2925,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 12,
+   "noms": {
+    "1": "NUMBER ONE BOND",
+    "2": "NIKY DE LA CROU",
+    "3": "NARUTO WILLIAMS",
+    "4": "NET DU MOUCHEL",
+    "5": "NEW JACK AMERICA",
+    "6": "NILIPPE MAUZUN",
+    "7": "NARCISSE BUROIS",
+    "8": "NESOS DE MER",
+    "9": "NIKO PLEIN CHENE",
+    "10": "NADER",
+    "11": "NEW HOT SUMMER",
+    "12": "NARCO DE CHANLECY"
+   },
+   "arrivee": [],
+   "ordre": [
+    10,
+    5,
+    12,
+    8,
+    7
+   ],
+   "top": [
+    {
+     "numero": 10,
+     "nom": "NADER",
+     "note": 55,
+     "p_victoire": 0.1565,
+     "p_top3": 0.4223
+    },
+    {
+     "numero": 5,
+     "nom": "NEW JACK AMERICA",
+     "note": 46,
+     "p_victoire": 0.1022,
+     "p_top3": 0.3059
+    },
+    {
+     "numero": 12,
+     "nom": "NARCO DE CHANLECY",
+     "note": 46,
+     "p_victoire": 0.1014,
+     "p_top3": 0.3046
+    },
+    {
+     "numero": 8,
+     "nom": "NESOS DE MER",
+     "note": 43,
+     "p_victoire": 0.089,
+     "p_top3": 0.2658
+    },
+    {
+     "numero": 7,
+     "nom": "NARCISSE BUROIS",
+     "note": 43,
+     "p_victoire": 0.0878,
+     "p_top3": 0.2665
+    },
+    {
+     "numero": 4,
+     "nom": "NET DU MOUCHEL",
+     "note": 40,
+     "p_victoire": 0.0794,
+     "p_top3": 0.2403
+    },
+    {
+     "numero": 9,
+     "nom": "NIKO PLEIN CHENE",
+     "note": 38,
+     "p_victoire": 0.0718,
+     "p_top3": 0.2212
+    },
+    {
+     "numero": 6,
+     "nom": "NILIPPE MAUZUN",
+     "note": 37,
+     "p_victoire": 0.0688,
+     "p_top3": 0.2112
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 6,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "ILONSE",
+   "heure": "16:00",
+   "distance": 2150,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 14,
+   "noms": {
+    "1": "MASSILIA ENJOY",
+    "2": "MA BELLE AVENTURE",
+    "3": "MA BICHETTE",
+    "4": "MONEYPENNY PAN",
+    "5": "MANOU DU CHIFFRES",
+    "6": "MIRETTE",
+    "7": "MEFIANCE DU NOYER",
+    "8": "MAGALI DU CHERISAY",
+    "9": "MAFRA JELOCA",
+    "10": "MESSINE JIHAIME",
+    "11": "MYSTESS DE CANI",
+    "12": "MAYENNE DU BOCAGE",
+    "13": "MOONLIGHT LADY",
+    "14": "MAGUY DE GOUYE"
+   },
+   "arrivee": [],
+   "ordre": [
+    1,
+    5,
+    8,
+    7,
+    10
+   ],
+   "top": [
+    {
+     "numero": 1,
+     "nom": "MASSILIA ENJOY",
+     "note": 45,
+     "p_victoire": 0.0979,
+     "p_top3": 0.2852
+    },
+    {
+     "numero": 5,
+     "nom": "MANOU DU CHIFFRES",
+     "note": 43,
+     "p_victoire": 0.0909,
+     "p_top3": 0.2601
+    },
+    {
+     "numero": 8,
+     "nom": "MAGALI DU CHERISAY",
+     "note": 42,
+     "p_victoire": 0.0858,
+     "p_top3": 0.2525
+    },
+    {
+     "numero": 7,
+     "nom": "MEFIANCE DU NOYER",
+     "note": 40,
+     "p_victoire": 0.0746,
+     "p_top3": 0.2296
+    },
+    {
+     "numero": 10,
+     "nom": "MESSINE JIHAIME",
+     "note": 38,
+     "p_victoire": 0.0736,
+     "p_top3": 0.2207
+    },
+    {
+     "numero": 9,
+     "nom": "MAFRA JELOCA",
+     "note": 38,
+     "p_victoire": 0.0693,
+     "p_top3": 0.2081
+    },
+    {
+     "numero": 2,
+     "nom": "MA BELLE AVENTURE",
+     "note": 38,
+     "p_victoire": 0.0717,
+     "p_top3": 0.211
+    },
+    {
+     "numero": 3,
+     "nom": "MA BICHETTE",
+     "note": 37,
+     "p_victoire": 0.0654,
+     "p_top3": 0.2006
+    }
+   ]
+  },
+  {
+   "r": 6,
+   "c": 7,
+   "hippodrome": "CAGNES-SUR-MER",
+   "libelle": "ALBIZIAS",
+   "heure": "16:30",
+   "distance": 2925,
+   "discipline": "Attelé",
+   "statut": "before",
+   "partants": 10,
+   "noms": {
+    "1": "NAGELE DE L'ETOILE",
+    "2": "NAHINA DE LA COUR",
+    "3": "NAYA D'HAVAROCHE",
+    "4": "NIKITA CAP'S",
+    "5": "NEED TO ENJOY",
+    "6": "NAYA LORRAINE",
+    "7": "NOUMEA DE NIMES",
+    "8": "NEW ACE GIRL",
+    "9": "NOBLESSE PERRIERE",
+    "10": "NOTRE DAME D'ELCE"
+   },
+   "arrivee": [],
+   "ordre": [
+    6,
+    9,
+    2,
+    7,
+    4
+   ],
+   "top": [
+    {
+     "numero": 6,
+     "nom": "NAYA LORRAINE",
+     "note": 51,
+     "p_victoire": 0.1568,
+     "p_top3": 0.4297
+    },
+    {
+     "numero": 9,
+     "nom": "NOBLESSE PERRIERE",
+     "note": 48,
+     "p_victoire": 0.1286,
+     "p_top3": 0.3794
+    },
+    {
+     "numero": 2,
+     "nom": "NAHINA DE LA COUR",
+     "note": 41,
+     "p_victoire": 0.0988,
+     "p_top3": 0.2976
+    },
+    {
+     "numero": 7,
+     "nom": "NOUMEA DE NIMES",
+     "note": 41,
+     "p_victoire": 0.0936,
+     "p_top3": 0.287
+    },
+    {
+     "numero": 4,
+     "nom": "NIKITA CAP'S",
+     "note": 41,
+     "p_victoire": 0.0958,
+     "p_top3": 0.2889
+    },
+    {
+     "numero": 10,
+     "nom": "NOTRE DAME D'ELCE",
+     "note": 40,
+     "p_victoire": 0.0911,
+     "p_top3": 0.2794
+    },
+    {
+     "numero": 5,
+     "nom": "NEED TO ENJOY",
+     "note": 40,
+     "p_victoire": 0.0906,
+     "p_top3": 0.2751
+    },
+    {
+     "numero": 3,
+     "nom": "NAYA D'HAVAROCHE",
+     "note": 38,
+     "p_victoire": 0.0824,
+     "p_top3": 0.2557
+    }
+   ]
+  }
+ ]
+}

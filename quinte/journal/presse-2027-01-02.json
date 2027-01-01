@@ -1,0 +1,195 @@
+{
+  "date": "2027-01-02",
+  "r": 1,
+  "c": 4,
+  "url": "https://www.equidia.fr/courses/2027-01-02/R1/C4",
+  "hippodrome": "PARIS-VINCENNES",
+  "heure_depart": "15:15",
+  "retroactif": false,
+  "capture_le_utc": "2027-01-01T22:08:15+00:00",
+  "presse": {
+    "parier": [
+      10,
+      15,
+      18,
+      12,
+      13,
+      16,
+      8,
+      7
+    ],
+    "cinq": null,
+    "bases": [
+      10,
+      15,
+      18
+    ],
+    "outsiders": [
+      2,
+      3,
+      6,
+      5,
+      14,
+      11,
+      17,
+      4
+    ],
+    "belles": [
+      12,
+      13,
+      16,
+      8,
+      7
+    ],
+    "delaisses": [
+      9,
+      1
+    ]
+  },
+  "notre": [
+    {
+      "numero": 15,
+      "nom": "IMPERATUR AM",
+      "score": 0.6448,
+      "rang": 1,
+      "p_victoire": 0.1424,
+      "p_top5": 0.5899
+    },
+    {
+      "numero": 18,
+      "nom": "IN LOVE D'ECAJEUL",
+      "score": 0.5692,
+      "rang": 2,
+      "p_victoire": 0.0997,
+      "p_top5": 0.4629
+    },
+    {
+      "numero": 10,
+      "nom": "INDY DE MAI",
+      "score": 0.5544,
+      "rang": 3,
+      "p_victoire": 0.0942,
+      "p_top5": 0.4399
+    },
+    {
+      "numero": 8,
+      "nom": "ITALICA",
+      "score": 0.4676,
+      "rang": 4,
+      "p_victoire": 0.0632,
+      "p_top5": 0.3192
+    },
+    {
+      "numero": 2,
+      "nom": "ORLANDO YOUNG",
+      "score": 0.4555,
+      "rang": 5,
+      "p_victoire": 0.059,
+      "p_top5": 0.3026
+    },
+    {
+      "numero": 5,
+      "nom": "ISSI TOP",
+      "score": 0.4529,
+      "rang": 6,
+      "p_victoire": 0.0579,
+      "p_top5": 0.3021
+    },
+    {
+      "numero": 4,
+      "nom": "ZENATO",
+      "score": 0.429,
+      "rang": 7,
+      "p_victoire": 0.0525,
+      "p_top5": 0.2736
+    },
+    {
+      "numero": 3,
+      "nom": "ISEA DU QUENNE",
+      "score": 0.4157,
+      "rang": 8,
+      "p_victoire": 0.049,
+      "p_top5": 0.2566
+    },
+    {
+      "numero": 12,
+      "nom": "IDEFIX DHELPA",
+      "score": 0.4154,
+      "rang": 9,
+      "p_victoire": 0.0495,
+      "p_top5": 0.2577
+    },
+    {
+      "numero": 7,
+      "nom": "HOPE YOU CAN",
+      "score": 0.4089,
+      "rang": 10,
+      "p_victoire": 0.0478,
+      "p_top5": 0.2514
+    },
+    {
+      "numero": 11,
+      "nom": "ROSSI GARLINE",
+      "score": 0.3969,
+      "rang": 11,
+      "p_victoire": 0.0454,
+      "p_top5": 0.2406
+    },
+    {
+      "numero": 1,
+      "nom": "HOKITOLOVE",
+      "score": 0.3915,
+      "rang": 12,
+      "p_victoire": 0.0444,
+      "p_top5": 0.236
+    },
+    {
+      "numero": 13,
+      "nom": "ADAMO DIPA",
+      "score": 0.3376,
+      "rang": 13,
+      "p_victoire": 0.0345,
+      "p_top5": 0.187
+    },
+    {
+      "numero": 9,
+      "nom": "HORSERIS",
+      "score": 0.3371,
+      "rang": 14,
+      "p_victoire": 0.0349,
+      "p_top5": 0.1877
+    },
+    {
+      "numero": 17,
+      "nom": "ISOLEE DU BOUILLON",
+      "score": 0.3339,
+      "rang": 15,
+      "p_victoire": 0.0341,
+      "p_top5": 0.1839
+    },
+    {
+      "numero": 14,
+      "nom": "HELALI DE MONTCEAU",
+      "score": 0.3205,
+      "rang": 16,
+      "p_victoire": 0.0309,
+      "p_top5": 0.1726
+    },
+    {
+      "numero": 6,
+      "nom": "IDEAL MOSSA",
+      "score": 0.3176,
+      "rang": 17,
+      "p_victoire": 0.0312,
+      "p_top5": 0.1734
+    },
+    {
+      "numero": 16,
+      "nom": "INSTINCTIF",
+      "score": 0.3073,
+      "rang": 18,
+      "p_victoire": 0.0296,
+      "p_top5": 0.163
+    }
+  ]
+}
