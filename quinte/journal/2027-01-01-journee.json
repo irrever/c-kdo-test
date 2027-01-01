@@ -407,7 +407,7 @@
    "heure": "14:33",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NIAGARA PLANCHETTE",
@@ -425,7 +425,13 @@
     "13": "NO LIMITS QUICK",
     "14": "NOTORIOUS JIEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    8,
+    6,
+    7,
+    3
+   ],
    "ordre": [
     14,
     5,
@@ -1264,7 +1270,7 @@
    "heure": "14:50",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "LORIAN",
@@ -1753,7 +1759,7 @@
    "heure": "14:30",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "MEGARRY",
@@ -1775,7 +1781,13 @@
     "17": "ALMUTANABBI",
     "18": "WESAM"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    3,
+    6,
+    5,
+    4
+   ],
    "ordre": [
     14,
     11,
@@ -1850,7 +1862,7 @@
    "heure": "15:05",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 11,
    "noms": {
     "1": "QUEQUEN",
