@@ -2385,7 +2385,7 @@
    "heure": "18:00",
    "distance": 2810,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 8,
    "noms": {
     "1": "DUBAI FUTURE",
@@ -2836,7 +2836,7 @@
    "heure": "17:43",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "UNE DE ZEUN",
@@ -2850,7 +2850,13 @@
     "9": "ESPRIT KRONOS",
     "10": "HITO DE MAY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    9,
+    6,
+    5,
+    10
+   ],
    "ordre": [
     4,
     9,
