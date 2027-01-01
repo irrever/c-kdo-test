@@ -110,7 +110,7 @@
    "heure": "12:48",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "JULIE DU NORD",
@@ -130,7 +130,13 @@
     "15": "JAWAX DE KERYANN",
     "16": "JEALOUS GIRL"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    1,
+    14,
+    8,
+    2
+   ],
    "ordre": [
     1,
     10,
@@ -857,7 +863,7 @@
    "heure": "12:30",
    "distance": 3400,
    "discipline": "Steeple Chase",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 10,
    "noms": {
     "1": "GOOD SAVE THE KING",
@@ -871,7 +877,13 @@
     "9": "MAYZA",
     "10": "KARA LA VIE"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    5,
+    7,
+    4,
+    9
+   ],
    "ordre": [
     5,
     3,
@@ -946,7 +958,7 @@
    "heure": "13:05",
    "distance": 3900,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "live",
    "partants": 9,
    "noms": {
     "1": "KAP OF GOLD",
