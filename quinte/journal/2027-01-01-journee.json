@@ -707,7 +707,7 @@
    "heure": "16:25",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "JAG HAUFOR",
@@ -725,7 +725,13 @@
     "13": "JUSSEO",
     "14": "JOCELYNE"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    4,
+    10,
+    7,
+    12
+   ],
    "ordre": [
     10,
     14,
@@ -2177,7 +2183,7 @@
    "heure": "16:50",
    "distance": 1400,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "LYUKHAIF",
@@ -2193,7 +2199,13 @@
     "11": "DESERT ARMY",
     "12": "WADDY SINJAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    2,
+    9,
+    1
+   ],
    "ordre": [
     1,
     2,
@@ -2625,7 +2637,7 @@
    "heure": "16:38",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "UPTOWN GIRL",
@@ -2640,7 +2652,13 @@
     "10": "USTRANAS PIPPO",
     "11": "SANI BK"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    8,
+    1,
+    4,
+    6
+   ],
    "ordre": [
     9,
     1,
@@ -2715,7 +2733,7 @@
    "heure": "17:08",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 12,
    "noms": {
     "1": "HELA BR",
