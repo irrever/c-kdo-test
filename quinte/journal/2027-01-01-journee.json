@@ -607,7 +607,7 @@
    "heure": "15:50",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MONEY SHARK",
@@ -626,7 +626,13 @@
     "14": "GAGA LADY (ITY)",
     "15": "MIYA DE JOUDES"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    13,
+    6,
+    1,
+    2
+   ],
    "ordre": [
     10,
     8,
@@ -1375,7 +1381,7 @@
    "heure": "15:32",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "PASTOR AND COLLUX",
@@ -1394,7 +1400,13 @@
     "15": "KARRY ON",
     "16": "NEANMOINS"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    1,
+    4,
+    10,
+    9
+   ],
    "ordre": [
     10,
     1,
@@ -1970,7 +1982,7 @@
    "heure": "15:40",
    "distance": 1200,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "EL NASSEEB",
@@ -1982,7 +1994,13 @@
     "7": "MESAAFI",
     "8": "HONEST DESERT"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    1,
+    7,
+    2,
+    8
+   ],
    "ordre": [
     7,
     3,
@@ -2057,7 +2075,7 @@
    "heure": "16:15",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "3min",
    "partants": 11,
    "noms": {
     "1": "QUDDWAH",
@@ -2424,7 +2442,7 @@
    "heure": "15:43",
    "distance": 1609,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "GUYA DI GIRIFALCO (IT)",
@@ -2434,7 +2452,13 @@
     "5": "MISSION HAZELAAR",
     "6": "ARTFUL HONEY"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    6,
+    5,
+    2,
+    3
+   ],
    "ordre": [
     6,
     4,
