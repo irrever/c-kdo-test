@@ -10,7 +10,7 @@
    "heure": "12:13",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "OBIWAN DU NOYER",
@@ -29,7 +29,13 @@
     "14": "OK D'EURVAD",
     "15": "ORELSAN DU PONT"
    },
-   "arrivee": [],
+   "arrivee": [
+    15,
+    3,
+    14,
+    13,
+    8
+   ],
    "ordre": [
     10,
     14,
@@ -851,7 +857,7 @@
    "heure": "12:30",
    "distance": 3400,
    "discipline": "Steeple Chase",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 10,
    "noms": {
     "1": "GOOD SAVE THE KING",
