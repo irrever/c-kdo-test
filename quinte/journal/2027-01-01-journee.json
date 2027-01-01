@@ -3034,7 +3034,7 @@
    "heure": "18:48",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "MAX HAZELAAR",
@@ -3046,7 +3046,13 @@
     "7": "WALKOFFAME DIAMANT",
     "8": "ORKAN BO"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    8,
+    2,
+    1,
+    7
+   ],
    "ordre": [
     2,
     1,
@@ -3121,7 +3127,7 @@
    "heure": "19:12",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 8,
    "noms": {
     "1": "CAITLYN",
