@@ -10,7 +10,7 @@
    "heure": "12:13",
    "distance": 2200,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "3min",
    "partants": 15,
    "noms": {
     "1": "OBIWAN DU NOYER",
@@ -758,7 +758,7 @@
    "heure": "11:55",
    "distance": 4100,
    "discipline": "Cross",
-   "statut": "before",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "PESO DI LEGNO AA",
@@ -770,7 +770,13 @@
     "7": "GRIS MINOIS AA",
     "8": "LOUIS MALPIC AA"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    1,
+    3,
+    2,
+    5
+   ],
    "ordre": [
     1,
     2,
