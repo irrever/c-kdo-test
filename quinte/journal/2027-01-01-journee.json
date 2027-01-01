@@ -707,7 +707,7 @@
    "heure": "16:25",
    "distance": 2850,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "JAG HAUFOR",
@@ -1481,7 +1481,7 @@
    "heure": "16:07",
    "distance": 3500,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "finished",
    "partants": 18,
    "noms": {
     "1": "ANDY'S SPIRIT",
@@ -1503,7 +1503,13 @@
     "17": "MASCALIE",
     "18": "LA VICOMTESSE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    2,
+    10,
+    15,
+    4
+   ],
    "ordre": [
     3,
     2,
@@ -2075,7 +2081,7 @@
    "heure": "16:15",
    "distance": 1600,
    "discipline": "Plat",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "QUDDWAH",
@@ -2090,7 +2096,13 @@
     "10": "EMBESTO",
     "11": "BLUE TRAIL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    3,
+    4,
+    6
+   ],
    "ordre": [
     8,
     1,
@@ -2519,7 +2531,7 @@
    "heure": "16:08",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "RAJAH",
@@ -2532,7 +2544,13 @@
     "8": "INO DU VIVIER",
     "9": "HAUT EN COULEUR"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    4,
+    3,
+    1,
+    2
+   ],
    "ordre": [
     6,
     7,
