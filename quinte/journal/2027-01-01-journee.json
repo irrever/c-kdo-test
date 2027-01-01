@@ -3219,7 +3219,7 @@
    "heure": "19:36",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 7,
    "noms": {
     "1": "PURPLE RAIN",
@@ -3230,7 +3230,13 @@
     "6": "CHARMY CHARLY AS",
     "7": "TOTO BAROSSO"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    4,
+    5,
+    2
+   ],
    "ordre": [
     2,
     1,
@@ -3298,7 +3304,7 @@
    "heure": "20:00",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 6,
    "noms": {
     "1": "MON GENERAL",
@@ -3308,7 +3314,13 @@
     "5": "BISMILLAH FACE",
     "6": "JAILBIRD HILLPERON TF(BE)"
    },
-   "arrivee": [],
+   "arrivee": [
+    5,
+    3,
+    4,
+    1,
+    6
+   ],
    "ordre": [
     3,
     5,
