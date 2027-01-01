@@ -2385,7 +2385,7 @@
    "heure": "18:00",
    "distance": 2810,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "DUBAI FUTURE",
@@ -2397,7 +2397,13 @@
     "7": "REYENZI",
     "8": "MR COLONEL"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    5,
+    8,
+    4,
+    3
+   ],
    "ordre": [
     5,
     4,
@@ -2931,7 +2937,7 @@
    "heure": "18:18",
    "distance": 2000,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "IROULEGUY",
@@ -2947,7 +2953,13 @@
     "11": "ROBERT STREAMLINE",
     "12": "VELTEN VON STEVEN"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    12,
+    9,
+    1,
+    7
+   ],
    "ordre": [
     5,
     9,
