@@ -211,7 +211,7 @@
    "heure": "13:23",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "MELO DU LOCHEUR",
@@ -227,7 +227,13 @@
     "11": "MUNCH CLUB",
     "12": "MAGIC D'AIMTE"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    12,
+    5,
+    7,
+    1
+   ],
    "ordre": [
     5,
     9,
@@ -958,7 +964,7 @@
    "heure": "13:05",
    "distance": 3900,
    "discipline": "Steeple Chase",
-   "statut": "live",
+   "statut": "finished",
    "partants": 9,
    "noms": {
     "1": "KAP OF GOLD",
@@ -971,7 +977,13 @@
     "8": "NICOS INVICTA",
     "9": "NIRVANAFIX"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    7,
+    4,
+    5,
+    8
+   ],
    "ordre": [
     5,
     3,
@@ -1046,7 +1058,7 @@
    "heure": "13:40",
    "distance": 3300,
    "discipline": "Haies",
-   "statut": "before",
+   "statut": "live",
    "partants": 13,
    "noms": {
     "1": "NIRVANA DELABRUNIE",
@@ -1518,7 +1530,7 @@
    "heure": "13:20",
    "distance": 1900,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "finished",
    "partants": 20,
    "noms": {
     "1": "RB KINGMAKER",
@@ -1542,7 +1554,13 @@
     "19": "AMER BURN",
     "20": "ALMUKHATER"
    },
-   "arrivee": [],
+   "arrivee": [
+    1,
+    4,
+    8,
+    13,
+    3
+   ],
    "ordre": [
     10,
     1,
