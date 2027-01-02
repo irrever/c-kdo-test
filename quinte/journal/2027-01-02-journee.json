@@ -10,7 +10,7 @@
    "heure": "13:23",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NYSKA",
@@ -25,7 +25,13 @@
     "10": "NANIKA DU PONT",
     "11": "NEMESIS DU METZ"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    10,
+    3,
+    4
+   ],
    "ordre": [
     2,
     5,
@@ -1307,7 +1313,7 @@
    "heure": "13:15",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "OH AR MAR",
@@ -1324,7 +1330,13 @@
     "12": "OPAYASO CN",
     "13": "OLEADA MAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    5,
+    13,
+    4,
+    10
+   ],
    "ordre": [
     11,
     13,
@@ -1894,7 +1906,7 @@
    "heure": "13:40",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "live",
    "partants": 14,
    "noms": {
     "1": "MY GIRL DU CEBE",
@@ -3425,7 +3437,7 @@
    "heure": "13:30",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "ONLYSTAR PAGERIE",
@@ -3441,7 +3453,13 @@
     "11": "ONLY PRESTANCE",
     "12": "ODIN DE CASTELLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    2,
+    11,
+    3,
+    1,
+    10
+   ],
    "ordre": [
     7,
     1,
