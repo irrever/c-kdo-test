@@ -1206,7 +1206,7 @@
    "heure": "12:47",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 16,
    "noms": {
     "1": "NEW BOMBER MAR",
@@ -1226,7 +1226,13 @@
     "15": "LOVE TWIST",
     "16": "MON AMI"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    7,
+    10,
+    8,
+    14
+   ],
    "ordre": [
     4,
     11,
@@ -1301,7 +1307,7 @@
    "heure": "13:15",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 13,
    "noms": {
     "1": "OH AR MAR",
@@ -1789,7 +1795,7 @@
    "heure": "13:03",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "NAGOYA PIYA",
@@ -1807,7 +1813,13 @@
     "13": "NIRVANA GEMA",
     "14": "NOBLE DE LA COUDRE"
    },
-   "arrivee": [],
+   "arrivee": [
+    11,
+    12,
+    14,
+    13,
+    8
+   ],
    "ordre": [
     13,
     5,
