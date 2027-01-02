@@ -1110,7 +1110,7 @@
    "heure": "12:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 11,
    "noms": {
     "1": "NOMURITA",
@@ -1125,7 +1125,13 @@
     "10": "MAGGIE DURAN",
     "11": "NUVOL KINTON"
    },
-   "arrivee": [],
+   "arrivee": [
+    3,
+    10,
+    7,
+    5,
+    11
+   ],
    "ordre": [
     3,
     7,
@@ -1684,7 +1690,7 @@
    "heure": "12:31",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "OCTOPUSSY WIND",
@@ -1702,7 +1708,13 @@
     "13": "ORYZA",
     "14": "ONE TEJY"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    8,
+    12,
+    11
+   ],
    "ordre": [
     14,
     13,
