@@ -919,7 +919,7 @@
    "heure": "11:11",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 8,
    "noms": {
     "1": "JACK FOULONIERE",
@@ -931,7 +931,13 @@
     "7": "KULTA",
     "8": "JEROMINUS TURGOT"
    },
-   "arrivee": [],
+   "arrivee": [
+    8,
+    7,
+    3,
+    1,
+    6
+   ],
    "ordre": [
     1,
     5,
@@ -1006,7 +1012,7 @@
    "heure": "11:43",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "3min",
    "partants": 13,
    "noms": {
     "1": "NOURS D'AMOUR",
@@ -1474,7 +1480,7 @@
    "heure": "11:27",
    "distance": 2825,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "NEW ORLEANS",
@@ -1493,7 +1499,13 @@
     "14": "NANA MIL",
     "15": "NAGOYA DES MONGES"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    4,
+    11,
+    13,
+    12
+   ],
    "ordre": [
     13,
     11,
