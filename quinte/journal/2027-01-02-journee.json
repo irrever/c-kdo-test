@@ -204,7 +204,7 @@
    "heure": "14:33",
    "distance": 2175,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 9,
    "noms": {
     "1": "GREENDAY I.T.",
@@ -2011,7 +2011,7 @@
    "heure": "14:15",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "imminent",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "KASSIOPEE",
@@ -2029,7 +2029,13 @@
     "13": "JUSTICE BRICKELL",
     "14": "KIFF L'OSEILLE"
    },
-   "arrivee": [],
+   "arrivee": [
+    14,
+    1,
+    8,
+    11,
+    3
+   ],
    "ordre": [
     14,
     1,
@@ -3646,7 +3652,7 @@
    "heure": "14:30",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MOT DOUX",
@@ -3663,7 +3669,13 @@
     "12": "MORIARTY",
     "13": "MANECH HIGHLAND"
    },
-   "arrivee": [],
+   "arrivee": [
+    7,
+    6,
+    4,
+    9,
+    5
+   ],
    "ordre": [
     11,
     2,
