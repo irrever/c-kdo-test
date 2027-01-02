@@ -106,7 +106,7 @@
    "heure": "13:58",
    "distance": 2100,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NOCE ROYALE",
@@ -123,7 +123,13 @@
     "12": "NACHYMA BERRY",
     "13": "NELLY DE CLARAFLOR"
    },
-   "arrivee": [],
+   "arrivee": [
+    10,
+    3,
+    5,
+    2,
+    9
+   ],
    "ordre": [
     5,
     8,
@@ -1906,7 +1912,7 @@
    "heure": "13:40",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "live",
+   "statut": "finished",
    "partants": 14,
    "noms": {
     "1": "MY GIRL DU CEBE",
@@ -1924,7 +1930,13 @@
     "13": "MIRELLA DE LOU",
     "14": "MARQUISE DARLING"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    7,
+    4,
+    14,
+    5
+   ],
    "ordre": [
     6,
     1,
@@ -1999,7 +2011,7 @@
    "heure": "14:15",
    "distance": 2825,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 14,
    "noms": {
     "1": "KASSIOPEE",
@@ -3534,7 +3546,7 @@
    "heure": "14:00",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "IBRA TEJY",
@@ -3553,7 +3565,13 @@
     "14": "KIMBA DU NOYER",
     "16": "KAZAR"
    },
-   "arrivee": [],
+   "arrivee": [
+    6,
+    8,
+    2,
+    13,
+    5
+   ],
    "ordre": [
     14,
     8,
