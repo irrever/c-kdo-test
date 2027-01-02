@@ -1012,7 +1012,7 @@
    "heure": "11:43",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "3min",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "NOURS D'AMOUR",
@@ -1029,7 +1029,13 @@
     "12": "MAXIMO ABAT",
     "13": "MILORD COKTAIL GS"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    8,
+    7,
+    4,
+    12
+   ],
    "ordre": [
     10,
     9,
@@ -1104,7 +1110,7 @@
    "heure": "12:15",
    "distance": 2650,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "imminent",
    "partants": 11,
    "noms": {
     "1": "NOMURITA",
@@ -1580,7 +1586,7 @@
    "heure": "11:59",
    "distance": 2825,
    "discipline": "Monté",
-   "statut": "before",
+   "statut": "finished",
    "partants": 13,
    "noms": {
     "1": "MIA SAINT BAR",
@@ -1597,7 +1603,13 @@
     "12": "MIRAMAR",
     "13": "MISS LUDOISE"
    },
-   "arrivee": [],
+   "arrivee": [
+    13,
+    10,
+    8,
+    3,
+    6
+   ],
    "ordre": [
     10,
     5,
