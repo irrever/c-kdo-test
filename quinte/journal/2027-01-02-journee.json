@@ -401,7 +401,7 @@
    "heure": "15:51",
    "distance": 2700,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "MASTERS DUNDERBEDA",
@@ -420,7 +420,13 @@
     "14": "LITTLE STAR FLEURY",
     "15": "LOUVE DE DAIDOU"
    },
-   "arrivee": [],
+   "arrivee": [
+    12,
+    4,
+    14,
+    6,
+    15
+   ],
    "ordre": [
     13,
     6,
@@ -2221,7 +2227,7 @@
    "heure": "15:33",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 15,
    "noms": {
     "1": "SPRING WAY",
@@ -2240,7 +2246,13 @@
     "14": "PRINCESS LAURA",
     "15": "TUNDRA"
    },
-   "arrivee": [],
+   "arrivee": [
+    4,
+    5,
+    13,
+    11,
+    8
+   ],
    "ordre": [
     11,
     2,
@@ -2315,7 +2327,7 @@
    "heure": "16:09",
    "distance": 2500,
    "discipline": "Plat",
-   "statut": "before",
+   "statut": "live",
    "partants": 16,
    "noms": {
     "1": "ZARTOP",
@@ -3866,7 +3878,7 @@
    "heure": "15:30",
    "distance": 2925,
    "discipline": "Attelé",
-   "statut": "finished_prov",
+   "statut": "finished",
    "partants": 12,
    "noms": {
     "1": "NUMBER ONE BOND",
@@ -3882,7 +3894,13 @@
     "11": "NEW HOT SUMMER",
     "12": "NARCO DE CHANLECY"
    },
-   "arrivee": [],
+   "arrivee": [
+    9,
+    1,
+    5,
+    4,
+    2
+   ],
    "ordre": [
     10,
     5,
@@ -3957,7 +3975,7 @@
    "heure": "16:00",
    "distance": 2150,
    "discipline": "Attelé",
-   "statut": "before",
+   "statut": "finished_prov",
    "partants": 14,
    "noms": {
     "1": "MASSILIA ENJOY",
